@@ -870,7 +870,8 @@ export function buildTopics(input) {
   const topicLinks = input.topicLinks && typeof input.topicLinks === 'object' ? input.topicLinks : {};
   const out = [];
   for (const t of topics.values()) {
-    if (!t.postIds.length && !['link', 'manual', 'carried'].includes(t.kind) && !(topicLinks[t.id] || []).length) continue;
+    // 空のまとまりは出さない（手で作った・持ち越し・リンク・投稿を外して覚えておいたまとまり（overrides.kept）は空でも残す）
+    if (!t.postIds.length && !['link', 'manual', 'carried'].includes(t.kind) && !(topicLinks[t.id] || []).length && !(ov.kept && ov.kept[t.id])) continue;
     const tp = t.postIds.map((id) => byId.get(id)).filter(Boolean);
     const stats = topicStats(tp, refTs);
     t.postIds = [...tp].sort((a, b) => (b.metrics?.impression_count ?? -1) - (a.metrics?.impression_count ?? -1)).map((p) => p.id);

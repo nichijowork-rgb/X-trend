@@ -2412,7 +2412,7 @@ test('autosend: 待ち時間の上書きは正の数だけ（壊れた値は既�
 
 import { keepSourceTopic, applyDrop as applyDropK } from '../show/js/folders.js';
 import { parseSaved as parseSavedK, serializeSaved as serializeSavedK, defaultSaved as defaultSavedK, buildTopics as buildTopicsK } from '../show/js/logic.js';
-test('投稿を移しても元の自動のまとまりは消えない（overrides.kept）: 覚える・作り直しで出てこなくても同じ id で戻る・空なら覚えない・保存できる', () => {
+test('投稿を移しても元の自動のまとまりは消えない（overrides.kept）: 覚える・作り直しで出てこなくても同じ id で戻る・最後の 1 件を外しても空で残る・保存できる', () => {
   const a = post({ text: 'ああああ一' });
   const b = post({ text: 'いいいい二' });
   const c = post({ text: 'うううう三' });
@@ -2426,7 +2426,10 @@ test('投稿を移しても元の自動のまとまりは消えない（override
   // 手で作ったまとまり・1 件の投稿・残りが無いときは覚えない
   assert.equal(keepSourceTopic(w, { id: 'm:1', kind: 'manual', postIds: [a.id, b.id] }, [a.id]), false);
   assert.equal(keepSourceTopic(w, { id: `p:${c.id}`, kind: 'single', postIds: [c.id] }, [c.id]), false);
-  assert.equal(keepSourceTopic(w, { id: 'c:9', kind: 'cluster', postIds: [c.id] }, [c.id]), false);
+  // 最後の 1 件を外しても、まとまりは空のまま残す（✕ は投稿だけ消す）
+  assert.equal(keepSourceTopic(w, { id: 'c:9', kind: 'cluster', name: '似た話', genre: 'night', postIds: [c.id] }, [c.id]), true);
+  const empty = buildTopicsK({ posts: [a, b, c], dict: [], refTs: post().ts + 10, overrides: { ...w.overrides, moves: { ...w.overrides.moves, [c.id]: `p:${c.id}` } }, botTopics: [] }).find((t) => t.id === 'c:9');
+  assert.ok(empty && empty.postIds.length === 0 && empty.name === '似た話', '空でも残る');
   // 作り直し: ボットのまとめが来なくても（botTopics 空）、覚えた g:x が同じ id・名前・ジャンルで、残る投稿 b と一緒に出る
   const topics = buildTopicsK({ posts: [a, b, c], dict: [], refTs: post().ts + 10, overrides: w.overrides, botTopics: [] });
   const gx = topics.find((t) => t.id === 'g:x');
@@ -2436,7 +2439,7 @@ test('投稿を移しても元の自動のまとまりは消えない（override
   const saved = defaultSavedK();
   saved.weeks = { '2026-10-17': { ...w, overrides: { ...w.overrides, kept: { ...w.overrides.kept, 'zz:bad': { kind: 'cluster' }, 'c:1': { name: 'n', kind: 'weird' } } } } };
   const back = parseSavedK(serializeSavedK(saved)).state.weeks['2026-10-17'].overrides.kept;
-  assert.deepEqual(back, { 'g:x': { name: 'ボットの話', genre: 'host', kind: 'bot' }, 'c:1': { name: 'n', genre: null, kind: 'cluster' } });
+  assert.deepEqual(back, { 'g:x': { name: 'ボットの話', genre: 'host', kind: 'bot' }, 'c:9': { name: '似た話', genre: 'night', kind: 'cluster' }, 'c:1': { name: 'n', genre: null, kind: 'cluster' } });
   // フォルダ画面のドロップ（投稿 → ほかのまとまり）でも覚える
   const w2 = defaultWeek();
   const D = { id: 'd:z', kind: 'dict', name: '辞書', genre: 'kyaba', postIds: [a.id, b.id] };

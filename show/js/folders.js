@@ -278,13 +278,12 @@ export function topicsOfRows(rows, postTopic) {
  * 投稿を移す・外すときに、元の自動のまとまり（辞書・話題名・似た投稿・ボット・持ち越し）を覚えておく。
  * まとまりは毎回作り直されるので、移した投稿の影響で元のまとまりの id や中身が変わって消えることがある（2026-11-28 オーナー報告）。
  * 残る投稿を元のまとまりへの「移動」として固定し、id・名前・ジャンル・種類を overrides.kept に入れる（作り直しで出てこなくても同じ id で戻る）。
- * leaving: 出ていく投稿 id。残る投稿が無ければ何もしない（空のまとまりは消えてよい）
+ * leaving: 出ていく投稿 id。最後の 1 件を外しても、まとまりは空のまま残す（2026-11-28 オーナー：✕ は投稿だけ消したい）
  */
 export function keepSourceTopic(week, topic, leaving) {
   if (!topic || !KEPT_KINDS.includes(topic.kind)) return false;
   const out = new Set((leaving || []).map(String));
   const remain = (topic.postIds || []).filter((id) => !out.has(id));
-  if (!remain.length) return false;
   const ov = week.overrides;
   ov.kept = { ...(ov.kept || {}), [topic.id]: { name: topic.name || topic.autoName || '', genre: topic.genre || null, kind: topic.kind } };
   const mv = { ...ov.moves };
