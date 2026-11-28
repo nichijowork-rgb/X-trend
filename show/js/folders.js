@@ -13,7 +13,7 @@ import { searchKey } from '../../assets/js/core.js';
 import { NIGHT_GENRES, PLAN_V2 } from './config.js';
 import {
   assignTopic, removeTopic, setMainSlot, mainSlots, moveToIndex, replaceTopicId, usedTopicIds, canBeMain, cornerDef,
-  shelveTopic, trashTopic, hidePost, cleanTerms, topicPhrase, majorityGenre, compareIds,
+  shelveTopic, trashTopic, hidePost, cleanTerms, topicPhrase, majorityGenre, compareIds, KEPT_KINDS,
 } from './logic.js';
 
 const KINDS_FOLDER = new Set(['dict', 'tag', 'cluster', 'carried', 'manual', 'bot']);
@@ -274,6 +274,25 @@ export function topicsOfRows(rows, postTopic) {
   return out;
 }
 
+/**
+ * 投稿を移す・外すときに、元の自動のまとまり（辞書・話題名・似た投稿・ボット・持ち越し）を覚えておく。
+ * まとまりは毎回作り直されるので、移した投稿の影響で元のまとまりの id や中身が変わって消えることがある（2026-11-28 オーナー報告）。
+ * 残る投稿を元のまとまりへの「移動」として固定し、id・名前・ジャンル・種類を overrides.kept に入れる（作り直しで出てこなくても同じ id で戻る）。
+ * leaving: 出ていく投稿 id。残る投稿が無ければ何もしない（空のまとまりは消えてよい）
+ */
+export function keepSourceTopic(week, topic, leaving) {
+  if (!topic || !KEPT_KINDS.includes(topic.kind)) return false;
+  const out = new Set((leaving || []).map(String));
+  const remain = (topic.postIds || []).filter((id) => !out.has(id));
+  if (!remain.length) return false;
+  const ov = week.overrides;
+  ov.kept = { ...(ov.kept || {}), [topic.id]: { name: topic.name || topic.autoName || '', genre: topic.genre || null, kind: topic.kind } };
+  const mv = { ...ov.moves };
+  for (const pid of remain) if (!(pid in mv)) mv[pid] = topic.id;
+  ov.moves = mv;
+  return true;
+}
+
 /** 置けるフォルダか（見出し・一覧ノード・NEW・ブクマには置けない） */
 export function isDropTarget(key) {
   return /^(slot:[0-2]|cand|corner:(category|chat)|topic:.+|inbox|shelf|trash)$/.test(key.split('#')[0]);
@@ -341,11 +360,15 @@ export function applyDrop(week, saved, rows, target, ctx) {
     const dst = tkey.slice(6);
     if (!topicsById.has(dst)) return { ok: false, message: '移動先のまとまりが見つかりません' };
     let n = 0;
+    const leaving = new Map(); // 元のまとまり → 出ていく投稿
     for (const pid of posts) {
-      if (postTopic.get(pid) === dst) continue;
+      const from = postTopic.get(pid);
+      if (from === dst) continue;
+      if (from) leaving.set(from, [...(leaving.get(from) || []), pid]);
       week.overrides.moves[pid] = dst;
       n++;
     }
+    for (const [from, ids] of leaving) keepSourceTopic(week, topicsById.get(from), ids);
     for (const src of topicIdsDirect) {
       if (src === dst) continue;
       week.overrides.merges[src] = dst;
@@ -361,7 +384,7 @@ export function applyDrop(week, saved, rows, target, ctx) {
     for (const pid of posts) {
       const tid = postTopic.get(pid);
       const t = topicsById.get(tid);
-      if (t && t.postIds.length > 1) week.overrides.moves[pid] = `p:${pid}`;
+      if (t && t.postIds.length > 1) { keepSourceTopic(week, t, [pid]); week.overrides.moves[pid] = `p:${pid}`; }
       else if (tid) { week.rundown = removeTopic(week.rundown, tid); removeFromCand(week, [tid]); }
     }
     for (const tid of topicIdsDirect) { week.rundown = removeTopic(week.rundown, tid); removeFromCand(week, [tid]); }
@@ -410,6 +433,11 @@ export function makeGroup(week, rows, ctx, opts = {}) {
   const first = posts[0];
   const name = (opts.name || '').trim() || (first ? topicPhrase(first.text) : '新しいまとまり');
   week.overrides.manual = [...week.overrides.manual, { id, name, genre }];
+  if (ctx.postTopic && ctx.topicsById) {
+    const leaving = new Map();
+    for (const r of rows) if (r.type === 'post') { const from = ctx.postTopic.get(r.id); if (from) leaving.set(from, [...(leaving.get(from) || []), r.id]); }
+    for (const [from, ids] of leaving) keepSourceTopic(week, ctx.topicsById.get(from), ids);
+  }
   for (const r of rows) {
     if (r.type === 'post') week.overrides.moves[r.id] = id;
     else if (r.type === 'topic') {
@@ -506,6 +534,7 @@ export function addPostsToTopic(week, topic, ids, ctx) {
         if (!move) { out.conflicts.push({ id, from }); continue; }
         out.moved.push({ id, from });
       }
+      if (other && other.id !== topic.id) keepSourceTopic(week, other, [id]);
       week.overrides.moves = { ...week.overrides.moves, [id]: topic.id };
       if (!inRange.has(id) && !week.personal.some((p) => p.id === id)) week.personal = [...week.personal, { id, url: `https://x.com/i/web/status/${id}`, addedAt: now }];
       out.added.push(id);

@@ -9,7 +9,7 @@ import {
   applyGenreOverrides, majorityGenre, pastUsedIds, usedTopicIds, normalizePriorityGenre,
   resolveRange, sanitizeRange, recommendCount, placedPostIds, toJstInput, fromJstInput, topicItemIds, isImageItem, extractStatusIds,
 } from './js/logic.js';
-import { postTopicMap, recommendGeneral, createHistory, recordHistory, undoHistory, redoHistory, addPostsToTopic } from './js/folders.js';
+import { postTopicMap, recommendGeneral, createHistory, recordHistory, undoHistory, redoHistory, addPostsToTopic, keepSourceTopic } from './js/folders.js';
 import { publishLiveState } from './js/events.js';
 import { normalizeBotTopics } from './js/bot.js';
 import { mergePosts } from './js/prepare.js';
@@ -495,7 +495,7 @@ app.removeItem = (topic, id, toastText = null) => {
       w.overrides.manual = w.overrides.manual.map((m) => (m.id === topic.id ? { ...m, missing: (m.missing || []).filter((x) => x !== id) } : m));
       if (w.topicLinks && w.topicLinks[topic.id]) w.topicLinks = { ...w.topicLinks, [topic.id]: w.topicLinks[topic.id].filter((x) => x !== id) };
     }
-    else w.overrides.moves = { ...w.overrides.moves, [id]: `p:${id}` };
+    else { keepSourceTopic(w, topic, [id]); w.overrides.moves = { ...w.overrides.moves, [id]: `p:${id}` }; }
     if (w.postOrder[topic.id]) w.postOrder = { ...w.postOrder, [topic.id]: w.postOrder[topic.id].filter((x) => x !== id) };
   }, { toastText: toastText || (isImageItem(id) ? '画像を外しました' : '話題から外しました（受信箱に戻りました）') });
 };

@@ -2409,3 +2409,40 @@ test('autosend: 待ち時間の上書きは正の数だけ（壊れた値は既�
   assert.deepEqual(d.backoff, AUTOSEND.backoff);
   assert.deepEqual(mergeDelays({ backoff: [1, 2] }).backoff, [1, 2]);
 });
+
+import { keepSourceTopic, applyDrop as applyDropK } from '../show/js/folders.js';
+import { parseSaved as parseSavedK, serializeSaved as serializeSavedK, defaultSaved as defaultSavedK, buildTopics as buildTopicsK } from '../show/js/logic.js';
+test('投稿を移しても元の自動のまとまりは消えない（overrides.kept）: 覚える・作り直しで出てこなくても同じ id で戻る・空なら覚えない・保存できる', () => {
+  const a = post({ text: 'ああああ一' });
+  const b = post({ text: 'いいいい二' });
+  const c = post({ text: 'うううう三' });
+  const w = defaultWeek();
+  // ボットのまとまり（a・b）から a を移す → b だけで g:x を覚える
+  const G = { id: 'g:x', kind: 'bot', name: 'ボットの話', genre: 'host', postIds: [a.id, b.id] };
+  assert.equal(keepSourceTopic(w, G, [a.id]), true);
+  assert.deepEqual(w.overrides.kept['g:x'], { name: 'ボットの話', genre: 'host', kind: 'bot' });
+  assert.equal(w.overrides.moves[b.id], 'g:x', '残る投稿は元のまとまりに固定');
+  assert.ok(!(a.id in w.overrides.moves));
+  // 手で作ったまとまり・1 件の投稿・残りが無いときは覚えない
+  assert.equal(keepSourceTopic(w, { id: 'm:1', kind: 'manual', postIds: [a.id, b.id] }, [a.id]), false);
+  assert.equal(keepSourceTopic(w, { id: `p:${c.id}`, kind: 'single', postIds: [c.id] }, [c.id]), false);
+  assert.equal(keepSourceTopic(w, { id: 'c:9', kind: 'cluster', postIds: [c.id] }, [c.id]), false);
+  // 作り直し: ボットのまとめが来なくても（botTopics 空）、覚えた g:x が同じ id・名前・ジャンルで、残る投稿 b と一緒に出る
+  const topics = buildTopicsK({ posts: [a, b, c], dict: [], refTs: post().ts + 10, overrides: w.overrides, botTopics: [] });
+  const gx = topics.find((t) => t.id === 'g:x');
+  assert.ok(gx, '消えない');
+  assert.deepEqual([gx.postIds, gx.name, gx.genre], [[b.id], 'ボットの話', 'host']);
+  // 保存して読み直しても残る（変な id・種類は捨てる）
+  const saved = defaultSavedK();
+  saved.weeks = { '2026-10-17': { ...w, overrides: { ...w.overrides, kept: { ...w.overrides.kept, 'zz:bad': { kind: 'cluster' }, 'c:1': { name: 'n', kind: 'weird' } } } } };
+  const back = parseSavedK(serializeSavedK(saved)).state.weeks['2026-10-17'].overrides.kept;
+  assert.deepEqual(back, { 'g:x': { name: 'ボットの話', genre: 'host', kind: 'bot' }, 'c:1': { name: 'n', genre: null, kind: 'cluster' } });
+  // フォルダ画面のドロップ（投稿 → ほかのまとまり）でも覚える
+  const w2 = defaultWeek();
+  const D = { id: 'd:z', kind: 'dict', name: '辞書', genre: 'kyaba', postIds: [a.id, b.id] };
+  const M = { id: 'm:2', kind: 'manual', name: '手', postIds: [] };
+  const r = applyDropK(w2, defaultSavedK(), [{ type: 'post', id: a.id }], 'topic:m:2', { topicsById: new Map([[D.id, D], [M.id, M]]), postTopic: new Map([[a.id, 'd:z'], [b.id, 'd:z']]), now: 1 });
+  assert.ok(r.ok);
+  assert.equal(w2.overrides.moves[a.id], 'm:2');
+  assert.deepEqual([w2.overrides.kept['d:z'] && w2.overrides.kept['d:z'].kind, w2.overrides.moves[b.id]], ['dict', 'd:z']);
+});

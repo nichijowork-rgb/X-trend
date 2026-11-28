@@ -660,7 +660,7 @@ export function sortTopics(topics) {
 }
 
 function emptyOverrides() {
-  return { renames: {}, genres: {}, moves: {}, merges: {}, accepted: [], split: [], manual: [] };
+  return { renames: {}, genres: {}, moves: {}, merges: {}, accepted: [], split: [], manual: [], kept: {} };
 }
 
 /**
@@ -802,6 +802,12 @@ export function buildTopics(input) {
     if (!m || !m.id) continue;
     const miss = Array.isArray(m.missing) ? m.missing.filter((id) => !byId.has(id)) : [];
     add(m.id, { kind: 'manual', autoName: m.name || '新しい話題', fixedGenre: GENRE_KEYS.includes(m.genre) ? m.genre : null, ...(miss.length ? { missingIds: miss, linkId: miss[0] } : {}), ...(m.source ? { source: m.source } : {}) });
+  }
+
+  // 6b. 投稿を移した・外した元のまとまり（overrides.kept）: 作り直しで出てこなくても同じ id で作る（中身は 7. の移動で戻る）
+  for (const [kid, k] of Object.entries(ov.kept || {})) {
+    if (topics.has(kid) || !k) continue;
+    add(kid, { kind: KEPT_KINDS.includes(k.kind) ? k.kind : 'cluster', autoName: k.name || null, fixedGenre: GENRE_KEYS.includes(k.genre) ? k.genre : null, kept: true });
   }
 
   // 7. 投稿の移動（URL で追加した「データに無い投稿」があとから posts.json に現れたら、その話題への移動として扱う＝普通の投稿に昇格。
@@ -1535,6 +1541,10 @@ function sanitizeLive(v, ver = SCHEMA_VERSION) {
   return d;
 }
 
+/** 「覚えておくまとまり」（overrides.kept）にできる種類と id（自動のまとまり） */
+export const KEPT_KINDS = Object.freeze(['dict', 'tag', 'cluster', 'bot', 'carried']);
+const KEPT_ID_RE = /^(?:d|t|c|g|k):[^\u0000-\u001f]{1,200}$/;
+
 function sanitizeOverrides(v) {
   const o = obj(v) || {};
   const genres = {};
@@ -1554,7 +1564,13 @@ function sanitizeOverrides(v) {
       return e;
     })
     .filter(Boolean).slice(0, 200);
-  return { renames: strMap(o.renames, 80), genres, moves, merges, accepted: strList(o.accepted), split: strList(o.split), manual };
+  // 投稿を移した・外した元のまとまり（自動のまとまりが作り直しで消えないように、id・名前・ジャンル・種類を覚える。2026-11-28）
+  const kept = {};
+  for (const [k, x] of Object.entries(obj(o.kept) || {})) {
+    if (k === '__proto__' || !KEPT_ID_RE.test(k) || !obj(x) || Object.keys(kept).length >= 500) continue;
+    kept[k] = { name: str(x.name, 80) || '', genre: GENRE_KEYS.includes(x.genre) ? x.genre : null, kind: KEPT_KINDS.includes(x.kind) ? x.kind : 'cluster' };
+  }
+  return { renames: strMap(o.renames, 80), genres, moves, merges, accepted: strList(o.accepted), split: strList(o.split), manual, kept };
 }
 
 function sanitizeScript(v) {
