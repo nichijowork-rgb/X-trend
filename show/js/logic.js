@@ -126,6 +126,8 @@ export function placedPostIds({ placedIds, candidates = [], dict = [], botTopics
   const ids = new Set();
   if (!want.size) return ids;
   for (const [pid, target] of Object.entries(ov.moves)) if (want.has(target)) ids.add(pid);
+  // 覚えたまとまり（overrides.kept）が番組構成に入っていれば、その投稿も（期間外でも）残す
+  for (const [kid, k] of Object.entries(ov.kept || {})) if (want.has(kid)) for (const pid of (k && k.posts) || []) ids.add(pid);
   for (const t of want) if (/^[pc]:\d+$/.test(t)) ids.add(t.slice(2));
   for (const b of botTopics || []) if (b && (want.has(`g:${b.id}`) || want.has(`k:g:${b.id}`))) for (const x of b.postIds || []) ids.add(x);
   const needTag = [...want].some((x) => x.startsWith('t:'));
@@ -804,9 +806,11 @@ export function buildTopics(input) {
     add(m.id, { kind: 'manual', autoName: m.name || '新しい話題', fixedGenre: GENRE_KEYS.includes(m.genre) ? m.genre : null, ...(miss.length ? { missingIds: miss, linkId: miss[0] } : {}), ...(m.source ? { source: m.source } : {}) });
   }
 
-  // 6b. 投稿を移した・外した元のまとまり（overrides.kept）: 作り直しで出てこなくても同じ id で作る（中身は 7. の移動で戻る）
+  // 6b. 投稿を移した・外した元のまとまり（overrides.kept）: 作り直しで出てこなくても同じ id で作る（中身は 7. で戻す）。
+  //     残りの投稿が対象期間に 1 件も無い（keepEmpty でもない）なら作らない
   for (const [kid, k] of Object.entries(ov.kept || {})) {
     if (topics.has(kid) || !k) continue;
+    if (!k.keepEmpty && !(k.posts || []).some((pid) => byId.has(pid))) continue;
     add(kid, { kind: KEPT_KINDS.includes(k.kind) ? k.kind : 'cluster', autoName: k.name || null, fixedGenre: GENRE_KEYS.includes(k.genre) ? k.genre : null, kept: true });
   }
 
@@ -816,7 +820,13 @@ export function buildTopics(input) {
   for (const [tid, ids] of Object.entries(input.topicLinks && typeof input.topicLinks === 'object' ? input.topicLinks : {})) {
     for (const id of Array.isArray(ids) ? ids : []) if (byId.has(id) && !(id in ov.moves)) linkMoves[id] = tid;
   }
-  for (const [pid, target] of Object.entries({ ...linkMoves, ...ov.moves })) {
+  // 覚えたまとまりの残りの投稿（対象期間にあるものだけ。手で移した先が優先）
+  const keptMoves = {};
+  for (const [kid, k] of Object.entries(ov.kept || {})) {
+    if (!topics.has(kid)) continue;
+    for (const pid of (k && k.posts) || []) if (byId.has(pid) && !(pid in ov.moves) && !(pid in linkMoves)) keptMoves[pid] = kid;
+  }
+  for (const [pid, target] of Object.entries({ ...keptMoves, ...linkMoves, ...ov.moves })) {
     const from = where.get(pid);
     if (!from || from === target) continue;
     if (!topics.has(target)) {
@@ -871,7 +881,7 @@ export function buildTopics(input) {
   const out = [];
   for (const t of topics.values()) {
     // 空のまとまりは出さない（手で作った・持ち越し・リンク・投稿を外して覚えておいたまとまり（overrides.kept）は空でも残す）
-    if (!t.postIds.length && !['link', 'manual', 'carried'].includes(t.kind) && !(topicLinks[t.id] || []).length && !(ov.kept && ov.kept[t.id])) continue;
+    if (!t.postIds.length && !['link', 'manual', 'carried'].includes(t.kind) && !(topicLinks[t.id] || []).length && !(ov.kept && ov.kept[t.id] && ov.kept[t.id].keepEmpty)) continue;
     const tp = t.postIds.map((id) => byId.get(id)).filter(Boolean);
     const stats = topicStats(tp, refTs);
     t.postIds = [...tp].sort((a, b) => (b.metrics?.impression_count ?? -1) - (a.metrics?.impression_count ?? -1)).map((p) => p.id);
@@ -1340,9 +1350,12 @@ export function pastUsedIds(saved, weekKey) {
  * bookmarks: [{ id, url, ts(bookmarked_at の UNIX 秒 | null) }]
  */
 export function bookmarkList(bookmarks, week, postsById, used = new Set(), mode = 'week') {
+  // 対象期間に入るか: 投稿の日時で決める（古い投稿を今週ブックマークしても出さない。2026-11-29 オーナー）。
+  // posts.json に無い投稿（日時が分からない）はブックマークした日時で
   const inWeek = (b) => {
     if (!week) return false;
-    const t = b.ts != null ? b.ts : (postsById.get(b.id) || {}).ts;
+    const p = postsById.get(b.id);
+    const t = p && p.ts != null ? p.ts : b.ts;
     return t != null && t >= week.start && t < week.end;
   };
   const list = (bookmarks || []).map((b, i) => ({ ...b, i, inWeek: inWeek(b), used: used.has(b.id), post: postsById.get(b.id) || null }));
@@ -1569,7 +1582,14 @@ function sanitizeOverrides(v) {
   const kept = {};
   for (const [k, x] of Object.entries(obj(o.kept) || {})) {
     if (k === '__proto__' || !KEPT_ID_RE.test(k) || !obj(x) || Object.keys(kept).length >= 500) continue;
-    kept[k] = { name: str(x.name, 80) || '', genre: GENRE_KEYS.includes(x.genre) ? x.genre : null, kind: KEPT_KINDS.includes(x.kind) ? x.kind : 'cluster' };
+    const posts = Array.isArray(x.posts) ? [...new Set(x.posts.filter((id) => typeof id === 'string' && ID_RE.test(id)))].slice(0, 300) : [];
+    kept[k] = { name: str(x.name, 80) || '', genre: GENRE_KEYS.includes(x.genre) ? x.genre : null, kind: KEPT_KINDS.includes(x.kind) ? x.kind : 'cluster', posts, keepEmpty: x.keepEmpty === true };
+  }
+  // 2026-11-28〜29 の版は、覚えたまとまりの残りの投稿を moves（＝期間外でも番組週に引き込む）に入れていた → kept.posts へ移す
+  for (const [pid, t] of Object.entries(moves)) {
+    if (!kept[t]) continue;
+    if (!kept[t].posts.includes(pid) && kept[t].posts.length < 300) kept[t].posts.push(pid);
+    delete moves[pid];
   }
   return { renames: strMap(o.renames, 80), genres, moves, merges, accepted: strList(o.accepted), split: strList(o.split), manual, kept };
 }

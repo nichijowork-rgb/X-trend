@@ -214,9 +214,10 @@ async function main() {
       assert((await page.textContent('.lp-title')).startsWith('受信箱'), 'default folder inbox');
       assert(await page.$('[data-key="folder-topic:d:d-hostcall"]'), '夜職の下にまとまり（ホストコール）');
       const bm = await page.$eval('[data-key="folder-bookmarks"] .tree-count', (e) => e.textContent);
-      assert(bm === '3', `ブクマ ${bm}（今週 4 件のうち posts.json にあるもの）`);
+      // 投稿の日時で今週（2026-11-29〜）: 5 件のうち posts.json にあるもの 4 件（前週にブックマークした今週の投稿も入る）
+      assert(bm === '4', `ブクマ ${bm}（今週 5 件のうち posts.json にあるもの）`);
       await folder(page, 'bookmarks');
-      assert((await rowKeys(page)).length === 3, 'ブクマ（今週）');
+      assert((await rowKeys(page)).length === 4, 'ブクマ（今週）');
       await page.click('[data-key="bm-toggle"]');
       const all = (await rowKeys(page)).length;
       assert(all === 5, `ブクマ（すべて）${all}`);

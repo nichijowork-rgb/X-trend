@@ -564,25 +564,26 @@ test('show 用サンプル: 最新の番組週に話題がまとまる', () => {
 
 // ---------------------------------------------------------------- ブックマーク
 
-test('ブックマーク枠: 今週（日時が週内／日時なしは投稿日時）・すべて・使用済みは下へ', () => {
+test('ブックマーク枠: 今週（投稿の日時が期間内。データに無い投稿はブックマークした日時）・すべて・使用済みは下へ', () => {
   const w = weekByKey('2026-10-17');
   const inW = ts('2026-10-12T00:00:00+09:00');
   const out = ts('2026-10-05T00:00:00+09:00');
   const postsById = new Map([['1', { id: '1', ts: inW }], ['2', { id: '2', ts: out }], ['3', { id: '3', ts: inW }], ['4', { id: '4', ts: inW }]]);
   const bms = [
     { id: '1', ts: null }, // 日時なし・投稿は今週 → 今週
-    { id: '2', ts: null }, // 日時なし・投稿は前週 → すべてだけ
-    { id: '3', ts: out }, // 前週にブックマーク → すべてだけ
+    { id: '2', ts: inW }, // 今週ブックマークしたが、投稿は前週 → すべてだけ（2026-11-29: 投稿の日時で決める）
+    { id: '3', ts: out }, // 前週にブックマークしたが、投稿は今週 → 今週
     { id: '4', ts: inW }, // 今週ブックマーク（使用済み）
-    { id: '9', ts: inW }, // posts.json に無い
+    { id: '9', ts: inW }, // posts.json に無い → ブックマークした日時で今週
+    { id: '8', ts: out }, // posts.json に無い・前週にブックマーク → すべてだけ
   ];
   const used = new Set(['4']);
   const wk = bookmarkList(bms, w, postsById, used, 'week');
-  assert.deepEqual(wk.map((b) => b.id), ['1', '9', '4'], '使用済みは下へ・元の順は保つ');
-  assert.equal(wk[2].used, true);
-  assert.equal(wk[1].post, null);
+  assert.deepEqual(wk.map((b) => b.id), ['1', '3', '9', '4'], '使用済みは下へ・元の順は保つ');
+  assert.equal(wk[3].used, true);
+  assert.equal(wk[2].post, null);
   const all = bookmarkList(bms, w, postsById, used, 'all');
-  assert.deepEqual(all.map((b) => b.id), ['1', '2', '3', '9', '4']);
+  assert.deepEqual(all.map((b) => b.id), ['1', '2', '3', '9', '8', '4']);
   assert.deepEqual(bookmarkList(null, w, postsById), []);
 });
 
@@ -2412,34 +2413,40 @@ test('autosend: 待ち時間の上書きは正の数だけ（壊れた値は既�
 
 import { keepSourceTopic, applyDrop as applyDropK } from '../show/js/folders.js';
 import { parseSaved as parseSavedK, serializeSaved as serializeSavedK, defaultSaved as defaultSavedK, buildTopics as buildTopicsK } from '../show/js/logic.js';
-test('投稿を移しても元の自動のまとまりは消えない（overrides.kept）: 覚える・作り直しで出てこなくても同じ id で戻る・最後の 1 件を外しても空で残る・保存できる', () => {
+test('投稿を移しても元の自動のまとまりは消えない（overrides.kept）: 覚える・作り直しで出てこなくても同じ id で戻る・期間外の投稿は引き込まない・✕ で最後の 1 件を外すと空で残る・保存と移行', () => {
   const a = post({ text: 'ああああ一' });
   const b = post({ text: 'いいいい二' });
   const c = post({ text: 'うううう三' });
   const w = defaultWeek();
-  // ボットのまとまり（a・b）から a を移す → b だけで g:x を覚える
+  // ボットのまとまり（a・b）から a を移す → b を残りとして g:x を覚える（moves には入れない）
   const G = { id: 'g:x', kind: 'bot', name: 'ボットの話', genre: 'host', postIds: [a.id, b.id] };
   assert.equal(keepSourceTopic(w, G, [a.id]), true);
-  assert.deepEqual(w.overrides.kept['g:x'], { name: 'ボットの話', genre: 'host', kind: 'bot' });
-  assert.equal(w.overrides.moves[b.id], 'g:x', '残る投稿は元のまとまりに固定');
-  assert.ok(!(a.id in w.overrides.moves));
-  // 手で作ったまとまり・1 件の投稿・残りが無いときは覚えない
+  assert.deepEqual(w.overrides.kept['g:x'], { name: 'ボットの話', genre: 'host', kind: 'bot', posts: [b.id], keepEmpty: false });
+  assert.ok(!(b.id in w.overrides.moves) && !(a.id in w.overrides.moves), '残りの投稿は moves に入れない（期間外を引き込まない）');
+  // 手で作ったまとまり・1 件の投稿は覚えない。残りが無ければ（✕ 以外は）覚えない
   assert.equal(keepSourceTopic(w, { id: 'm:1', kind: 'manual', postIds: [a.id, b.id] }, [a.id]), false);
   assert.equal(keepSourceTopic(w, { id: `p:${c.id}`, kind: 'single', postIds: [c.id] }, [c.id]), false);
-  // 最後の 1 件を外しても、まとまりは空のまま残す（✕ は投稿だけ消す）
-  assert.equal(keepSourceTopic(w, { id: 'c:9', kind: 'cluster', name: '似た話', genre: 'night', postIds: [c.id] }, [c.id]), true);
-  const empty = buildTopicsK({ posts: [a, b, c], dict: [], refTs: post().ts + 10, overrides: { ...w.overrides, moves: { ...w.overrides.moves, [c.id]: `p:${c.id}` } }, botTopics: [] }).find((t) => t.id === 'c:9');
-  assert.ok(empty && empty.postIds.length === 0 && empty.name === '似た話', '空でも残る');
-  // 作り直し: ボットのまとめが来なくても（botTopics 空）、覚えた g:x が同じ id・名前・ジャンルで、残る投稿 b と一緒に出る
-  const topics = buildTopicsK({ posts: [a, b, c], dict: [], refTs: post().ts + 10, overrides: w.overrides, botTopics: [] });
+  assert.equal(keepSourceTopic(w, { id: 'c:8', kind: 'cluster', postIds: [c.id] }, [c.id]), false);
+  // ✕ で最後の 1 件を外す → 空のまま残す
+  assert.equal(keepSourceTopic(w, { id: 'c:9', kind: 'cluster', name: '似た話', genre: 'night', postIds: [c.id] }, [c.id], { keepEmpty: true }), true);
+  // 作り直し: ボットのまとめが来なくても、覚えた g:x が同じ id・名前・ジャンルで、残りの投稿 b と出る。c:9 は空で残る
+  const ov = { ...w.overrides, moves: { ...w.overrides.moves, [a.id]: 'm:other', [c.id]: `p:${c.id}` }, manual: [{ id: 'm:other', name: '移した先', genre: 'host' }] };
+  let topics = buildTopicsK({ posts: [a, b, c], dict: [], refTs: post().ts + 10, overrides: ov, botTopics: [] });
   const gx = topics.find((t) => t.id === 'g:x');
-  assert.ok(gx, '消えない');
   assert.deepEqual([gx.postIds, gx.name, gx.genre], [[b.id], 'ボットの話', 'host']);
-  // 保存して読み直しても残る（変な id・種類は捨てる）
+  const c9 = topics.find((t) => t.id === 'c:9');
+  assert.ok(c9 && c9.postIds.length === 0 && c9.name === '似た話', '✕ で空にしたまとまりは残る');
+  // 残りの投稿が対象期間に無い（posts に b が無い）→ g:x は作らない（期間外の投稿・空のまとまりを出さない）
+  topics = buildTopicsK({ posts: [a, c], dict: [], refTs: post().ts + 10, overrides: ov, botTopics: [] });
+  assert.ok(!topics.some((t) => t.id === 'g:x'), '期間外だけのまとまりは出さない');
+  // 保存して読み直しても残る（変な id・種類は捨てる）。前の版の moves（覚えたまとまり宛て）は kept.posts へ移す
   const saved = defaultSavedK();
-  saved.weeks = { '2026-10-17': { ...w, overrides: { ...w.overrides, kept: { ...w.overrides.kept, 'zz:bad': { kind: 'cluster' }, 'c:1': { name: 'n', kind: 'weird' } } } } };
-  const back = parseSavedK(serializeSavedK(saved)).state.weeks['2026-10-17'].overrides.kept;
-  assert.deepEqual(back, { 'g:x': { name: 'ボットの話', genre: 'host', kind: 'bot' }, 'c:9': { name: '似た話', genre: 'night', kind: 'cluster' }, 'c:1': { name: 'n', genre: null, kind: 'cluster' } });
+  saved.weeks = { '2026-10-17': { ...w, overrides: { ...w.overrides, moves: { [c.id]: 'g:x', [a.id]: 'm:other' }, kept: { ...w.overrides.kept, 'zz:bad': { kind: 'cluster' }, 'c:1': { name: 'n', kind: 'weird' } } } } };
+  const back = parseSavedK(serializeSavedK(saved)).state.weeks['2026-10-17'].overrides;
+  assert.deepEqual(back.kept['g:x'].posts, [b.id, c.id], '前の版の moves を kept.posts へ');
+  assert.deepEqual(back.moves, { [a.id]: 'm:other' }, 'ほかの移動はそのまま');
+  assert.deepEqual(back.kept['c:1'], { name: 'n', genre: null, kind: 'cluster', posts: [], keepEmpty: false });
+  assert.ok(!back.kept['zz:bad'] && back.kept['c:9'].keepEmpty);
   // フォルダ画面のドロップ（投稿 → ほかのまとまり）でも覚える
   const w2 = defaultWeek();
   const D = { id: 'd:z', kind: 'dict', name: '辞書', genre: 'kyaba', postIds: [a.id, b.id] };
@@ -2447,5 +2454,5 @@ test('投稿を移しても元の自動のまとまりは消えない（override
   const r = applyDropK(w2, defaultSavedK(), [{ type: 'post', id: a.id }], 'topic:m:2', { topicsById: new Map([[D.id, D], [M.id, M]]), postTopic: new Map([[a.id, 'd:z'], [b.id, 'd:z']]), now: 1 });
   assert.ok(r.ok);
   assert.equal(w2.overrides.moves[a.id], 'm:2');
-  assert.deepEqual([w2.overrides.kept['d:z'] && w2.overrides.kept['d:z'].kind, w2.overrides.moves[b.id]], ['dict', 'd:z']);
+  assert.deepEqual(w2.overrides.kept['d:z'].posts, [b.id]);
 });

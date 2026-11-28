@@ -277,18 +277,18 @@ export function topicsOfRows(rows, postTopic) {
 /**
  * 投稿を移す・外すときに、元の自動のまとまり（辞書・話題名・似た投稿・ボット・持ち越し）を覚えておく。
  * まとまりは毎回作り直されるので、移した投稿の影響で元のまとまりの id や中身が変わって消えることがある（2026-11-28 オーナー報告）。
- * 残る投稿を元のまとまりへの「移動」として固定し、id・名前・ジャンル・種類を overrides.kept に入れる（作り直しで出てこなくても同じ id で戻る）。
- * leaving: 出ていく投稿 id。最後の 1 件を外しても、まとまりは空のまま残す（2026-11-28 オーナー：✕ は投稿だけ消したい）
+ * id・名前・ジャンル・種類と、残る投稿（posts）を overrides.kept に入れる。残る投稿は「対象期間に入っているときだけ」戻す
+ * （overrides.moves には入れない＝期間外の投稿を番組週に引き込まない。2026-11-29 修正）。
+ * leaving: 出ていく投稿 id。keepEmpty: 最後の 1 件を外しても空のまま残す（✕ で投稿だけ消すとき）
  */
-export function keepSourceTopic(week, topic, leaving) {
+export function keepSourceTopic(week, topic, leaving, { keepEmpty = false } = {}) {
   if (!topic || !KEPT_KINDS.includes(topic.kind)) return false;
   const out = new Set((leaving || []).map(String));
   const remain = (topic.postIds || []).filter((id) => !out.has(id));
   const ov = week.overrides;
-  ov.kept = { ...(ov.kept || {}), [topic.id]: { name: topic.name || topic.autoName || '', genre: topic.genre || null, kind: topic.kind } };
-  const mv = { ...ov.moves };
-  for (const pid of remain) if (!(pid in mv)) mv[pid] = topic.id;
-  ov.moves = mv;
+  const prev = (ov.kept || {})[topic.id];
+  if (!remain.length && !keepEmpty && !(prev && prev.keepEmpty)) return false;
+  ov.kept = { ...(ov.kept || {}), [topic.id]: { name: topic.name || topic.autoName || '', genre: topic.genre || null, kind: topic.kind, posts: remain.slice(0, 300), keepEmpty: Boolean(keepEmpty || (prev && prev.keepEmpty)) } };
   return true;
 }
 

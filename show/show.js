@@ -248,7 +248,7 @@ function normalizeBookmarks(raw) {
 
 // ================================================================ 計算
 
-/** 番組週のブックマーク（ブックマークした日時が週内。日時が無ければ投稿日時で判定） */
+/** 対象期間のブックマーク（投稿の日時が期間内。posts.json に無い投稿はブックマークした日時で判定） */
 function weekBookmarks() {
   if (!app.bookmarks || !app.week) return [];
   // 対象期間（既定は番組週）でしぼる
@@ -495,7 +495,7 @@ app.removeItem = (topic, id, toastText = null) => {
       w.overrides.manual = w.overrides.manual.map((m) => (m.id === topic.id ? { ...m, missing: (m.missing || []).filter((x) => x !== id) } : m));
       if (w.topicLinks && w.topicLinks[topic.id]) w.topicLinks = { ...w.topicLinks, [topic.id]: w.topicLinks[topic.id].filter((x) => x !== id) };
     }
-    else { keepSourceTopic(w, topic, [id]); w.overrides.moves = { ...w.overrides.moves, [id]: `p:${id}` }; }
+    else { keepSourceTopic(w, topic, [id], { keepEmpty: true }); w.overrides.moves = { ...w.overrides.moves, [id]: `p:${id}` }; }
     if (w.postOrder[topic.id]) w.postOrder = { ...w.postOrder, [topic.id]: w.postOrder[topic.id].filter((x) => x !== id) };
   }, { toastText: toastText || (isImageItem(id) ? '画像を外しました' : '話題から外しました（受信箱に戻りました）') });
 };
