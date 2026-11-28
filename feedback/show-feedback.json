@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:22:02+09:00",
+  "generated_at": "2026-11-29T00:28:58+09:00",
   "week": "2026-11-28",
   "genre_overrides": [],
   "topic_edits": [
@@ -256,6 +256,22 @@
       ]
     },
     {
+      "topic_id": "c:2124864947167670336",
+      "source": "site",
+      "name": "NVIDIA Board reinsta…",
+      "genre": "その他",
+      "post_ids": [
+        "2124864947167670336",
+        "2124865060397019480",
+        "2124866182498975894",
+        "2125068980343972145"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
       "topic_id": "c:2124880742849143240",
       "source": "site",
       "name": "@MLB の話題",
@@ -351,6 +367,20 @@
       "deleted": false,
       "edits": [
         "rename"
+      ]
+    },
+    {
+      "topic_id": "c:2125092978339492288",
+      "source": "site",
+      "name": "@deathdolnote の話題",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2125449209528963187",
+        "2125480473807974692"
+      ],
+      "deleted": false,
+      "edits": [
+        "posts"
       ]
     },
     {
@@ -453,6 +483,21 @@
       ]
     },
     {
+      "topic_id": "c:2125363842012094948",
+      "source": "site",
+      "name": "@akiko_lawson の話題",
+      "genre": "その他",
+      "post_ids": [
+        "2125363842012094948",
+        "2125726233900306674",
+        "2126088616120070387"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
       "topic_id": "c:2125386084867842162",
       "source": "site",
       "name": "@chararole の話題",
@@ -481,6 +526,17 @@
       ]
     },
     {
+      "topic_id": "c:2125491677058289826",
+      "source": "site",
+      "name": "@kekkyokukouiu の話題",
+      "genre": "キャバクラ",
+      "post_ids": [],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
       "topic_id": "c:2125605461856862338",
       "source": "site",
       "name": "@ENHYPEN の話題",
@@ -493,6 +549,23 @@
       "edits": [
         "shelve"
       ]
+    },
+    {
+      "topic_id": "c:2125609783810261287",
+      "source": "site",
+      "name": "@EarthArchiveKR の話題",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2125609783810261287",
+        "2125806258053849169",
+        "2126124681388536203",
+        "2126160879549108724"
+      ],
+      "deleted": true,
+      "edits": [
+        "delete"
+      ],
+      "week": "2026-11-28"
     },
     {
       "topic_id": "c:2125848780574802034",
@@ -534,6 +607,17 @@
       ]
     },
     {
+      "topic_id": "d:d-hostcall",
+      "source": "site",
+      "name": "ホストコール",
+      "genre": "ホスト",
+      "post_ids": [],
+      "deleted": false,
+      "edits": [
+        "posts"
+      ]
+    },
+    {
       "topic_id": "d:d-papakatsu",
       "source": "site",
       "name": "パパ活・頂き",
@@ -545,6 +629,22 @@
       "deleted": false,
       "edits": [
         "shelve"
+      ]
+    },
+    {
+      "topic_id": "d:d-retire",
+      "source": "site",
+      "name": "『LAST CALL』で骨切り整形したキャバ嬢、わずか9カ月で退店。",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2125168422426390938",
+        "2125543444605235446",
+        "2125707185527345640"
+      ],
+      "deleted": false,
+      "edits": [
+        "rename",
+        "posts"
       ]
     },
     {
@@ -584,7 +684,8 @@
         "2124508208886960516",
         "2124799209534898629",
         "2125570076510499053",
-        "2125833978674549030"
+        "2125833978674549030",
+        "2125957990859919567"
       ],
       "deleted": false,
       "edits": [
@@ -680,6 +781,97 @@
         "posts",
         "new"
       ]
+    },
+    {
+      "topic_id": "p:2124580710422024435",
+      "source": "site",
+      "name": "ランドセルを背負った南柚子（ゆずず）が、…",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2124580710422024435"
+      ],
+      "deleted": false,
+      "edits": [
+        "posts"
+      ]
+    },
+    {
+      "topic_id": "p:2124781947771851164",
+      "source": "site",
+      "name": "ルナ（みみ）ちゃんが引退日、緑の袴だった…",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2124781947771851164"
+      ],
+      "deleted": false,
+      "edits": [
+        "posts"
+      ]
+    },
+    {
+      "topic_id": "p:2125114953786872008",
+      "source": "site",
+      "name": "医師免許もないのに、がん患者ら169人を…",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2125114953786872008"
+      ],
+      "deleted": false,
+      "edits": [
+        "posts"
+      ]
+    },
+    {
+      "topic_id": "p:2125177850479390736",
+      "source": "site",
+      "name": "ラストコール第1話でバズった為谷陽香",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2125177850479390736"
+      ],
+      "deleted": false,
+      "edits": [
+        "posts"
+      ]
+    },
+    {
+      "topic_id": "p:2125537120068747541",
+      "source": "site",
+      "name": "正直、六本木のお店を辞めた理由は、生活が…",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2125537120068747541"
+      ],
+      "deleted": false,
+      "edits": [
+        "posts"
+      ]
+    },
+    {
+      "topic_id": "p:2125735356679307351",
+      "source": "site",
+      "name": "引退後にラーメン屋を開いた元AV女優",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2125735356679307351"
+      ],
+      "deleted": false,
+      "edits": [
+        "posts"
+      ]
+    },
+    {
+      "topic_id": "p:2125954958428197127",
+      "source": "site",
+      "name": "これがVTuberなら良くて謹慎、下手す…",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2125954958428197127"
+      ],
+      "deleted": false,
+      "edits": [
+        "posts"
+      ]
     }
   ],
   "removed_posts": [
@@ -748,6 +940,16 @@
       "topic_id": "c:2110580339336983019"
     },
     {
+      "id": "2125609783810261287",
+      "reason": "trash",
+      "topic_id": "c:2125609783810261287"
+    },
+    {
+      "id": "2125806258053849169",
+      "reason": "trash",
+      "topic_id": "c:2125609783810261287"
+    },
+    {
       "id": "2125913708249375063",
       "reason": "trash",
       "topic_id": "c:2124375446553006526"
@@ -756,6 +958,16 @@
       "id": "2125982914663899606",
       "reason": "trash",
       "topic_id": "c:2124375446553006526"
+    },
+    {
+      "id": "2126124681388536203",
+      "reason": "trash",
+      "topic_id": "c:2125609783810261287"
+    },
+    {
+      "id": "2126160879549108724",
+      "reason": "trash",
+      "topic_id": "c:2125609783810261287"
     }
   ],
   "hold_terms": [
