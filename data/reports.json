@@ -1,6 +1,96 @@
 {
- "generated_at": "2026-11-28T00:09:53+09:00",
+ "generated_at": "2026-11-29T00:24:34+09:00",
  "daily": [
+  {
+   "date": "2026-11-28",
+   "rising": [
+    {
+     "id": "2126576713673097440",
+     "views": 499931,
+     "hours_since_post": 7.16,
+     "views_per_hour": 69834,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    },
+    {
+     "id": "2126541107391787210",
+     "views": 403335,
+     "hours_since_post": 9.52,
+     "views_per_hour": 42380,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2126635851685982533",
+     "views": 167173,
+     "hours_since_post": 3.24,
+     "views_per_hour": 51557,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "バロン六本木の荻野目さんの動画。同じく荻野目さんの「ラストコール出演を断っていた」投稿（s_nishiazabu）も38.9万表示"
+    }
+   ],
+   "review": [
+    {
+     "id": "2126267325951410424",
+     "before_views": 345978,
+     "after_views": 650893,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2126249671882661935",
+     "before_views": 376949,
+     "after_views": 518117,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2126260437469859988",
+     "before_views": 305118,
+     "after_views": 1953821,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2126284270222323769",
+     "before_views": 184874,
+     "after_views": 347067,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2126265038466122092",
+     "before_views": 215005,
+     "after_views": 425427,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2126233643001745553",
+     "before_views": 224489,
+     "after_views": 577585,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 3,
+     "crossed": 3
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 1,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 2,
+     "crossed": 1
+    }
+   ]
+  },
   {
    "date": "2026-11-27",
    "rising": [
@@ -4900,6 +4990,75 @@
   }
  ],
  "weekly": [
+  {
+   "period": {
+    "from": "2026-11-21",
+    "to": "2026-11-28"
+   },
+   "generated_at": "2026-11-28T12:25:00+09:00",
+   "hit_rate_by_condition": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 9,
+     "crossed": 8
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 2,
+     "crossed": 2
+    },
+    {
+     "condition_label": "（伸びそう）投稿から3時間以内で10万表示以上",
+     "total": 14,
+     "crossed": 11
+    },
+    {
+     "condition_label": "（伸びそう）投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 8,
+     "crossed": 5
+    }
+   ],
+   "hit_rate_by_pace": [
+    {
+     "pace_label": "1時間あたり5万表示以上",
+     "total": 11,
+     "crossed": 10
+    },
+    {
+     "pace_label": "1時間あたり5万表示未満",
+     "total": 1,
+     "crossed": 1
+    }
+   ],
+   "threshold_proposal": "「6時間以内で30万」は9件中8件（89%）、ペース「1時間あたり5万以上」は11件中10件（91%）と高く、今の基準のままでよさそうです。「2時間以内で15万」（1件）と「12時間以内で40万」（2件）、ペース「5万未満」（1件）は件数が少なすぎて判断できません。\n補足の「3時間以内で10万」のうち、1時間あたり5万以上だったものは11件中10件が50万を超えました。「3時間以内で10万、かつ1時間あたり5万以上」を「伸びている投稿」に格上げする案を提案します（1時間あたり5万未満は3件中1件）。\n「6時間以内で15万、かつ1時間あたり3万以上」は8件中5件（62%）なので、補足のままがよさそうです。",
+   "watch_candidates": [
+    {
+     "user": "mietokyo",
+     "reason": "夜職の話題の50万超えが9件（最大365.5万表示）。デリヘルの高額オプション、あっすんさん、星乃リアさんの花、為谷陽香さんの退店など。3週続けての候補"
+    },
+    {
+     "user": "deathdolnote",
+     "reason": "夜職の話題の50万超えが5件（最大416.0万表示）。「コンカフェ知名度」の暴露シリーズなど"
+    },
+    {
+     "user": "yorunohuku",
+     "reason": "夜職の話題の50万超えが4件（最大172.5万表示）。ラストコールやバロンの切り抜き。先週・先々週も候補"
+    },
+    {
+     "user": "biisikichan",
+     "reason": "夜職の話題の50万超えが3件（最大439.7万表示）。ラストコール・ホストコールの切り抜き"
+    },
+    {
+     "user": "kekkyokukouiu",
+     "reason": "夜職の話題の50万超えが3件（最大215.2万表示）。あっすんさんとホスト、ラストコールの切り抜き"
+    }
+   ]
+  },
   {
    "period": {
     "from": "2026-11-14",
