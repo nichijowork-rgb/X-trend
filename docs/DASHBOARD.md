@@ -100,6 +100,14 @@ GitHub の Settings → Pages → Custom domain に `www.x-yoru-buzz.com` を入
 - 写真は最大 4 枚（グリッド表示・タップで拡大・Esc で閉じる）。読み込みに失敗した画像はプレースホルダを表示します。
 - 動画は `<video controls playsinline preload="none">`（再生ボタンを押すまで読み込まない）。
 
+### 任意フィールド `author`・`quoted`・`replied_to`・`urls`（投稿者・引用元・返信先・本文のリンク。2026-11-28）
+番組サイト（`/show/`）の「X と同じ見た目のカード」で使う任意フィールド（形は [BOT_POST_DETAILS_REQUEST.md](BOT_POST_DETAILS_REQUEST.md)）。`assets/js/core.js` の `normalizeDataset` が確かめて残す（ダッシュボードの表示は変わらない）。無いときは項目ごと無し。
+- `author`: `{ name（80 文字まで）, username（X の @ID の形だけ）, profile_image_url（https://pbs.twimg.com/ だけ）, verified }`
+- `quoted`: `{ id（数字）, url（x.com／twitter.com の投稿 URL だけ）, author, text（1200 文字まで・改行は残す）, created_jst, media（media と同じ確かめ方）, metrics（表示・いいね・RP・返信・引用・ブックマーク）}`。取れない引用元は `{ id, unavailable: true }`
+- `replied_to`: `{ id, username }`
+- `urls`: 最大 10 件 `[{ url（https://t.co/ だけ）, expanded_url（http/https だけ）, display_url（120）, title（200）, description（300）, image（https://pbs.twimg.com/ だけ）}]`
+- 許可外の URL・形の違う値は捨てる（単体テスト `test/dashboard.test.js`）。画面には textContent で出す。
+
 #### データ側botへの依頼文（コピペ用）
 
 > posts.json の各 Post に、任意フィールド `media` を追加してください（添付が無い投稿は省略で構いません）。

@@ -223,6 +223,7 @@ export function normalizeDataset(raw) {
       matched_terms: terms,
       is_watched: p.is_watched === true,
       media: sanitizeMedia(p.media),
+      ...sanitizePostDetails(p),
       _search: searchKey(text + '\n' + user),
       _userKey: user.toLowerCase(),
       _day: dateKeyFromTs(ts),
@@ -989,6 +990,125 @@ export function sanitizeMedia(media) {
       out.push({ type: m.type, preview, video, width, height, alt });
     }
   }
+  return out;
+}
+
+// ---------------------------------------------------------------- 投稿の詳しい情報（任意。投稿者・引用元・返信先・本文のリンク）
+// ボットが入れたときだけ使う（docs/BOT_POST_DETAILS_REQUEST.md）。形の違うもの・許可外の URL は捨て、長さを切る。画面には textContent で出す。
+
+const X_HANDLE = /^[A-Za-z0-9_]{1,15}$/;
+const POST_ID_RE = /^\d{5,25}$/;
+// eslint-disable-next-line no-control-regex
+const CTRL_NO_NL = /[\u0000-\u0009\u000b-\u001f\u007f]/g;
+
+/** 文字列を整える（改行は残す・制御文字を除く・前後の空白を除く・max 文字まで）。文字列でなければ '' */
+function cleanStr(v, max, keepNewlines = false) {
+  if (typeof v !== 'string') return '';
+  const s = keepNewlines ? v.replace(CTRL_NO_NL, ' ') : v.replace(/[\u0000-\u001f\u007f]/g, ' '); // eslint-disable-line no-control-regex
+  return s.trim().slice(0, max);
+}
+
+/** https://pbs.twimg.com/ の画像だけ（アイコン・リンクカードの画像） */
+export function isPbsImageUrl(u) {
+  if (typeof u !== 'string') return false;
+  try {
+    const url = new URL(u);
+    return url.protocol === 'https:' && url.hostname === 'pbs.twimg.com' && !url.username && !url.password;
+  } catch {
+    return false;
+  }
+}
+
+/** X の投稿の URL（https://x.com/<名前>/status/<数字>・twitter.com・mobile.twitter.com・i/web）だけ */
+export function isXStatusUrl(u) {
+  if (typeof u !== 'string') return false;
+  try {
+    const url = new URL(u);
+    if (url.protocol !== 'https:' || url.username || url.password) return false;
+    if (!['x.com', 'twitter.com', 'mobile.twitter.com', 'www.x.com', 'www.twitter.com'].includes(url.hostname)) return false;
+    return /^\/(?:[A-Za-z0-9_]{1,15}|i\/web|i)\/status\/\d{5,25}\/?$/.test(url.pathname);
+  } catch {
+    return false;
+  }
+}
+
+/** 投稿者 { name, username, profile_image_url, verified }。名前も @ID も無ければ null */
+export function sanitizeAuthor(a) {
+  if (!a || typeof a !== 'object' || Array.isArray(a)) return null;
+  const name = cleanStr(a.name, 80);
+  const raw = typeof a.username === 'string' ? a.username.trim().replace(/^@/, '') : '';
+  const username = X_HANDLE.test(raw) ? raw : null;
+  if (!name && !username) return null;
+  return { name: name || null, username, profile_image_url: isPbsImageUrl(a.profile_image_url) ? a.profile_image_url : null, verified: a.verified === true };
+}
+
+const QUOTE_METRICS = ['impression_count', 'like_count', 'retweet_count', 'reply_count', 'quote_count', 'bookmark_count'];
+
+/** 引用元。id（数字）が無ければ null。取れない（削除・非公開）ものは { id, unavailable: true } */
+export function sanitizeQuoted(q) {
+  if (!q || typeof q !== 'object' || Array.isArray(q)) return null;
+  const id = typeof q.id === 'string' ? q.id.trim() : (Number.isSafeInteger(q.id) ? String(q.id) : '');
+  if (!POST_ID_RE.test(id)) return null;
+  const url = isXStatusUrl(q.url) ? q.url : null;
+  if (q.unavailable === true) return { id, url, unavailable: true };
+  const createdJst = cleanStr(q.created_jst, 40) || null;
+  const metrics = {};
+  const src = q.metrics && typeof q.metrics === 'object' ? q.metrics : {};
+  for (const k of QUOTE_METRICS) metrics[k] = toMetric(src[k]);
+  return {
+    id, url, unavailable: false,
+    author: sanitizeAuthor(q.author),
+    text: cleanStr(q.text, 1200, true),
+    created_jst: createdJst,
+    ts: parseTimestamp(createdJst),
+    media: sanitizeMedia(q.media),
+    metrics,
+  };
+}
+
+/** 返信先 { id, username }。どちらも無ければ null */
+export function sanitizeRepliedTo(r) {
+  if (!r || typeof r !== 'object' || Array.isArray(r)) return null;
+  const id = typeof r.id === 'string' && POST_ID_RE.test(r.id.trim()) ? r.id.trim() : (Number.isSafeInteger(r.id) && POST_ID_RE.test(String(r.id)) ? String(r.id) : null);
+  const raw = typeof r.username === 'string' ? r.username.trim().replace(/^@/, '') : '';
+  const username = X_HANDLE.test(raw) ? raw : null;
+  return id || username ? { id, username } : null;
+}
+
+/** 本文のリンク（最大 10）。url は t.co だけ・expanded_url は http/https・画像は pbs.twimg.com だけ */
+export function sanitizeUrls(list) {
+  if (!Array.isArray(list)) return [];
+  const out = [];
+  for (const x of list) {
+    if (out.length >= 10) break;
+    if (!x || typeof x !== 'object' || Array.isArray(x)) continue;
+    let tco = null;
+    try { const u = new URL(x.url); if (u.protocol === 'https:' && u.hostname === 't.co' && /^\/[A-Za-z0-9]{1,30}$/.test(u.pathname) && !u.search) tco = `https://t.co${u.pathname}`; } catch { tco = null; }
+    if (!tco) continue;
+    const expanded = isSafeHttpUrl(x.expanded_url) ? String(x.expanded_url).slice(0, 2000) : null;
+    out.push({
+      url: tco,
+      expanded_url: expanded,
+      display_url: cleanStr(x.display_url, 120) || null,
+      title: cleanStr(x.title, 200) || null,
+      description: cleanStr(x.description, 300) || null,
+      image: isPbsImageUrl(x.image) ? x.image : null,
+    });
+  }
+  return out;
+}
+
+/** 投稿の詳しい情報（あるものだけ）: { author?, quoted?, replied_to?, urls? } */
+export function sanitizePostDetails(p) {
+  const out = {};
+  const author = sanitizeAuthor(p && p.author);
+  if (author) out.author = author;
+  const quoted = sanitizeQuoted(p && p.quoted);
+  if (quoted) out.quoted = quoted;
+  const rep = sanitizeRepliedTo(p && p.replied_to);
+  if (rep) out.replied_to = rep;
+  const urls = sanitizeUrls(p && p.urls);
+  if (urls.length) out.urls = urls;
   return out;
 }
 

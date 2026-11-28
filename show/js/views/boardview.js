@@ -14,7 +14,8 @@ import {
   boardChips, sanitizeChip, genreShort, materialList, flowSections, flowMinutes, formatHm, resolveDrop, stepTarget, addTargets,
   autoDraftPlan, draftSummary, addablePosts, oldestFirst, postList, groupList, placedCount, toggleSelect, dragIds, groupDraft,
 } from '../board.js';
-import { h, btn, field, postCard, metaCard, genreSticker, embedHost, isEditable, mediaSection } from '../dom.js';
+import { h, btn, field, postCard, metaCard, genreSticker, isEditable } from '../dom.js';
+import { previewPost } from './xcard.js';
 import { scriptFor, topicMarks, refYear, mainTopics, currentTitle, bmInfo, statsLine } from './common.js';
 import { beginPointer, isDragging } from './dnd.js';
 import { contextMenu, nameDialog } from './menu.js';
@@ -1178,10 +1179,12 @@ function embedBox(app, id) {
     return h('div', { class: 'pv-post', dataset: { keep: `pp:${id}${d ? ':ok' : ''}` } }, d ? h('img', { class: 'li-img', src: d.url, alt: m.caption || '追加した画像' }) : h('p', { class: 'muted' }, '画像を読み込み中…'), m.caption ? h('p', { class: 'muted' }, m.caption) : null);
   }
   const p = app.postsById.get(id);
-  const embed = app.ui.view !== 'card';
-  // 写真・動画は埋め込みの下にデータから出す（埋め込みの代わりのカードには出さない＝二重にしない）
-  const own = p ? postCard(p, { refTs: app.ds.refTs, refYear: refYear(app), embedder: null, noActions: true, bm: bmInfo(app, p.id), noMedia: embed }) : metaCard(id, app.linkMetaOf(id), statusUrl(id), null);
-  return h('div', { class: 'pv-post', dataset: { keep: `pp:${id}` } }, embed ? embedHost(id, own, 'pv-embed') : own, embed ? mediaSection(p) : null);
+  // データにある投稿は X と同じ見た目のカード（写真・動画・引用元もデータから）。「X の埋め込みで見る」で公式の埋め込みにも切り替えられる
+  return previewPost(app, id, p, {
+    own: p ? null : metaCard(id, app.linkMetaOf(id), statusUrl(id), null),
+    ownEmbed: p ? postCard(p, { refTs: app.ds.refTs, refYear: refYear(app), embedder: null, noActions: true, bm: bmInfo(app, p.id), noMedia: true }) : null,
+    nowTs: app.ds.refTs, refYear: refYear(app),
+  });
 }
 
 function topicPreview(app, wk, pv) {
@@ -1223,7 +1226,7 @@ function postPreview(app, pv) {
   box.append(h('div', { class: 'row' },
     t && !inTopic ? btn(`＋「${t.name}」に足す`, () => { addPost(app, t.id, pv.id, null); }, 'btn btn-small btn-red', { 'data-key': 'bd-pv-addpost' }) : null,
     t && inTopic ? h('span', { class: 'badge badge-carry' }, `「${t.name}」に入っています`) : null,
-    h('a', { href: statusUrl(pv.id), target: '_blank', rel: 'noopener noreferrer', class: 'btn btn-small btn-ghost' }, 'X で開く')));
+    p ? null : h('a', { href: statusUrl(pv.id), target: '_blank', rel: 'noopener noreferrer', class: 'btn btn-small btn-ghost' }, 'X で開く')));
   if (p || !isImageItem(pv.id)) box.append(embedBox(app, pv.id));
   return box;
 }

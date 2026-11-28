@@ -2828,6 +2828,12 @@ async function main() {
       });
       assert(id, 'media のある投稿');
       await page.evaluate((x) => { const a = window.__show; a.ui.board = { ...(a.ui.board || {}), preview: { kind: 'post', id: x } }; a.render(); }, id);
+      // 既定は X と同じ見た目のカード（写真・動画はカードの中。下の「写真・動画」は出さない）
+      await page.waitForSelector(`[data-key="xcard-${id}"]`, { timeout: 5000 });
+      const inCard = await page.evaluate((x) => ({ n: window.__show.postsById.get(x).media.length, items: document.querySelectorAll(`[data-key="xcard-${x}"] .xc-photo, [data-key="xcard-${x}"] .media-play`).length, sec: Boolean(document.querySelector(`[data-key="pv-media-${x}"]`)) }), id);
+      assert(inCard.items === inCard.n && !inCard.sec, JSON.stringify(inCard));
+      // 「X の埋め込みで見る」→ 埋め込み＋その下にデータの写真・動画
+      await page.click('[data-key="pv-mode"]');
       await page.waitForSelector(`[data-key="pv-media-${id}"]`, { timeout: 5000 });
       const info = await page.evaluate((x) => {
         const m = document.querySelector(`[data-key="pv-media-${x}"]`);
@@ -2835,6 +2841,100 @@ async function main() {
         return { n: p.media.length, items: m.querySelectorAll('.media-thumb, .media-play').length, dup: document.querySelectorAll(`.pv-post .post .media`).length, lb: Boolean(document.getElementById('lightbox')) };
       }, id);
       assert(info.items === info.n && info.dup === 0 && info.lb, JSON.stringify(info));
+      await page.click('[data-key="pv-mode"]');
+      await page.waitForSelector(`[data-key="xcard-${id}"]`);
+      await c.close();
+    });
+
+    await check('X と同じ見た目のカード（編成のプレビュー）: 引用元の枠（文字・写真・押すと開く）・見られない引用元・リンクカード・返信先・写真 1〜4 枚の並べ方・動画の再生・拡大・中身は X で見る・埋め込みとの切り替え（覚える）・HTML のような文字は文字のまま・960／375 で横スクロールなし', async () => {
+      const c = await newCtx();
+      const { page } = await open(c, show);
+      const pv = async (prefix, pg = page) => {
+        const id = await pg.evaluate((t) => { const a = window.__show; const x = a.weekPosts.find((q) => q.text.startsWith(t)); return x ? x.id : null; }, prefix);
+        assert(id, prefix);
+        await pg.evaluate((x) => { const a = window.__show; a.ui.board = { ...(a.ui.board || {}), preview: { kind: 'post', id: x } }; a.render(); }, id);
+        await pg.waitForSelector(`[data-key="xcard-${id}"]`);
+        return { id, sel: `[data-key="xcard-${id}"]` };
+      };
+      await page.evaluate(() => { window.__opened = []; window.__show.openViewer = (u) => window.__opened.push(u); });
+      // 引用（引用元に写真）: 本文の末尾の t.co は隠れて、引用元の枠が出る。名前・本文の HTML のような文字は文字のまま
+      let x = await pv('同伴の待ち合わせ場所で毎回迷う');
+      let info = await page.evaluate((sel) => {
+        const card = document.querySelector(sel);
+        const q = card.querySelector('[data-key="xc-quote"]');
+        return {
+          text: card.querySelector('.xc-text').textContent, name: card.querySelector('.xc-head .xc-name').textContent, verified: Boolean(card.querySelector('.xc-head .xc-verified')),
+          av: (card.querySelector('.xc-head img.xc-av') || {}).src || '', qname: q.querySelector('.xc-name').textContent, qtext: q.querySelector('.xc-qtext').textContent,
+          qhtml: q.querySelectorAll('b, script').length + card.querySelectorAll('img[src="x"]').length, qphotos: q.querySelectorAll('.xc-photo').length, br: q.querySelectorAll('.xc-qtext br').length,
+          open: card.querySelector('[data-key="xc-open"]').getAttribute('href'), metrics: card.querySelector('[data-key="xc-metrics"]').textContent,
+        };
+      }, x.sel);
+      assert(info.text === '同伴の待ち合わせ場所で毎回迷う（サンプル）' && info.name === 'サンプル 同伴' && info.verified && info.av.includes('SAMPLE_ok_avatar'), JSON.stringify(info));
+      assert(info.qname === '<img src=x onerror="alert(2)">引用元さん' && info.qtext.startsWith('待ち合わせ場所の目印の写真です<b>太字じゃない</b>') && info.br === 1 && info.qhtml === 0 && info.qphotos === 1, JSON.stringify(info));
+      assert(/^https:\/\/x\.com\/sample_night_u\d+\/status\/\d+$/.test(info.open) && /\d/.test(info.metrics), JSON.stringify(info));
+      await page.click(`${x.sel} [data-key="xc-quote"] .xc-qtext`);
+      assert((await page.evaluate(() => window.__opened.at(-1))) === 'https://x.com/sample_qsrc/status/2110001700000000001', '引用元を開く');
+      await page.screenshot({ path: path.join(SHOTS, 'xcard-quote-960.png') });
+      // 引用元の写真を押すと拡大（引用元は開かない）
+      const n0 = await page.evaluate(() => window.__opened.length);
+      await page.click(`${x.sel} [data-key="xc-quote"] .xc-photo`);
+      await page.waitForSelector('#lightbox[open]');
+      assert((await page.evaluate(() => window.__opened.length)) === n0, '写真は拡大だけ');
+      await page.keyboard.press('Escape');
+      await page.waitForSelector('#lightbox[open]', { state: 'detached' });
+      // 見られない引用元
+      x = await pv('駅のホームで傘を忘れた');
+      assert((await page.textContent(`${x.sel} [data-key="xc-quote-gone"]`)) === 'このポストは表示できません' && (await page.textContent(`${x.sel} .xc-text`)) === '駅のホームで傘を忘れた（サンプル）' && !(await page.$(`${x.sel} [data-key="xc-more"]`)), 'gone');
+      await page.screenshot({ path: path.join(SHOTS, 'xcard-unavailable-960.png') });
+      // リンクカード（題名の HTML のような文字は文字のまま）・本文の t.co は見やすい表示
+      x = await pv('久しぶりに映画館に行った');
+      info = await page.evaluate((sel) => {
+        const card = document.querySelector(sel);
+        const a = card.querySelector('[data-key="xc-card"]');
+        return { href: a.getAttribute('href'), target: a.target, title: a.querySelector('.xc-card-title').textContent, dom: a.querySelector('.xc-card-dom').textContent, img: Boolean(a.querySelector('img.xc-card-img')), scripts: card.querySelectorAll('script').length, link: card.querySelector('.xc-text a.xc-link').textContent };
+      }, x.sel);
+      assert(info.href === 'https://news.example.com/sample/article-1' && info.target === '_blank' && info.title.startsWith('<script>alert(3)</script>サンプル記事') && info.dom === 'news.example.com' && info.img && info.scripts === 0 && info.link === 'news.example.com/sample/articl…', JSON.stringify(info));
+      await page.screenshot({ path: path.join(SHOTS, 'xcard-linkcard-960.png') });
+      // 返信先
+      x = await pv('@sample_emi88 さんの新店に遊びに行ってきた');
+      assert((await page.textContent(`${x.sel} [data-key="xc-reply"]`)) === '返信先：@sample_emi88' && (await page.getAttribute(`${x.sel} .xc-text a.xc-link`, 'href')) === 'https://x.com/sample_emi88', 'reply');
+      // 写真 1〜4 枚の並べ方
+      for (const [prefix, n] of [['生誕祭のお花が通りまで並んでいて圧巻', 1], ['体入初日に覚えることリスト', 2], ['源氏名を決めるときに画数を気にした', 3], ['名刺の紙質にこだわり始めた', 4]]) {
+        x = await pv(prefix);
+        const g = await page.evaluate((sel) => { const m = document.querySelector(`${sel} .xc-media`); return { cls: m.className, n: m.querySelectorAll('.xc-photo').length, w: m.getBoundingClientRect().width }; }, x.sel);
+        assert(g.cls === `xc-media n${n}` && g.n === n && g.w > 200, `${prefix} ${JSON.stringify(g)}`);
+        if (n === 4) await page.screenshot({ path: path.join(SHOTS, 'xcard-4photos-960.png') });
+        if (n === 1) await page.screenshot({ path: path.join(SHOTS, 'xcard-photo-960.png') });
+      }
+      // 動画: 押すと <video>
+      x = await pv('送りの車でかかっていた曲がよかった');
+      await page.screenshot({ path: path.join(SHOTS, 'xcard-video-960.png') });
+      await page.click(`${x.sel} .xc-video .media-play`);
+      assert(await page.$(`${x.sel} video.media-player`) || await page.$(`${x.sel} .media-ph-row`), 'video');
+      // 末尾にだけ t.co（写真も引用元も無い）→ 中身は X で見る（専用ウィンドウ）
+      x = await pv('香水を変えたら気づいてもらえた');
+      assert((await page.textContent(`${x.sel} .xc-text`)) === '香水を変えたら気づいてもらえた（サンプル）', 't.co を外す');
+      await page.click(`${x.sel} [data-key="xc-more"]`);
+      assert(/\/status\/\d+$/.test(await page.evaluate(() => window.__opened.at(-1))), 'X で見る');
+      assert((await sw(page)) <= 960, 'no h-scroll 960');
+      // 埋め込みとの切り替え（覚える）
+      await page.click('[data-key="pv-mode"]');
+      await page.waitForSelector('.pv-post:not(.is-xcard) .embed-host');
+      assert((await page.textContent('[data-key="pv-mode"]')) === 'X と同じ見た目で見る' && await page.evaluate(() => localStorage.getItem('xtrend-show-pv-mode')) === 'embed', 'embed');
+      await page.reload();
+      await ready(page);
+      await page.evaluate(() => { window.__opened = []; window.__show.openViewer = (u) => window.__opened.push(u); });
+      x = await page.evaluate(() => { const a = window.__show; const p = a.weekPosts.find((q) => q.text.startsWith('同伴の待ち合わせ')); a.ui.board = { ...(a.ui.board || {}), preview: { kind: 'post', id: p.id } }; a.render(); return p.id; });
+      await page.waitForSelector('.pv-post:not(.is-xcard) .embed-host');
+      assert(!(await page.$(`[data-key="xcard-${x}"]`)), '覚えている');
+      await page.click('[data-key="pv-mode"]');
+      await page.waitForSelector(`[data-key="xcard-${x}"]`);
+      // 375
+      await page.setViewportSize({ width: 375, height: 812 });
+      await page.waitForSelector('.bd.is-narrow');
+      x = await pv('名刺の紙質にこだわり始めた');
+      const box = await page.locator(x.sel).boundingBox();
+      assert(box && box.x >= 0 && box.x + box.width <= 375 && (await sw(page)) <= 375, `375 ${JSON.stringify(box)}`);
       await c.close();
     });
 
@@ -3267,6 +3367,8 @@ async function main() {
       assert(await page.isVisible('.bd-left') && await page.$(`${bd.mat(HOST)}.is-sel`) && await page.$('.bd-preview .pv-post'), 'preview col');
       await bd.drag(page, bd.mat(HOST), '[data-key="slot-0"]');
       await bd.drag(page, bd.mat(TOYOKO), '[data-key="zone-category"]');
+      // 埋め込みの表示（X と同じ見た目のカードではなく）で、並べ替えても作り直さないことを確かめる
+      await page.evaluate(() => { window.__show.ui.pvMode = 'embed'; });
       await page.click(bd.flow(TOYOKO));
       await page.waitForFunction(() => { const e = document.querySelector('[data-key="bd-pv-title"]'); return e && e.textContent === 'トー横'; });
       const emb = await page.evaluate(() => { const h = document.querySelector('.bd-preview .embed-host'); return h ? h.dataset.embedId : null; });

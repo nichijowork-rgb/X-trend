@@ -222,6 +222,53 @@ for (const [p, reason] of picks) {
   p.show_pick = true;
   if (reason) p.show_pick_reason = reason;
 }
+// ---- X と同じ見た目のカード（プレビュー）の確認用: 投稿者・引用元・返信先・本文のリンク・写真 2〜4 枚・動画（乱数は使わない＝ id・並びは同じ）
+// 形は docs/BOT_POST_DETAILS_REQUEST.md。画像は pbs.twimg.com の SAMPLE_ok_（E2E で画像を返す）、動画は video.twimg.com（E2E では遮断）
+const photo = (name, w = 1200, h = 900) => ({ type: 'photo', url: `https://pbs.twimg.com/media/SAMPLE_ok_${name}.jpg`, width: w, height: h, alt_text: `サンプル画像 ${name}` });
+const author = (p, name, extra = {}) => { p.author = { name, username: p.user, profile_image_url: null, verified: false, ...extra }; };
+for (const p of posts.filter((x) => x.user.startsWith('sample_host_') && x.ts >= WEEK_START)) author(p, `サンプル ${p.user.replace(/^sample_host_/, '')}`);
+const at = (prefix) => { const p = byText(prefix); if (!p) throw new Error(`sample: ${prefix}`); return p; };
+{
+  // 引用（引用元に写真あり）。末尾の t.co は引用元を指す（カードでは隠れて、引用元の枠が出る）
+  const p = at('同伴の待ち合わせ場所で毎回迷う');
+  author(p, 'サンプル 同伴', { profile_image_url: 'https://pbs.twimg.com/profile_images/SAMPLE_ok_avatar_normal.jpg', verified: true });
+  p.text += ' https://t.co/sQuote1';
+  p.urls = [{ url: 'https://t.co/sQuote1', expanded_url: 'https://x.com/sample_qsrc/status/2110001700000000001', display_url: 'x.com/sample_qsrc/…' }];
+  p.quoted = {
+    id: '2110001700000000001', url: 'https://x.com/sample_qsrc/status/2110001700000000001',
+    author: { name: '<img src=x onerror="alert(2)">引用元さん', username: 'sample_qsrc', profile_image_url: null, verified: false },
+    text: '待ち合わせ場所の目印の写真です<b>太字じゃない</b>\n2 行目（サンプルの引用元）', created_jst: '2026-10-13T20:00:00+09:00',
+    media: [photo('quote', 1200, 800)], metrics: { impression_count: 54000, like_count: 320, retweet_count: 12, reply_count: 4 },
+  };
+}
+{
+  // 引用元が見られない（削除・非公開）
+  const p = at('駅のホームで傘を忘れた');
+  p.text += ' https://t.co/sQuote2';
+  p.quoted = { id: '2110001700000000002', unavailable: true };
+}
+{
+  // リンクカード（記事。題名に HTML のような文字）
+  const p = at('久しぶりに映画館に行った');
+  author(p, 'サンプル 映画好き');
+  p.text += ' https://t.co/sLink1';
+  p.urls = [{ url: 'https://t.co/sLink1', expanded_url: 'https://news.example.com/sample/article-1', display_url: 'news.example.com/sample/articl…',
+    title: '<script>alert(3)</script>サンプル記事のタイトル（映画館の新しい楽しみ方）', description: 'サンプルの記事の説明です。', image: 'https://pbs.twimg.com/news_img/SAMPLE_ok_news.jpg' }];
+}
+{
+  // 返信
+  const p = at('@sample_emi88 さんの新店に遊びに行ってきた');
+  author(p, 'サンプル すみれ');
+  p.replied_to = { id: posts.find((x) => x.user === 'sample_emi88').id, username: 'sample_emi88' };
+}
+// 写真 2・3・4 枚・動画・本文の末尾にだけ t.co（引用やリンクの中身は X で見る）
+at('体入初日に覚えることリスト').media = [photo('two_a'), photo('two_b')];
+at('源氏名を決めるときに画数を気にした').media = [photo('three_a', 900, 1200), photo('three_b'), photo('three_c')];
+at('名刺の紙質にこだわり始めた').media = [photo('four_a'), photo('four_b'), photo('four_c'), photo('four_d')];
+at('送りの車でかかっていた曲がよかった').media = [{ type: 'video', preview_image_url: 'https://pbs.twimg.com/ext_tw_video_thumb/SAMPLE_ok_video.jpg', width: 1280, height: 720,
+  variants: [{ content_type: 'video/mp4', bit_rate: 832000, url: 'https://video.twimg.com/ext_tw_video/sample/vid/640x360/sample.mp4' }] }];
+at('香水を変えたら気づいてもらえた').text += ' https://t.co/sBare1';
+
 const idsOf = (pred) => posts.filter((p) => p.ts >= WEEK_START && pred(p)).map((p) => p.id);
 const botTopics = {
   generated_at: GENERATED_AT,

@@ -14,7 +14,8 @@ import {
   folderRows, buildTree, selectClick, selectAllRows, pruneSelection, isDropTarget, applyDrop, makeGroup, createEmptyGroup,
   renameTopic, isFolderTopic, placeOf, isNightGenre, topicsOfRows,
 } from '../folders.js';
-import { h, btn, badge, field, postCard, linkCard, metaCard, genreSticker, embedHost, isEditable, mediaSection } from '../dom.js';
+import { h, btn, badge, field, postCard, linkCard, metaCard, genreSticker, isEditable } from '../dom.js';
+import { previewPost } from './xcard.js';
 import { scriptFor, topicMarks, refYear, mainTopics, currentTitle, bmInfo, statsLine, botMarks, pickReason, outsideLabel } from './common.js';
 import { beginPointer, isDragging } from './dnd.js';
 import { contextMenu, moveDialog, nameDialog } from './menu.js';
@@ -908,9 +909,11 @@ function postPreview(app, wk, row) {
     p && p._genreOverride ? h('span', { class: 'badge badge-me' }, `ジャンル上書き（元：${genreLabel(app.origGenreOf(row.id))}）`) : null));
   const pr = pickReason(app, row.id);
   if (pr != null) box.append(pickNote(pr));
-  const embed = app.ui.view !== 'card';
-  const own = p ? postCard(p, { refTs: app.ds.refTs, refYear: refYear(app), embedder: null, noActions: true, bm: bmInfo(app, p.id), noMedia: embed }) : metaCard(row.id, app.linkMetaOf(row.id), statusUrl(row.id), null);
-  box.append(h('div', { class: 'pv-post', dataset: { keep: `pp:${row.id}` } }, embed ? embedHost(row.id, own, 'pv-embed') : own, embed ? mediaSection(p) : null));
+  box.append(previewPost(app, row.id, p, {
+    own: p ? null : metaCard(row.id, app.linkMetaOf(row.id), statusUrl(row.id), null),
+    ownEmbed: p ? postCard(p, { refTs: app.ds.refTs, refYear: refYear(app), embedder: null, noActions: true, bm: bmInfo(app, p.id), noMedia: true }) : null,
+    nowTs: app.ds.refTs, refYear: refYear(app),
+  }));
   box.append(h('div', { class: 'pv-actions' },
     field('ジャンル', genreSelect(app, [row], genre, 'pv-genre')),
     h('div', { class: 'row' },
@@ -987,9 +990,12 @@ function topicPreview(app, wk, row) {
   const id = t.stats.topPostId || t.linkId || null;
   if (id) {
     const p = app.postsById.get(id);
-    const own = p ? postCard(p, { refTs: app.ds.refTs, refYear: refYear(app), noActions: true, bm: bmInfo(app, p.id) }) : linkCard(id, statusUrl(id), null);
     box.append(h('h4', { class: 'pv-sub' }, `代表投稿（${t.stats.count}件中）`),
-      h('div', { class: 'pv-post', dataset: { keep: `pp:${id}` } }, app.ui.view !== 'card' ? embedHost(id, own, 'pv-embed') : own));
+      previewPost(app, id, p, {
+        own: p ? null : linkCard(id, statusUrl(id), null),
+        ownEmbed: p ? postCard(p, { refTs: app.ds.refTs, refYear: refYear(app), noActions: true, bm: bmInfo(app, p.id), noMedia: true }) : null,
+        nowTs: app.ds.refTs, refYear: refYear(app),
+      }));
   }
   return box;
 }

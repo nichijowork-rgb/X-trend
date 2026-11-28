@@ -8,6 +8,7 @@ import {
   linkifySegments, isSafeHttpUrl, highlightSegments, serializeState, parseState, DEFAULT_STATE,
   categorySlot, hashString, KNOWN_CATEGORY_SLOTS, SPARE_SLOTS, isFilterActive, topAccounts, countByCategory,
   niceTicks, isAllowedMediaUrl, sanitizeMedia, bestMp4, embedTweetId, PERIODS, LEGACY_PERIOD_ALIASES,
+  sanitizeAuthor, sanitizeQuoted, sanitizeRepliedTo, sanitizeUrls, sanitizePostDetails, isPbsImageUrl, isXStatusUrl,
   categoryMatcher, isUnclassified, inGroup, individualChipCategories, categoryLabel, normalizeCategorySelection, groupCategories,
   chooseRefTs, nextScheduledUpdate, isUpdateDelayed, viewsPerHour, formatPace, SORTS,
   normalizeReports, filterNightRising, pickReport, hitRateText, hitRatio, formatRisingPace, formatBeforeAfter, weekKey,
@@ -626,4 +627,48 @@ test('sizedImageUrl: pbs.twimg.com の画像だけサイズ指定 URL に変え�
   assert.equal(sizedImageUrl('https://pbs.twimg.com/ext_tw_video_thumb/1/pu/img/X.jpeg', 'small'), 'https://pbs.twimg.com/ext_tw_video_thumb/1/pu/img/X?format=jpg&name=small');
   assert.equal(sizedImageUrl('https://video.twimg.com/a.mp4', 'small'), 'https://video.twimg.com/a.mp4');
   assert.equal(sizedImageUrl('not a url', 'small'), 'not a url');
+});
+
+test('投稿の詳しい情報（任意）: 投稿者・引用元・返信先・リンクを確かめる（許可外の URL は捨てる・長さを切る・無ければ項目ごと無し）', () => {
+  assert.equal(isPbsImageUrl('https://pbs.twimg.com/profile_images/1/a_normal.jpg'), true);
+  for (const bad of ['http://pbs.twimg.com/a.jpg', 'https://video.twimg.com/a.mp4', 'https://evil.com/pbs.twimg.com/a.jpg', 'https://u:p@pbs.twimg.com/a.jpg', 'javascript:alert(1)', null]) assert.equal(isPbsImageUrl(bad), false, String(bad));
+  assert.equal(isXStatusUrl('https://x.com/abc_1/status/2125000000000000001'), true);
+  assert.equal(isXStatusUrl('https://twitter.com/i/web/status/2125000000000000001'), true);
+  for (const bad of ['http://x.com/a/status/123456', 'https://x.com/a/likes', 'https://evil.com/a/status/123456', 'https://x.com/a/status/12345a', 'https://x.com/a/b/status/123456', 'javascript:alert(1)']) assert.equal(isXStatusUrl(bad), false, bad);
+  // 投稿者
+  assert.deepEqual(sanitizeAuthor({ name: ' 表示名\u0007 ', username: '@sample_user', profile_image_url: 'https://pbs.twimg.com/p.jpg', verified: true }), { name: '表示名', username: 'sample_user', profile_image_url: 'https://pbs.twimg.com/p.jpg', verified: true });
+  const a = sanitizeAuthor({ name: 'x'.repeat(200), username: 'has space', profile_image_url: 'https://evil.com/p.jpg', verified: 'yes' });
+  assert.deepEqual([a.name.length, a.username, a.profile_image_url, a.verified], [80, null, null, false]);
+  assert.equal(sanitizeAuthor({ username: 'toolongusername_123' }), null, '@ID が長すぎ・名前なし');
+  assert.equal(sanitizeAuthor('x'), null);
+  // 引用元
+  const q = sanitizeQuoted({ id: '2125000000000000001', url: 'https://x.com/other/status/2125000000000000001', text: '一行目\n二行目' + 'あ'.repeat(2000), created_jst: '2026-11-27T21:10:00+09:00',
+    author: { name: '<img src=x>', username: 'other' }, media: [{ type: 'photo', url: 'https://pbs.twimg.com/media/q.jpg' }, { type: 'photo', url: 'https://evil.com/q.jpg' }],
+    metrics: { like_count: 5, impression_count: '120', retweet_count: -1, extra: 9 } });
+  assert.equal(q.text.length, 1200);
+  assert.ok(q.text.startsWith('一行目\n二行目'), '改行は残す');
+  assert.deepEqual([q.id, q.url, q.unavailable, q.author.name, q.media.length, q.metrics.like_count, q.metrics.impression_count, q.metrics.retweet_count, 'extra' in q.metrics, Number.isFinite(q.ts)], ['2125000000000000001', 'https://x.com/other/status/2125000000000000001', false, '<img src=x>', 1, 5, 120, null, false, true]);
+  assert.deepEqual(sanitizeQuoted({ id: '2125000000000000001', unavailable: true, text: '見えない' }), { id: '2125000000000000001', url: null, unavailable: true });
+  assert.equal(sanitizeQuoted({ id: 'abc' }), null);
+  assert.equal(sanitizeQuoted({ id: '123', url: 'javascript:alert(1)' }), null, 'id が短い');
+  assert.equal(sanitizeQuoted({ id: '2125000000000000001', url: 'javascript:alert(1)' }).url, null);
+  // 返信先
+  assert.deepEqual(sanitizeRepliedTo({ id: '2124000000000000001', username: '@someone' }), { id: '2124000000000000001', username: 'someone' });
+  assert.deepEqual(sanitizeRepliedTo({ username: 'a b' }), null);
+  // リンク（t.co だけ・最大 10）
+  const u = sanitizeUrls([
+    { url: 'https://t.co/abc123', expanded_url: 'https://news.example.com/a', display_url: 'news.example.com/a' + 'x'.repeat(200), title: 't'.repeat(300), description: 'd'.repeat(400), image: 'https://pbs.twimg.com/news_img/1.jpg' },
+    { url: 'https://evil.com/abc', expanded_url: 'https://a.example' },
+    { url: 'https://t.co/x?y=1' },
+    { url: 'https://t.co/def', expanded_url: 'javascript:alert(1)', image: 'https://evil.com/i.jpg' },
+    ...Array.from({ length: 20 }, (_, i) => ({ url: `https://t.co/n${i}` })),
+  ]);
+  assert.equal(u.length, 10);
+  assert.deepEqual([u[0].display_url.length, u[0].title.length, u[0].description.length, u[0].image], [120, 200, 300, 'https://pbs.twimg.com/news_img/1.jpg']);
+  assert.deepEqual([u[1].url, u[1].expanded_url, u[1].image], ['https://t.co/def', null, null]);
+  // まとめ: 無いものは項目ごと無し。normalizeDataset でも残る（ダッシュボードはこれまでどおり）
+  assert.deepEqual(sanitizePostDetails({}), {});
+  const ds = normalizeDataset({ posts: [{ id: '1', text: 'x', author: { username: 'abc' }, replied_to: { username: 'r' }, quoted: { id: '2125000000000000001', unavailable: true }, urls: [{ url: 'https://t.co/a' }] }, { id: '2', text: 'y' }] });
+  assert.deepEqual(Object.keys(ds.posts.find((p) => p.id === '1')).filter((k) => ['author', 'quoted', 'replied_to', 'urls'].includes(k)).sort(), ['author', 'quoted', 'replied_to', 'urls']);
+  assert.ok(!('author' in ds.posts.find((p) => p.id === '2')) && !('urls' in ds.posts.find((p) => p.id === '2')));
 });

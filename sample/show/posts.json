@@ -30,7 +30,13 @@
    "matched_terms": [
     "ホスト"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル shin16",
+    "username": "sample_host_shin16",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001792063547077",
@@ -117,12 +123,28 @@
     "quote_count": 27,
     "bookmark_count": 124
    },
-   "text": "久しぶりに映画館に行った（サンプル）",
+   "text": "久しぶりに映画館に行った（サンプル） https://t.co/sLink1",
    "categories": [
     "その他"
    ],
    "matched_terms": [],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル 映画好き",
+    "username": "sample_misc_35",
+    "profile_image_url": null,
+    "verified": false
+   },
+   "urls": [
+    {
+     "url": "https://t.co/sLink1",
+     "expanded_url": "https://news.example.com/sample/article-1",
+     "display_url": "news.example.com/sample/articl…",
+     "title": "<script>alert(3)</script>サンプル記事のタイトル（映画館の新しい楽しみ方）",
+     "description": "サンプルの記事の説明です。",
+     "image": "https://pbs.twimg.com/news_img/SAMPLE_ok_news.jpg"
+    }
+   ]
   },
   {
    "id": "2110001792051663009",
@@ -169,7 +191,13 @@
    "matched_terms": [
     "ホスト"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル jin17",
+    "username": "sample_host_jin17",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001792048022045",
@@ -465,7 +493,13 @@
    "matched_terms": [
     "ホスト"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル shin12",
+    "username": "sample_host_shin12",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001792006510072",
@@ -604,7 +638,13 @@
    "matched_terms": [
     "ホスト"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル ren11",
+    "username": "sample_host_ren11",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001791982085078",
@@ -740,7 +780,13 @@
    "matched_terms": [
     "ホスト"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル jin13",
+    "username": "sample_host_jin13",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001791974117062",
@@ -763,7 +809,13 @@
    "matched_terms": [
     "歌舞伎町"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル u118",
+    "username": "sample_host_u118",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001791973470085",
@@ -807,7 +859,30 @@
    "matched_terms": [
     "ホスト"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/SAMPLE_ok_three_a.jpg",
+     "width": 900,
+     "height": 1200,
+     "alt_text": "サンプル画像 three_a"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/SAMPLE_ok_three_b.jpg",
+     "width": 1200,
+     "height": 900,
+     "alt_text": "サンプル画像 three_b"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/SAMPLE_ok_three_c.jpg",
+     "width": 1200,
+     "height": 900,
+     "alt_text": "サンプル画像 three_c"
+    }
+   ]
   },
   {
    "id": "2110001791962443055",
@@ -915,14 +990,54 @@
     "quote_count": 152,
     "bookmark_count": 495
    },
-   "text": "同伴の待ち合わせ場所で毎回迷う（サンプル）",
+   "text": "同伴の待ち合わせ場所で毎回迷う（サンプル） https://t.co/sQuote1",
    "categories": [
     "ホスト"
    ],
    "matched_terms": [
     "ホスト"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル 同伴",
+    "username": "sample_night_u100",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/SAMPLE_ok_avatar_normal.jpg",
+    "verified": true
+   },
+   "urls": [
+    {
+     "url": "https://t.co/sQuote1",
+     "expanded_url": "https://x.com/sample_qsrc/status/2110001700000000001",
+     "display_url": "x.com/sample_qsrc/…"
+    }
+   ],
+   "quoted": {
+    "id": "2110001700000000001",
+    "url": "https://x.com/sample_qsrc/status/2110001700000000001",
+    "author": {
+     "name": "<img src=x onerror=\"alert(2)\">引用元さん",
+     "username": "sample_qsrc",
+     "profile_image_url": null,
+     "verified": false
+    },
+    "text": "待ち合わせ場所の目印の写真です<b>太字じゃない</b>\n2 行目（サンプルの引用元）",
+    "created_jst": "2026-10-13T20:00:00+09:00",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/SAMPLE_ok_quote.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt_text": "サンプル画像 quote"
+     }
+    ],
+    "metrics": {
+     "impression_count": 54000,
+     "like_count": 320,
+     "retweet_count": 12,
+     "reply_count": 4
+    }
+   }
   },
   {
    "id": "2110001791934152033",
@@ -959,12 +1074,16 @@
     "quote_count": 72,
     "bookmark_count": 374
    },
-   "text": "駅のホームで傘を忘れた（サンプル）",
+   "text": "駅のホームで傘を忘れた（サンプル） https://t.co/sQuote2",
    "categories": [
     "その他"
    ],
    "matched_terms": [],
-   "is_watched": false
+   "is_watched": false,
+   "quoted": {
+    "id": "2110001700000000002",
+    "unavailable": true
+   }
   },
   {
    "id": "2110001791914853065",
@@ -1111,7 +1230,13 @@
    "matched_terms": [
     "歌舞伎町"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル u122",
+    "username": "sample_host_u122",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001791883643069",
@@ -1205,7 +1330,29 @@
    "matched_terms": [
     "歌舞伎町"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル u102",
+    "username": "sample_host_u102",
+    "profile_image_url": null,
+    "verified": false
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/SAMPLE_ok_two_a.jpg",
+     "width": 1200,
+     "height": 900,
+     "alt_text": "サンプル画像 two_a"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/SAMPLE_ok_two_b.jpg",
+     "width": 1200,
+     "height": 900,
+     "alt_text": "サンプル画像 two_b"
+    }
+   ]
   },
   {
    "id": "2110001791838532064",
@@ -1251,7 +1398,22 @@
    "matched_terms": [
     "キャバ嬢"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/SAMPLE_ok_video.jpg",
+     "width": 1280,
+     "height": 720,
+     "variants": [
+      {
+       "content_type": "video/mp4",
+       "bit_rate": 832000,
+       "url": "https://video.twimg.com/ext_tw_video/sample/vid/640x360/sample.mp4"
+      }
+     ]
+    }
+   ]
   },
   {
    "id": "2110001791824120022",
@@ -1366,7 +1528,13 @@
    "matched_terms": [
     "歌舞伎町"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル u114",
+    "username": "sample_host_u114",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001791799421059",
@@ -1501,7 +1669,13 @@
    "matched_terms": [
     "ホスト"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル xss01",
+    "username": "sample_host_xss01",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001791769464006",
@@ -1524,7 +1698,13 @@
    "matched_terms": [
     "ホスト"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル ren15",
+    "username": "sample_host_ren15",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001791761367054",
@@ -1547,7 +1727,13 @@
    "matched_terms": [
     "歌舞伎町"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル u110",
+    "username": "sample_host_u110",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001791758982081",
@@ -1591,7 +1777,13 @@
    "matched_terms": [
     "歌舞伎町"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル u126",
+    "username": "sample_host_u126",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001791750629016",
@@ -1706,7 +1898,13 @@
    "matched_terms": [
     "ホスト"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル kai10",
+    "username": "sample_host_kai10",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001791727618010",
@@ -1752,7 +1950,13 @@
    "matched_terms": [
     "ホスト"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル kai14",
+    "username": "sample_host_kai14",
+    "profile_image_url": null,
+    "verified": false
+   }
   },
   {
    "id": "2110001791707253043",
@@ -1798,7 +2002,17 @@
    "matched_terms": [
     "ラウンジ"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル すみれ",
+    "username": "sample_sumire89",
+    "profile_image_url": null,
+    "verified": false
+   },
+   "replied_to": {
+    "id": "2110001791876547040",
+    "username": "sample_emi88"
+   }
   },
   {
    "id": "2110001791685203012",
@@ -1837,7 +2051,7 @@
     "quote_count": 17,
     "bookmark_count": 118
    },
-   "text": "香水を変えたら気づいてもらえた（サンプル）",
+   "text": "香水を変えたら気づいてもらえた（サンプル） https://t.co/sBare1",
    "categories": [
     "ホスト"
    ],
@@ -1867,7 +2081,43 @@
    "matched_terms": [
     "歌舞伎町"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "author": {
+    "name": "サンプル u106",
+    "username": "sample_host_u106",
+    "profile_image_url": null,
+    "verified": false
+   },
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/SAMPLE_ok_four_a.jpg",
+     "width": 1200,
+     "height": 900,
+     "alt_text": "サンプル画像 four_a"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/SAMPLE_ok_four_b.jpg",
+     "width": 1200,
+     "height": 900,
+     "alt_text": "サンプル画像 four_b"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/SAMPLE_ok_four_c.jpg",
+     "width": 1200,
+     "height": 900,
+     "alt_text": "サンプル画像 four_c"
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/SAMPLE_ok_four_d.jpg",
+     "width": 1200,
+     "height": 900,
+     "alt_text": "サンプル画像 four_d"
+    }
+   ]
   },
   {
    "id": "2110001791670007039",
