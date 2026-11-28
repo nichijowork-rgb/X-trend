@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:28:58+09:00",
+  "generated_at": "2026-11-29T00:34:00+09:00",
   "week": "2026-11-28",
   "genre_overrides": [],
   "topic_edits": [
@@ -89,6 +89,20 @@
       "post_ids": [
         "2124306876858843305",
         "2124669266414723343"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
+      "topic_id": "c:2124330031652429944",
+      "source": "site",
+      "name": "@jam95jp の話題",
+      "genre": "歌舞伎町",
+      "post_ids": [
+        "2124330031652429944",
+        "2125537988373311599"
       ],
       "deleted": false,
       "edits": [
@@ -256,6 +270,20 @@
       ]
     },
     {
+      "topic_id": "c:2124842205894627372",
+      "source": "site",
+      "name": "「ラストコールにチックグループが並んでるか謎」令和みなが反応",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2124842205894627372",
+        "2125403025422569501"
+      ],
+      "deleted": false,
+      "edits": [
+        "rename"
+      ]
+    },
+    {
       "topic_id": "c:2124864947167670336",
       "source": "site",
       "name": "NVIDIA Board reinsta…",
@@ -375,12 +403,12 @@
       "name": "@deathdolnote の話題",
       "genre": "夜職その他",
       "post_ids": [
-        "2125449209528963187",
         "2125480473807974692"
       ],
       "deleted": false,
       "edits": [
-        "posts"
+        "posts",
+        "shelve"
       ]
     },
     {
@@ -394,7 +422,8 @@
       ],
       "deleted": false,
       "edits": [
-        "rename"
+        "rename",
+        "shelve"
       ]
     },
     {
@@ -419,6 +448,20 @@
       "post_ids": [
         "2125167562396946831",
         "2125167572362621252"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
+      "topic_id": "c:2125173664891261310",
+      "source": "site",
+      "name": "@5l2d4d の話題",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2125173664891261310",
+        "2125173667835560070"
       ],
       "deleted": false,
       "edits": [
@@ -614,7 +657,8 @@
       "post_ids": [],
       "deleted": false,
       "edits": [
-        "posts"
+        "posts",
+        "shelve"
       ]
     },
     {
@@ -854,6 +898,19 @@
       "genre": "夜職その他",
       "post_ids": [
         "2125735356679307351"
+      ],
+      "deleted": false,
+      "edits": [
+        "posts"
+      ]
+    },
+    {
+      "topic_id": "p:2125926387269918871",
+      "source": "site",
+      "name": "ホストコールジャッジでまたアレスさんが自…",
+      "genre": "ホスト",
+      "post_ids": [
+        "2125926387269918871"
       ],
       "deleted": false,
       "edits": [
