@@ -1,6 +1,6 @@
 // DOM ヘルパー（番組サイト）。外部テキストは必ず textContent で入れる（innerHTML は使わない）。
 import { formatCompact, formatDateTime, formatPace, isSafeHttpUrl, UNKNOWN } from '../../assets/js/core.js';
-import { sizedImageUrl } from '../../assets/js/media.js';
+import { renderMedia } from '../../assets/js/media.js';
 import { statusUrl, genreLabel } from './logic.js';
 import { genreIcon } from './icons.js';
 import { TEXT } from './config.js';
@@ -84,21 +84,17 @@ export function metricRow(post) {
  * 本文は textContent。画像は最初の写真（またはサムネイル）を小サイズ・lazy で1枚だけ。
  */
 export function postCard(post, opts = {}) {
-  const { refTs, refYear = null, embedder = null, compact = false, noActions = false, mark = null, bm = null } = opts;
+  const { refTs, refYear = null, embedder = null, compact = false, noActions = false, mark = null, bm = null, noMedia = false } = opts;
   const card = h('article', { class: `post${compact ? ' is-compact' : ''}`, dataset: { id: post.id } });
   card.append(h('header', { class: 'post-head' },
     h('span', { class: 'post-user' }, post.user ? `@${post.user}` : UNKNOWN),
     h('time', { class: 'post-time' }, formatDateTime(post.created_jst, post.ts, refYear)),
     mark));
   card.append(h('p', { class: 'post-text' }, post.text || '（本文なし）'));
-  const m = (post.media || []).find((x) => x.type === 'photo' ? x.url : x.preview);
-  if (m && !compact) {
-    const src = sizedImageUrl(m.type === 'photo' ? m.url : m.preview, 'small');
-    const img = h('img', { class: 'post-img', loading: 'lazy', decoding: 'async', alt: m.alt || '添付画像', referrerPolicy: 'no-referrer' });
-    if (m.width && m.height) { img.width = m.width; img.height = m.height; }
-    img.addEventListener('error', () => img.replaceWith(h('span', { class: 'post-img-ph' }, '画像を読み込めませんでした')));
-    img.src = src;
-    card.append(img);
+  if (!compact && !noMedia) {
+    // 写真は全部（押すと拡大）、動画・GIF はその場で再生（mp4 が無ければ X で再生）
+    const box = renderMedia(post.media, postUrl(post));
+    if (box) card.append(box);
   }
   card.append(metricRow(post));
   if (bm) card.append(h('p', { class: 'post-bm' }, '★ブックマーク：数値はブックマーク時点（以後は更新されません）'));
@@ -200,6 +196,20 @@ export function embedHost(id, fallback, cls = '', opts = {}) {
     host.__checkTall = () => { requestAnimationFrame(check); setTimeout(check, 1500); };
   }
   return host;
+}
+
+/**
+ * プレビューの「写真・動画」: データ（posts.json の media）から、写真は全部（押すと拡大）・動画はその場で再生。
+ * X の埋め込みが読めないときや、刺激の強い内容としてメディアを隠されたときにも見られるように、埋め込みとは別に出す。無ければ null
+ */
+export function mediaSection(post) {
+  if (!post || !Array.isArray(post.media) || !post.media.length) return null;
+  const box = renderMedia(post.media, postUrl(post));
+  if (!box) return null;
+  const n = post.media.length;
+  const vids = post.media.filter((x) => x.type !== 'photo').length;
+  const label = vids && vids < n ? `写真・動画（${n}）` : vids ? `動画（${n}）` : `写真（${n}）`;
+  return h('div', { class: 'pv-media', dataset: { key: `pv-media-${post.id}` } }, h('p', { class: 'pv-media-h' }, label), box);
 }
 
 /** root 内の未開始の埋め込みを embedder に登録する（画面に近づいたものだけ数件ずつ生成される） */

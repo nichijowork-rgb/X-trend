@@ -1543,3 +1543,57 @@ body.is-dragging .toast { opacity: .12; }
 .bd.is-narrow .bd-selbar { position: sticky; bottom: 8px; z-index: 11; }
 .pt-back { text-decoration: none; }
 
+/* ---------- 添付メディア（写真・動画。ダッシュボードと同じ部品 assets/js/media.js。2026-11-28） ---------- */
+.media { display: grid; gap: 8px; margin-top: 10px; }
+.media-grid { display: grid; gap: 4px; border-radius: 12px; overflow: hidden; max-width: 560px; }
+.media-grid.n1 { grid-template-columns: 1fr; }
+.media-grid.n2 { grid-template-columns: 1fr 1fr; }
+.media-grid.n3 { grid-template-columns: 1fr 1fr; }
+.media-grid.n3 > :first-child { grid-row: span 2; }
+.media-grid.n4 { grid-template-columns: 1fr 1fr; }
+.media-thumb {
+  display: block; position: relative; padding: 0; border: 0; margin: 0; cursor: zoom-in;
+  background: #2c2c34; min-height: 120px; aspect-ratio: 16 / 10; overflow: hidden; width: 100%;
+}
+.media-grid.n1 .media-thumb { aspect-ratio: auto; max-height: 420px; }
+.media-grid.n3 > :first-child { aspect-ratio: auto; }
+.media-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.media-grid.n1 .media-thumb img { height: auto; max-height: 420px; }
+.media-thumb.is-broken { cursor: default; }
+.media-ph {
+  display: flex; align-items: center; justify-content: center; text-align: center; gap: 4px;
+  width: 100%; height: 100%; min-height: 120px; padding: 12px;
+  color: var(--muted); font-size: 12px; background: repeating-linear-gradient(135deg, var(--surface-2) 0 10px, #2c2c34 10px 20px);
+}
+.media-ph-row { min-height: 64px; border-radius: 12px; flex-wrap: wrap; }
+.media-video { max-width: 560px; }
+.media-play {
+  position: relative; display: block; width: 100%; padding: 0; border: 0; border-radius: 12px; overflow: hidden;
+  background: #2c2c34; cursor: pointer; aspect-ratio: 16 / 9; color: inherit; text-decoration: none;
+}
+.media-play img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.play-badge {
+  position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%);
+  display: inline-flex; align-items: center; gap: 6px; min-height: var(--tap); padding: 0 16px; border-radius: 999px;
+  background: rgba(10, 7, 18, .78); color: #fff; font-size: 14px; font-weight: 700; white-space: nowrap;
+  box-shadow: 0 0 0 1px rgba(255, 255, 255, .25);
+}
+.media-play:hover .play-badge, .media-play:focus-visible .play-badge { box-shadow: 0 0 0 2px var(--yellow); }
+.media-player { width: 100%; max-height: 480px; border-radius: 12px; background: #000; display: block; }
+
+/* ---------- ライトボックス ---------- */
+.lightbox {
+  width: 100vw; height: 100vh; max-width: 100vw; max-height: 100vh; margin: 0; padding: 16px;
+  border: 0; background: rgba(5, 3, 10, .92); color: #fff;
+}
+.lightbox[open] { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; }
+.lightbox::backdrop { background: rgba(5, 3, 10, .6); }
+.lb-body { flex: 1; min-height: 0; width: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; }
+.lb-body img { max-width: 100%; max-height: calc(100vh - 140px); object-fit: contain; border-radius: 8px; }
+.lb-caption, .lb-error { font-size: 13px; color: #ddd; max-width: 720px; text-align: center; }
+.lb-close { background: rgba(255, 255, 255, .1); color: #fff; border-color: rgba(255, 255, 255, .3); }
+
+/* プレビューの「写真・動画」（埋め込みの下にデータから） */
+.pv-media { margin-top: 10px; }
+.pv-media-h { font-size: 12px; font-weight: 800; color: var(--muted); margin-bottom: 4px; }
+.pv-post .media-grid, .pv-post .media-video { max-width: 560px; }

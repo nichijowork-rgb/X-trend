@@ -14,7 +14,7 @@ import {
   boardChips, sanitizeChip, genreShort, materialList, flowSections, flowMinutes, formatHm, resolveDrop, stepTarget, addTargets,
   autoDraftPlan, draftSummary, addablePosts, oldestFirst, postList, groupList, placedCount, toggleSelect, dragIds, groupDraft,
 } from '../board.js';
-import { h, btn, field, postCard, metaCard, genreSticker, embedHost, isEditable } from '../dom.js';
+import { h, btn, field, postCard, metaCard, genreSticker, embedHost, isEditable, mediaSection } from '../dom.js';
 import { scriptFor, topicMarks, refYear, mainTopics, currentTitle, bmInfo, statsLine } from './common.js';
 import { beginPointer, isDragging } from './dnd.js';
 import { contextMenu, nameDialog } from './menu.js';
@@ -1178,8 +1178,10 @@ function embedBox(app, id) {
     return h('div', { class: 'pv-post', dataset: { keep: `pp:${id}${d ? ':ok' : ''}` } }, d ? h('img', { class: 'li-img', src: d.url, alt: m.caption || '追加した画像' }) : h('p', { class: 'muted' }, '画像を読み込み中…'), m.caption ? h('p', { class: 'muted' }, m.caption) : null);
   }
   const p = app.postsById.get(id);
-  const own = p ? postCard(p, { refTs: app.ds.refTs, refYear: refYear(app), embedder: null, noActions: true, bm: bmInfo(app, p.id) }) : metaCard(id, app.linkMetaOf(id), statusUrl(id), null);
-  return h('div', { class: 'pv-post', dataset: { keep: `pp:${id}` } }, app.ui.view !== 'card' ? embedHost(id, own, 'pv-embed') : own);
+  const embed = app.ui.view !== 'card';
+  // 写真・動画は埋め込みの下にデータから出す（埋め込みの代わりのカードには出さない＝二重にしない）
+  const own = p ? postCard(p, { refTs: app.ds.refTs, refYear: refYear(app), embedder: null, noActions: true, bm: bmInfo(app, p.id), noMedia: embed }) : metaCard(id, app.linkMetaOf(id), statusUrl(id), null);
+  return h('div', { class: 'pv-post', dataset: { keep: `pp:${id}` } }, embed ? embedHost(id, own, 'pv-embed') : own, embed ? mediaSection(p) : null);
 }
 
 function topicPreview(app, wk, pv) {

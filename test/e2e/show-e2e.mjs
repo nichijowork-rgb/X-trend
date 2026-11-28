@@ -2818,6 +2818,26 @@ async function main() {
     const TOYOKO = 'd:d-toyoko';
     const GAME = 'c:2110001791796608034';
 
+    await check('編成のプレビュー: 写真は全部（押すと拡大）・動画はその場で再生（データの media から。埋め込みの代わりのカードには二重に出さない）', async () => {
+      const c = await newCtx();
+      const { page } = await open(c, show);
+      const id = await page.evaluate(() => {
+        const a = window.__show;
+        const t = a.topics.find((x) => x.postIds.some((pid) => (a.postsById.get(pid).media || []).length));
+        return t ? t.postIds.find((pid) => (a.postsById.get(pid).media || []).length) : null;
+      });
+      assert(id, 'media のある投稿');
+      await page.evaluate((x) => { const a = window.__show; a.ui.board = { ...(a.ui.board || {}), preview: { kind: 'post', id: x } }; a.render(); }, id);
+      await page.waitForSelector(`[data-key="pv-media-${id}"]`, { timeout: 5000 });
+      const info = await page.evaluate((x) => {
+        const m = document.querySelector(`[data-key="pv-media-${x}"]`);
+        const p = window.__show.postsById.get(x);
+        return { n: p.media.length, items: m.querySelectorAll('.media-thumb, .media-play').length, dup: document.querySelectorAll(`.pv-post .post .media`).length, lb: Boolean(document.getElementById('lightbox')) };
+      }, id);
+      assert(info.items === info.n && info.dup === 0 && info.lb, JSON.stringify(info));
+      await c.close();
+    });
+
     await check('かんたん編成（#plan が既定）: 左右 2 列・素材→メインの枠（置ける所が光る・番号つきで入る・左は薄く）・一般はメインに入れない（理由）・カテゴリ別の選んだ位置・並べ替え・コーナーの間・枠の入れ替え・押し出し・✕ と左へ戻すで外す・Esc・外で離す', async () => {
       const c = await newCtx();
       const { page } = await open(c, show);
