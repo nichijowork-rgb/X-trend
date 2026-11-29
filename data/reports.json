@@ -1,6 +1,118 @@
 {
- "generated_at": "2026-11-29T00:24:34+09:00",
+ "generated_at": "2026-11-30T00:02:50+09:00",
  "daily": [
+  {
+   "date": "2026-11-29",
+   "rising": [
+    {
+     "id": "2127029468493725846",
+     "views": 362704,
+     "hours_since_post": 1.08,
+     "views_per_hour": 335653,
+     "condition_label": "投稿から2時間以内で15万表示以上"
+    },
+    {
+     "id": "2126990721735614737",
+     "views": 368501,
+     "hours_since_post": 3.65,
+     "views_per_hour": 101050,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2127010868265377889",
+     "views": 256176,
+     "hours_since_post": 2.31,
+     "views_per_hour": 110777,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "ラストコールの新メンバー・夏目かんなを南柚子が紹介"
+    },
+    {
+     "id": "2127025926462685498",
+     "views": 103161,
+     "hours_since_post": 1.32,
+     "views_per_hour": 78431,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "見張るアカウント（noi__73）の投稿。為谷陽香・コノノバが嫌いなキャバ嬢は誰か"
+    },
+    {
+     "id": "2127012804851122658",
+     "views": 145616,
+     "hours_since_post": 2.18,
+     "views_per_hour": 66668,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "ラストコール志願者の憧れのキャバ嬢がきほさん"
+    },
+    {
+     "id": "2127014134957199484",
+     "views": 138517,
+     "hours_since_post": 2.1,
+     "views_per_hour": 66082,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "ラストコールのジャッジ回の切り抜き"
+    },
+    {
+     "id": "2126995732913889327",
+     "views": 205975,
+     "hours_since_post": 3.31,
+     "views_per_hour": 62139,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "見張るアカウント（MARUN0UCHI_MAN）の投稿。ラストコール志願者が荒れる"
+    },
+    {
+     "id": "2127018341714043273",
+     "views": 104280,
+     "hours_since_post": 1.82,
+     "views_per_hour": 57374,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "ラストコールでエンリケが最前列に昇格"
+    },
+    {
+     "id": "2126993406362866009",
+     "views": 189667,
+     "hours_since_post": 3.47,
+     "views_per_hour": 54676,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "見張るアカウント（satukihakawaii）の投稿。ラストコール出演者同士のトラブル"
+    }
+   ],
+   "review": [
+    {
+     "id": "2126576713673097440",
+     "before_views": 499931,
+     "after_views": 2089405,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2126541107391787210",
+     "before_views": 403335,
+     "after_views": 2820679,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2126635851685982533",
+     "before_views": 167173,
+     "after_views": 943581,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 2,
+     "crossed": 2
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 1,
+     "crossed": 1
+    }
+   ]
+  },
   {
    "date": "2026-11-28",
    "rising": [
