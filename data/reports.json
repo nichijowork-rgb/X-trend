@@ -1,6 +1,116 @@
 {
- "generated_at": "2026-12-02T00:03:08+09:00",
+ "generated_at": "2026-12-03T00:09:44+09:00",
  "daily": [
+  {
+   "date": "2026-12-02",
+   "rising": [
+    {
+     "id": "2128040205932490906",
+     "views": 470680,
+     "hours_since_post": 6.28,
+     "views_per_hour": 75002,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2128095031479115903",
+     "views": 158797,
+     "hours_since_post": 2.64,
+     "views_per_hour": 60049,
+     "condition_label": "投稿から3時間以内で10万表示以上／投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "恵比寿の相席ラウンジの男女比の話題"
+    },
+    {
+     "id": "2128073202626941025",
+     "views": 226640,
+     "hours_since_post": 4.09,
+     "views_per_hour": 55409,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "夜職その他2位の風俗店ネタ（SyuuichiHayashiの投稿）の引用"
+    },
+    {
+     "id": "2128050286900248626",
+     "views": 283601,
+     "hours_since_post": 5.61,
+     "views_per_hour": 50573,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "見張るアカウントの投稿。キャバクラ3位のひめかさんの話題の続報"
+    },
+    {
+     "id": "2128047551626829905",
+     "views": 269559,
+     "hours_since_post": 5.79,
+     "views_per_hour": 46565,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "ホストの11月売上報告"
+    }
+   ],
+   "review": [
+    {
+     "id": "2127742228995203113",
+     "before_views": 156766,
+     "after_views": 774907,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2127697642797052350",
+     "before_views": 368620,
+     "after_views": 1559533,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2127691671983058947",
+     "before_views": 331316,
+     "after_views": 841128,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2127629479728283831",
+     "before_views": 408405,
+     "after_views": 712730,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2127708434695119094",
+     "before_views": 289817,
+     "after_views": 525458,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 2,
+     "crossed": 2
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 0,
+     "crossed": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-01",
    "rising": [
