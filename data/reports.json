@@ -1,6 +1,99 @@
 {
- "generated_at": "2026-12-03T00:09:44+09:00",
+ "generated_at": "2026-12-04T00:07:33+09:00",
  "daily": [
+  {
+   "date": "2026-12-03",
+   "rising": [
+    {
+     "id": "2128469396758884647",
+     "views": 170764,
+     "hours_since_post": 1.76,
+     "views_per_hour": 97025,
+     "condition_label": "投稿から2時間以内で15万表示以上"
+    },
+    {
+     "id": "2128343239174545903",
+     "views": 457795,
+     "hours_since_post": 10.12,
+     "views_per_hour": 45237,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2128464264180670509",
+     "views": 111607,
+     "hours_since_post": 2.1,
+     "views_per_hour": 53146,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "伸びている投稿1位（ホストコール）が引用している同じ企画の前編"
+    }
+   ],
+   "review": [
+    {
+     "id": "2128040205932490906",
+     "before_views": 470680,
+     "after_views": 1083686,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2128095031479115903",
+     "before_views": 158797,
+     "after_views": 1462110,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2128073202626941025",
+     "before_views": 226640,
+     "after_views": 1375905,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2128050286900248626",
+     "before_views": 283601,
+     "after_views": 311487,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2128047551626829905",
+     "before_views": 269559,
+     "after_views": 585041,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 4,
+     "crossed": 3
+    }
+   ]
+  },
   {
    "date": "2026-12-02",
    "rising": [
