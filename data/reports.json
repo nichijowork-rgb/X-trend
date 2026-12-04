@@ -1,6 +1,102 @@
 {
- "generated_at": "2026-12-04T00:07:33+09:00",
+ "generated_at": "2026-12-05T00:02:37+09:00",
  "daily": [
+  {
+   "date": "2026-12-04",
+   "rising": [
+    {
+     "id": "2128801870747758921",
+     "views": 337905,
+     "hours_since_post": 3.77,
+     "views_per_hour": 89626,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2128832440315822137",
+     "views": 139452,
+     "hours_since_post": 1.75,
+     "views_per_hour": 79894,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "同じアカウントがトップキャバ嬢HIMEKAさんの話題を連投、どちらも伸びている"
+    },
+    {
+     "id": "2128804055648772598",
+     "views": 221619,
+     "hours_since_post": 3.63,
+     "views_per_hour": 61129,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "上と同じアカウントのHIMEKAさん話題"
+    },
+    {
+     "id": "2128800185837121918",
+     "views": 193395,
+     "hours_since_post": 3.88,
+     "views_per_hour": 49824,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "伸びている投稿1位と同じ番組（みみなさん）の別の切り抜き"
+    },
+    {
+     "id": "2128806030335512601",
+     "views": 156969,
+     "hours_since_post": 3.49,
+     "views_per_hour": 44917,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "あっすん再逮捕の続報"
+    }
+   ],
+   "review": [
+    {
+     "id": "2128469396758884647",
+     "before_views": 170764,
+     "after_views": 505847,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2128343239174545903",
+     "before_views": 457795,
+     "after_views": 775059,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2128464264180670509",
+     "before_views": 111607,
+     "after_views": 284482,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 1,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 0,
+     "crossed": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-03",
    "rising": [
