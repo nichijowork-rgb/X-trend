@@ -2,13 +2,18 @@
  "app": "xtrend-prepare-status",
  "v": 1,
  "request_id": "auto-20261205-1800",
- "state": "running",
+ "state": "done",
  "stage": "push",
- "message": "保存しています",
+ "message": "整理が終わりました（新しい投稿 1,341 件・まとまり 69 件）",
  "started_at": "2026-12-05T18:08:53+09:00",
- "updated_at": "2026-12-05T18:18:33+09:00",
- "finished_at": null,
- "eta_min": 5,
- "result": null,
+ "updated_at": "2026-12-05T22:00:12+09:00",
+ "finished_at": "2026-12-05T22:00:12+09:00",
+ "eta_min": null,
+ "result": {
+  "commit": "fae987f15871ce4300758244f606746aaac4fda6",
+  "data_generated_at": "2026-12-05T22:00:11+09:00",
+  "new_posts": 1341,
+  "topics": 69
+ },
  "error": null
 }
