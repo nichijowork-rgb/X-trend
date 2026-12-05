@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:17:57+09:00",
+  "generated_at": "2026-12-06T00:23:24+09:00",
   "week": "2026-12-05",
   "genre_overrides": [],
   "topic_edits": [
@@ -302,6 +302,20 @@
       ]
     },
     {
+      "topic_id": "c:2127767825985192009",
+      "source": "site",
+      "name": "風俗",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2127767825985192009",
+        "2127899599545467016"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
       "topic_id": "c:2128309507885314203",
       "source": "site",
       "name": "Un bebé murió durant…",
@@ -358,6 +372,20 @@
       ]
     },
     {
+      "topic_id": "c:2128534123342086558",
+      "source": "site",
+      "name": "@Elis0079 の話題",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2128534123342086558",
+        "2128540507878174829"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
       "topic_id": "c:2128793193164726287",
       "source": "site",
       "name": "LINEヤフー、最長7年個人情報流出",
@@ -365,6 +393,26 @@
       "post_ids": [
         "2128793193164726287",
         "2128826653296218523"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
+      "topic_id": "d:d-papakatsu",
+      "source": "site",
+      "name": "パパ活・頂き",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2127985543254536245",
+        "2127987284708573590",
+        "2127989572479123857",
+        "2128029705576251662",
+        "2128060535396856198",
+        "2128084420024537317",
+        "2128416388033438056",
+        "2128724615187124725"
       ],
       "deleted": false,
       "edits": [
@@ -659,6 +707,19 @@
       ]
     },
     {
+      "topic_id": "kabuki-2026w49-97cdc6",
+      "source": "bot",
+      "name": "配信中に歌舞伎町で女性が倒れる",
+      "genre": "歌舞伎町",
+      "post_ids": [
+        "2126835091381096745"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
       "topic_id": "kabuki-2026w49-bd6072",
       "source": "bot",
       "name": "歌舞伎町の立ちんぼの現状",
@@ -693,6 +754,20 @@
       "post_ids": [
         "2128596764404142094",
         "2128618119736488394"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
+      "topic_id": "kyaba-2026w49-3a6a47",
+      "source": "bot",
+      "name": "和の虎主宰とキャバクラ経費",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2127355594726420513",
+        "2128055353699180585"
       ],
       "deleted": false,
       "edits": [
@@ -879,12 +954,39 @@
       ]
     },
     {
+      "topic_id": "night-2026w49-0d240a",
+      "source": "bot",
+      "name": "女性用風俗が話題",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2127653520891633880",
+        "2127695623449411823"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
       "topic_id": "night-2026w49-0d28cf",
       "source": "bot",
       "name": "風俗で下手くそと言った投稿",
       "genre": "夜職その他",
       "post_ids": [
         "2127328681454649480"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
+      "topic_id": "night-2026w49-184533",
+      "source": "bot",
+      "name": "妊婦さんが風俗で働くという投稿",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2128113593715716222"
       ],
       "deleted": false,
       "edits": [
@@ -945,12 +1047,40 @@
       ]
     },
     {
+      "topic_id": "night-2026w49-608831",
+      "source": "bot",
+      "name": "パパ活女子の末路の投稿",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2126866237401743773"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
       "topic_id": "night-2026w49-8239aa",
       "source": "bot",
       "name": "AV新法の規制と業界の話",
       "genre": "夜職その他",
       "post_ids": [
         "2126819700483227927"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
+      "topic_id": "night-2026w49-8d130f",
+      "source": "bot",
+      "name": "メンエスに行かないという投稿",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2126870541470781813",
+        "2127363759941509552",
+        "2128618580468240542"
       ],
       "deleted": false,
       "edits": [
@@ -971,12 +1101,12 @@
       ]
     },
     {
-      "topic_id": "night-2026w49-979baa",
+      "topic_id": "night-2026w49-92e350",
       "source": "bot",
-      "name": "パパ活のNNという言葉",
+      "name": "風俗初心者と20年選手の対比",
       "genre": "夜職その他",
       "post_ids": [
-        "2128724615187124725"
+        "2128058155271934183"
       ],
       "deleted": false,
       "edits": [
