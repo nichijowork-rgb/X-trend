@@ -3,12 +3,12 @@
  "v": 1,
  "request_id": "auto-20261205-1800",
  "state": "running",
- "stage": "metrics",
- "message": "今週の投稿の表示数を更新しています",
+ "stage": "feedback",
+ "message": "サイトの修正を反映しています",
  "started_at": "2026-12-05T18:08:53+09:00",
- "updated_at": "2026-12-05T18:12:55+09:00",
+ "updated_at": "2026-12-05T18:13:25+09:00",
  "finished_at": null,
- "eta_min": 30,
+ "eta_min": 20,
  "result": null,
  "error": null
 }
