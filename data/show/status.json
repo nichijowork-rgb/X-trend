@@ -2,13 +2,13 @@
  "app": "xtrend-prepare-status",
  "v": 1,
  "request_id": "auto-20261205-2200",
- "state": "queued",
- "stage": null,
- "message": "ボットが受け付けました。まもなく始めます",
+ "state": "running",
+ "stage": "collect",
+ "message": "最新の投稿を集めています",
  "started_at": "2026-12-05T22:08:21+09:00",
- "updated_at": "2026-12-05T22:08:21+09:00",
+ "updated_at": "2026-12-05T22:08:43+09:00",
  "finished_at": null,
- "eta_min": 60,
+ "eta_min": 45,
  "result": null,
  "error": null
 }
