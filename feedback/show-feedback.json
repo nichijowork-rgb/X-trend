@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:20:49+09:00",
+  "generated_at": "2026-12-06T01:25:51+09:00",
   "week": "2026-12-05",
   "genre_overrides": [],
   "topic_edits": [
@@ -1721,14 +1721,15 @@
       "topic_id": "night-2026w49-88b34f",
       "source": "bot",
       "name": "グラドルが詐欺容疑で逮捕。“ホス狂”で3000万円豪遊？",
-      "genre": "夜職その他",
+      "genre": "ホスト",
       "post_ids": [
         "2128399126819946759",
         "2128435629122093149"
       ],
       "deleted": false,
       "edits": [
-        "rename"
+        "rename",
+        "genre"
       ]
     },
     {
