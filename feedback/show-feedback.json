@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:02:16+09:00",
+  "generated_at": "2026-12-06T01:07:19+09:00",
   "week": "2026-12-05",
   "genre_overrides": [],
   "topic_edits": [
@@ -896,6 +896,19 @@
       ]
     },
     {
+      "topic_id": "host-2026w49-cfa0ef",
+      "source": "bot",
+      "name": "プリンスこうや売上ランキング1位議論",
+      "genre": "ホスト",
+      "post_ids": [
+        "2127582849108959608"
+      ],
+      "deleted": false,
+      "edits": [
+        "rename"
+      ]
+    },
+    {
       "topic_id": "host-2026w49-e281f2",
       "source": "bot",
       "name": "キャバクラを無邪気に楽しめるおじさん理解できない",
@@ -990,6 +1003,21 @@
       "deleted": false,
       "edits": [
         "shelve"
+      ]
+    },
+    {
+      "topic_id": "kyaba-2026w49-085ac7",
+      "source": "bot",
+      "name": "ひめか３ヶ月で腕時計に8000万円",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2128058010161631578",
+        "2128811382900732239",
+        "2128836720405647685"
+      ],
+      "deleted": false,
+      "edits": [
+        "rename"
       ]
     },
     {
@@ -1253,6 +1281,23 @@
       "deleted": false,
       "edits": [
         "posts",
+        "shelve"
+      ]
+    },
+    {
+      "topic_id": "kyaba-2026w49-d0293c",
+      "source": "bot",
+      "name": "エンリケと溝口さんのバトル",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2127015531110904252",
+        "2127018341714043273",
+        "2127160675613258120",
+        "2127246672527024531",
+        "2128134329134194856"
+      ],
+      "deleted": false,
+      "edits": [
         "shelve"
       ]
     },
