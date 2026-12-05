@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T22:31:32+09:00",
+  "generated_at": "2026-12-05T23:43:24+09:00",
   "week": "2026-12-05",
   "genre_overrides": [],
   "topic_edits": [
@@ -217,6 +217,29 @@
       "edits": [
         "shelve"
       ]
+    },
+    {
+      "topic_id": "m:mxaitwrc4jy",
+      "source": "site",
+      "name": "インスタバズ",
+      "genre": "夜職その他",
+      "post_ids": [],
+      "deleted": false,
+      "edits": [
+        "new"
+      ]
+    },
+    {
+      "topic_id": "m:mxaitwrc4jy",
+      "source": "site",
+      "name": "インスタバズ",
+      "genre": "夜職その他",
+      "post_ids": [],
+      "deleted": true,
+      "edits": [
+        "delete"
+      ],
+      "week": "2026-12-05"
     }
   ],
   "removed_posts": [
