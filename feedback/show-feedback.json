@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T00:50:57+09:00",
+  "generated_at": "2026-12-06T01:02:16+09:00",
   "week": "2026-12-05",
   "genre_overrides": [],
   "topic_edits": [
@@ -848,6 +848,17 @@
       ]
     },
     {
+      "topic_id": "host-2026w49-515813",
+      "source": "bot",
+      "name": "ホストコール社美緒さんの不合格",
+      "genre": "ホスト",
+      "post_ids": [],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
       "topic_id": "host-2026w49-873af7",
       "source": "bot",
       "name": "柊悠詩さんのエルコレ退店",
@@ -855,7 +866,8 @@
       "post_ids": [],
       "deleted": false,
       "edits": [
-        "posts"
+        "posts",
+        "shelve"
       ]
     },
     {
@@ -873,6 +885,31 @@
       ]
     },
     {
+      "topic_id": "host-2026w49-c7707b",
+      "source": "bot",
+      "name": "ホストに結婚を申し込まれる投稿",
+      "genre": "ホスト",
+      "post_ids": [],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
+      "topic_id": "host-2026w49-e281f2",
+      "source": "bot",
+      "name": "キャバクラを無邪気に楽しめるおじさん理解できない",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2126841051856154789"
+      ],
+      "deleted": false,
+      "edits": [
+        "rename",
+        "genre"
+      ]
+    },
+    {
       "topic_id": "kabuki-2026w49-33c61c",
       "source": "bot",
       "name": "歌舞伎町ローソンでの乱闘",
@@ -883,6 +920,19 @@
       "deleted": false,
       "edits": [
         "shelve"
+      ]
+    },
+    {
+      "topic_id": "kabuki-2026w49-5b4f72",
+      "source": "bot",
+      "name": "歌舞伎町の夜道が怖いという投稿",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2128226956626042983"
+      ],
+      "deleted": false,
+      "edits": [
+        "genre"
       ]
     },
     {
@@ -989,6 +1039,51 @@
       ]
     },
     {
+      "topic_id": "kyaba-2026w49-20c0a6",
+      "source": "bot",
+      "name": "南柚子さんとラストコール",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2126957379707449533",
+        "2127010868265377889",
+        "2127024877949616472",
+        "2127162992659988902",
+        "2127425920596402505",
+        "2127632810706182153"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
+      "topic_id": "kyaba-2026w49-27d9ac",
+      "source": "bot",
+      "name": "手取り30万円以上の女性の仕事",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2127372571503145411"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
+      "topic_id": "kyaba-2026w49-3680a5",
+      "source": "bot",
+      "name": "ねおまるちゃんの投稿が拡散",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2127614674082660427",
+        "2127618732306645254"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
+      ]
+    },
+    {
       "topic_id": "kyaba-2026w49-3a6a47",
       "source": "bot",
       "name": "和の虎主宰とキャバクラ経費",
@@ -1011,12 +1106,30 @@
         "2126774266196890094",
         "2126993406362866009",
         "2126995732913889327",
-        "2127276510294028714"
+        "2127025926462685498",
+        "2127276510294028714",
+        "2128040205932490906",
+        "2128066852970696770",
+        "2128188698835681609",
+        "2128361084788658342"
       ],
       "deleted": false,
       "edits": [
         "rename",
         "posts"
+      ]
+    },
+    {
+      "topic_id": "kyaba-2026w49-3fa8e4",
+      "source": "bot",
+      "name": "ジャングル東京ももさんへの批判",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2127383373513400358"
+      ],
+      "deleted": false,
+      "edits": [
+        "shelve"
       ]
     },
     {
@@ -1030,6 +1143,29 @@
       "deleted": false,
       "edits": [
         "rename"
+      ]
+    },
+    {
+      "topic_id": "kyaba-2026w49-7e9f34",
+      "source": "bot",
+      "name": "為谷陽香さん札幌移籍と体調",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2127010283449368974",
+        "2127037836981604432",
+        "2127278490252869761",
+        "2127690958498312508",
+        "2127852867252019275",
+        "2128145988972056984",
+        "2128308185035657606",
+        "2128333983549415446",
+        "2128675519898235317",
+        "2129022939484028983"
+      ],
+      "deleted": false,
+      "edits": [
+        "posts",
+        "shelve"
       ]
     },
     {
@@ -1059,6 +1195,21 @@
       ]
     },
     {
+      "topic_id": "kyaba-2026w49-90a2c5",
+      "source": "bot",
+      "name": "永野芽郁No.1キャバ嬢に見えない",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2126810617956770045",
+        "2126924306101997650",
+        "2127227055473619326"
+      ],
+      "deleted": false,
+      "edits": [
+        "rename"
+      ]
+    },
+    {
       "topic_id": "kyaba-2026w49-a9a898",
       "source": "bot",
       "name": "星乃リアさんの生誕祭",
@@ -1077,6 +1228,46 @@
       "deleted": false,
       "edits": [
         "shelve"
+      ]
+    },
+    {
+      "topic_id": "kyaba-2026w49-aa3a8d",
+      "source": "bot",
+      "name": "一条響様×みゆう対談　Tシャツ＆コースター事件に触れる",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2128834874756997246",
+        "2128845714998616334"
+      ],
+      "deleted": false,
+      "edits": [
+        "rename"
+      ]
+    },
+    {
+      "topic_id": "kyaba-2026w49-b93292",
+      "source": "bot",
+      "name": "コノノバ瑛梨花さんのその後",
+      "genre": "キャバクラ",
+      "post_ids": [],
+      "deleted": false,
+      "edits": [
+        "posts",
+        "shelve"
+      ]
+    },
+    {
+      "topic_id": "kyaba-2026w49-d28df2",
+      "source": "bot",
+      "name": "かけるん・えりかの破局疑惑",
+      "genre": "キャバクラ",
+      "post_ids": [
+        "2127885463709155526",
+        "2128435195703681198"
+      ],
+      "deleted": false,
+      "edits": [
+        "rename"
       ]
     },
     {
@@ -1296,6 +1487,20 @@
       ]
     },
     {
+      "topic_id": "night-2026w49-30d075",
+      "source": "bot",
+      "name": "入国審査で職業を隠すなと炎上",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2126710720784109936",
+        "2126924908026638488"
+      ],
+      "deleted": false,
+      "edits": [
+        "rename"
+      ]
+    },
+    {
       "topic_id": "night-2026w49-3ba88a",
       "source": "bot",
       "name": "指原莉乃さんが夜職したら売れそう",
@@ -1346,6 +1551,20 @@
       "deleted": false,
       "edits": [
         "shelve"
+      ]
+    },
+    {
+      "topic_id": "night-2026w49-88b34f",
+      "source": "bot",
+      "name": "グラドルが詐欺容疑で逮捕。“ホス狂”で3000万円豪遊？",
+      "genre": "夜職その他",
+      "post_ids": [
+        "2128399126819946759",
+        "2128435629122093149"
+      ],
+      "deleted": false,
+      "edits": [
+        "rename"
       ]
     },
     {
