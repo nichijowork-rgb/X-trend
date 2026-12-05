@@ -3,12 +3,12 @@
  "v": 1,
  "request_id": "auto-20261205-2200",
  "state": "running",
- "stage": "draft",
- "message": "番組の流れの下書きを作っています",
+ "stage": "push",
+ "message": "保存しています",
  "started_at": "2026-12-05T22:08:21+09:00",
- "updated_at": "2026-12-05T22:14:46+09:00",
+ "updated_at": "2026-12-05T22:15:01+09:00",
  "finished_at": null,
- "eta_min": 8,
+ "eta_min": 5,
  "result": null,
  "error": null
 }
