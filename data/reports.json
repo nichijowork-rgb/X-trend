@@ -1,6 +1,99 @@
 {
- "generated_at": "2026-12-05T22:00:12+09:00",
+ "generated_at": "2026-12-06T00:00:39+09:00",
  "daily": [
+  {
+   "date": "2026-12-05",
+   "rising": [
+    {
+     "id": "2129153410251502015",
+     "views": 380389,
+     "hours_since_post": 4.41,
+     "views_per_hour": 86256,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2129070763735163068",
+     "views": 496603,
+     "hours_since_post": 9.89,
+     "views_per_hour": 50212,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2129161358377648193",
+     "views": 226122,
+     "hours_since_post": 3.89,
+     "views_per_hour": 58129,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "同じアカウントの為谷はるかさんの話題が伸びている投稿にも入り、連投どちらも伸びている"
+    }
+   ],
+   "review": [
+    {
+     "id": "2128801870747758921",
+     "before_views": 337905,
+     "after_views": 832797,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2128832440315822137",
+     "before_views": 139452,
+     "after_views": 507637,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2128804055648772598",
+     "before_views": 221619,
+     "after_views": 1028841,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2128800185837121918",
+     "before_views": 193395,
+     "after_views": 561182,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2128806030335512601",
+     "before_views": 156969,
+     "after_views": 309571,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 3,
+     "crossed": 2
+    }
+   ]
+  },
   {
    "date": "2026-12-04",
    "rising": [
