@@ -1,6 +1,161 @@
 {
- "generated_at": "2026-12-06T00:00:39+09:00",
+ "generated_at": "2026-12-07T00:01:56+09:00",
  "daily": [
+  {
+   "date": "2026-12-06",
+   "rising": [
+    {
+     "id": "2129535302347976862",
+     "views": 496880,
+     "hours_since_post": 3.15,
+     "views_per_hour": 157740,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2129523098420658319",
+     "views": 455205,
+     "hours_since_post": 3.96,
+     "views_per_hour": 114951,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2129507189467553958",
+     "views": 437572,
+     "hours_since_post": 5.01,
+     "views_per_hour": 87340,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2129492825708634264",
+     "views": 471531,
+     "hours_since_post": 5.96,
+     "views_per_hour": 79116,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2129484310344520103",
+     "views": 476433,
+     "hours_since_post": 6.53,
+     "views_per_hour": 72961,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    },
+    {
+     "id": "2129456578915176812",
+     "views": 494309,
+     "hours_since_post": 8.36,
+     "views_per_hour": 59128,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2129550021775462835",
+     "views": 163675,
+     "hours_since_post": 2.18,
+     "views_per_hour": 75080,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "ラストコールのきほさんの接客動画"
+    },
+    {
+     "id": "2129559668498604102",
+     "views": 103553,
+     "hours_since_post": 1.54,
+     "views_per_hour": 67242,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "ラストコール関連の動画で、投稿から1.5時間で10万表示を超えた"
+    },
+    {
+     "id": "2129516081530507614",
+     "views": 227674,
+     "hours_since_post": 4.42,
+     "views_per_hour": 51510,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "素飲み炎上の当事者による続きの投稿で、引用が続いている"
+    },
+    {
+     "id": "2129543841506300405",
+     "views": 132172,
+     "hours_since_post": 2.58,
+     "views_per_hour": 51229,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "見張るアカウントの投稿"
+    },
+    {
+     "id": "2129503658719281633",
+     "views": 244606,
+     "hours_since_post": 5.25,
+     "views_per_hour": 46592,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "素飲み炎上への引用"
+    },
+    {
+     "id": "2129513698498875558",
+     "views": 150826,
+     "hours_since_post": 4.58,
+     "views_per_hour": 32931,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "キャバ嬢の喧嘩が伸びる風潮についての投稿"
+    },
+    {
+     "id": "2129506432324423694",
+     "views": 162625,
+     "hours_since_post": 5.06,
+     "views_per_hour": 32139,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "あっすんさんの再逮捕についての投稿"
+    }
+   ],
+   "review": [
+    {
+     "id": "2129153410251502015",
+     "before_views": 380389,
+     "after_views": 1598127,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2129070763735163068",
+     "before_views": 496603,
+     "after_views": 556158,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2129161358377648193",
+     "before_views": 226122,
+     "after_views": 535865,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 1,
+     "crossed": 1
+    }
+   ]
+  },
   {
    "date": "2026-12-05",
    "rising": [
