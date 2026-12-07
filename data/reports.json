@@ -1,6 +1,162 @@
 {
- "generated_at": "2026-12-07T00:01:56+09:00",
+ "generated_at": "2026-12-08T00:02:34+09:00",
  "daily": [
+  {
+   "date": "2026-12-07",
+   "rising": [
+    {
+     "id": "2129859961048252660",
+     "views": 383368,
+     "hours_since_post": 5.69,
+     "views_per_hour": 67392,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2129770852870983682",
+     "views": 466201,
+     "hours_since_post": 11.59,
+     "views_per_hour": 40224,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2129899562416697824",
+     "views": 209848,
+     "hours_since_post": 3.07,
+     "views_per_hour": 68440,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上"
+    },
+    {
+     "id": "2129874573529379133",
+     "views": 229740,
+     "hours_since_post": 4.72,
+     "views_per_hour": 48665,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "オタクの風俗在籍晒し投稿（107.8万表示）の続き"
+    }
+   ],
+   "review": [
+    {
+     "id": "2129535302347976862",
+     "before_views": 496880,
+     "after_views": 940385,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2129523098420658319",
+     "before_views": 455205,
+     "after_views": 1282591,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2129507189467553958",
+     "before_views": 437572,
+     "after_views": 1031664,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2129492825708634264",
+     "before_views": 471531,
+     "after_views": 1039468,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2129484310344520103",
+     "before_views": 476433,
+     "after_views": null,
+     "crossed_500k": null,
+     "source": "rising"
+    },
+    {
+     "id": "2129456578915176812",
+     "before_views": 494309,
+     "after_views": 623810,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2129550021775462835",
+     "before_views": 163675,
+     "after_views": 279183,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2129559668498604102",
+     "before_views": 103553,
+     "after_views": 2636366,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2129516081530507614",
+     "before_views": 227674,
+     "after_views": 1872809,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2129543841506300405",
+     "before_views": 132172,
+     "after_views": 889251,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2129503658719281633",
+     "before_views": 244606,
+     "after_views": 604425,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2129513698498875558",
+     "before_views": 150826,
+     "after_views": 186671,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2129506432324423694",
+     "before_views": 162625,
+     "after_views": 254502,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 4,
+     "crossed": 4
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 2,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 3,
+     "crossed": 2
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 4,
+     "crossed": 2
+    }
+   ]
+  },
   {
    "date": "2026-12-06",
    "rising": [
