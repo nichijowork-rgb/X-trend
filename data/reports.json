@@ -1,6 +1,108 @@
 {
- "generated_at": "2026-12-08T00:02:34+09:00",
+ "generated_at": "2026-12-09T00:08:58+09:00",
  "daily": [
+  {
+   "date": "2026-12-08",
+   "rising": [
+    {
+     "id": "2130233170218172852",
+     "views": 444830,
+     "hours_since_post": 5.03,
+     "views_per_hour": 88518,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2130228892090699861",
+     "views": 312525,
+     "hours_since_post": 5.31,
+     "views_per_hour": 58871,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2130259091188584907",
+     "views": 234988,
+     "hours_since_post": 3.31,
+     "views_per_hour": 70889,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "風俗店の料金表と番組の支払額が一致した答え合わせ投稿"
+    },
+    {
+     "id": "2130252607444939053",
+     "views": 164024,
+     "hours_since_post": 3.74,
+     "views_per_hour": 43879,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "前日945万表示の投稿の炎上の続報"
+    },
+    {
+     "id": "2130233740261724671",
+     "views": 174759,
+     "hours_since_post": 4.99,
+     "views_per_hour": 35039,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "ガールズバー体入の体験談"
+    }
+   ],
+   "review": [
+    {
+     "id": "2129859961048252660",
+     "before_views": 383368,
+     "after_views": 728655,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2129770852870983682",
+     "before_views": 466201,
+     "after_views": 755709,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2129899562416697824",
+     "before_views": 209848,
+     "after_views": null,
+     "crossed_500k": null,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2129874573529379133",
+     "before_views": 229740,
+     "after_views": 488695,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 2,
+     "crossed": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-07",
    "rising": [
