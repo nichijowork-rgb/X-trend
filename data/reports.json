@@ -1,6 +1,114 @@
 {
- "generated_at": "2026-12-09T00:08:58+09:00",
+ "generated_at": "2026-12-10T00:07:24+09:00",
  "daily": [
+  {
+   "date": "2026-12-09",
+   "rising": [
+    {
+     "id": "2130598222263726203",
+     "views": 433218,
+     "hours_since_post": 4.93,
+     "views_per_hour": 87874,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2130598090620969168",
+     "views": 408655,
+     "hours_since_post": 4.94,
+     "views_per_hour": 82724,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2130579548853182567",
+     "views": 433735,
+     "hours_since_post": 6.17,
+     "views_per_hour": 70297,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2130621131782762682",
+     "views": 223329,
+     "hours_since_post": 3.41,
+     "views_per_hour": 65492,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "コンカフェ嬢をネタにした動画投稿が投稿直後から伸びている"
+    },
+    {
+     "id": "2130588278315466953",
+     "views": 286632,
+     "hours_since_post": 5.59,
+     "views_per_hour": 51276,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "ジャングルに入店したえりかと林社長の話題（キャバクラの売上争いの続報）"
+    }
+   ],
+   "review": [
+    {
+     "id": "2130233170218172852",
+     "before_views": 444830,
+     "after_views": null,
+     "crossed_500k": null,
+     "source": "rising"
+    },
+    {
+     "id": "2130228892090699861",
+     "before_views": 312525,
+     "after_views": 5589824,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2130259091188584907",
+     "before_views": 234988,
+     "after_views": 585913,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2130252607444939053",
+     "before_views": 164024,
+     "after_views": 626820,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2130233740261724671",
+     "before_views": 174759,
+     "after_views": 226609,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 2,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 3,
+     "crossed": 2
+    }
+   ]
+  },
   {
    "date": "2026-12-08",
    "rising": [
