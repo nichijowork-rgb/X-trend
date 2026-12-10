@@ -1,6 +1,100 @@
 {
- "generated_at": "2026-12-10T00:07:24+09:00",
+ "generated_at": "2026-12-11T00:27:33+09:00",
  "daily": [
+  {
+   "date": "2026-12-10",
+   "rising": [
+    {
+     "id": "2130950715086389457",
+     "views": 453869,
+     "hours_since_post": 5.49,
+     "views_per_hour": 82622,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2131000649852825824",
+     "views": 266139,
+     "hours_since_post": 2.19,
+     "views_per_hour": 121726,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "見張るアカウントの投稿。LAST CALLのひめかのバースデーで綾田社長が激怒した場面"
+    },
+    {
+     "id": "2130953164610519064",
+     "views": 275332,
+     "hours_since_post": 5.33,
+     "views_per_hour": 51646,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "「キャバ嬢を好きになった太客と彼氏」の対比画像"
+    }
+   ],
+   "review": [
+    {
+     "id": "2130598222263726203",
+     "before_views": 433218,
+     "after_views": 779087,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2130598090620969168",
+     "before_views": 408655,
+     "after_views": 873444,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2130579548853182567",
+     "before_views": 433735,
+     "after_views": 528010,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2130621131782762682",
+     "before_views": 223329,
+     "after_views": null,
+     "crossed_500k": null,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2130588278315466953",
+     "before_views": 286632,
+     "after_views": 417427,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 2,
+     "crossed": 2
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 2,
+     "crossed": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-09",
    "rising": [
