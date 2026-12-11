@@ -1,6 +1,123 @@
 {
- "generated_at": "2026-12-11T00:27:33+09:00",
+ "generated_at": "2026-12-12T00:10:37+09:00",
  "daily": [
+  {
+   "date": "2026-12-11",
+   "rising": [
+    {
+     "id": "2131339772052619444",
+     "views": 426476,
+     "hours_since_post": 3.72,
+     "views_per_hour": 114664,
+     "condition_label": "投稿から6時間以内で30万表示以上・投稿から12時間以内で40万表示以上"
+    },
+    {
+     "id": "2131338946613543088",
+     "views": 400984,
+     "hours_since_post": 3.77,
+     "views_per_hour": 106246,
+     "condition_label": "投稿から6時間以内で30万表示以上・投稿から12時間以内で40万表示以上"
+    },
+    {
+     "id": "2131343262027780556",
+     "views": 309942,
+     "hours_since_post": 3.49,
+     "views_per_hour": 88853,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2131308767006568557",
+     "views": 396078,
+     "hours_since_post": 5.77,
+     "views_per_hour": 68612,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2131313443773050970",
+     "views": 289737,
+     "hours_since_post": 5.46,
+     "views_per_hour": 53036,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "令和みなの投稿への返信。二人の仲の良さをほめる内容"
+    },
+    {
+     "id": "2131353805270974763",
+     "views": 116631,
+     "hours_since_post": 2.79,
+     "views_per_hour": 41804,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "一条響さんの麻辣担の食べ方を取り上げた投稿"
+    },
+    {
+     "id": "2131353176930689290",
+     "views": 106067,
+     "hours_since_post": 2.83,
+     "views_per_hour": 37458,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "一条響さんが一人でご飯に行けないことへの反応"
+    },
+    {
+     "id": "2131311860444274725",
+     "views": 172788,
+     "hours_since_post": 5.57,
+     "views_per_hour": 31034,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "令和みな本人が、関連投稿を引用した投稿"
+    }
+   ],
+   "review": [
+    {
+     "id": "2130950715086389457",
+     "before_views": 453869,
+     "after_views": 1053638,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2131000649852825824",
+     "before_views": 266139,
+     "after_views": 5000169,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2130953164610519064",
+     "before_views": 275332,
+     "after_views": 681218,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 2,
+     "crossed": 2
+    }
+   ]
+  },
   {
    "date": "2026-12-10",
    "rising": [
