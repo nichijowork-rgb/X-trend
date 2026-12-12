@@ -1,14 +1,14 @@
 {
  "app": "xtrend-prepare-status",
  "v": 1,
- "request_id": "auto-20261212-1800",
- "state": "running",
- "stage": "push",
- "message": "保存しています",
- "started_at": "2026-12-12T18:09:50+09:00",
- "updated_at": "2026-12-12T18:20:20+09:00",
+ "request_id": "auto-20261212-2200",
+ "state": "queued",
+ "stage": null,
+ "message": "ボットが受け付けました。まもなく始めます",
+ "started_at": "2026-12-12T22:03:21+09:00",
+ "updated_at": "2026-12-12T22:03:21+09:00",
  "finished_at": null,
- "eta_min": 5,
+ "eta_min": 60,
  "result": null,
  "error": null
 }
