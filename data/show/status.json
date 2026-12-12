@@ -3,12 +3,12 @@
  "v": 1,
  "request_id": "auto-20261212-1800",
  "state": "running",
- "stage": "feedback",
- "message": "サイトの修正を反映しています",
+ "stage": "group",
+ "message": "まとまりを作っています（1001 件）",
  "started_at": "2026-12-12T18:09:50+09:00",
- "updated_at": "2026-12-12T18:17:11+09:00",
+ "updated_at": "2026-12-12T18:19:11+09:00",
  "finished_at": null,
- "eta_min": 20,
+ "eta_min": 15,
  "result": null,
  "error": null
 }
