@@ -1,6 +1,128 @@
 {
- "generated_at": "2026-12-12T11:45:10+09:00",
+ "generated_at": "2026-12-13T00:09:27+09:00",
  "daily": [
+  {
+   "date": "2026-12-12",
+   "rising": [
+    {
+     "id": "2131731024732103056",
+     "views": 223205,
+     "hours_since_post": 1.76,
+     "views_per_hour": 126721,
+     "condition_label": "投稿から2時間以内で15万表示以上"
+    },
+    {
+     "id": "2131584829808353521",
+     "views": 490527,
+     "hours_since_post": 11.44,
+     "views_per_hour": 42866,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2131725335763059037",
+     "views": 134680,
+     "hours_since_post": 2.14,
+     "views_per_hour": 62992,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "183.5万表示のROVELLE投稿への返信で、問題接待の映像"
+    },
+    {
+     "id": "2131723214917419161",
+     "views": 138433,
+     "hours_since_post": 2.28,
+     "views_per_hour": 60753,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "見張るアカウントの投稿（ホストの新彼女発覚の暴露）"
+    }
+   ],
+   "review": [
+    {
+     "id": "2131339772052619444",
+     "before_views": 426476,
+     "after_views": 748469,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2131338946613543088",
+     "before_views": 400984,
+     "after_views": 2195391,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2131343262027780556",
+     "before_views": 309942,
+     "after_views": null,
+     "crossed_500k": null,
+     "source": "rising"
+    },
+    {
+     "id": "2131308767006568557",
+     "before_views": 396078,
+     "after_views": 699343,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2131313443773050970",
+     "before_views": 289737,
+     "after_views": 503902,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2131353805270974763",
+     "before_views": 116631,
+     "after_views": 674574,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2131353176930689290",
+     "before_views": 106067,
+     "after_views": 371053,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2131311860444274725",
+     "before_views": 172788,
+     "after_views": 304737,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 4,
+     "crossed": 3
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 2,
+     "crossed": 2
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 2,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 2,
+     "crossed": 1
+    }
+   ]
+  },
   {
    "date": "2026-12-11",
    "rising": [
@@ -6190,84 +6312,6 @@
      "crossed": 4
     }
    ]
-  },
-  {
-   "date": "2026-10-11",
-   "rising": [
-    {
-     "id": "2109181333457244442",
-     "views": 488710,
-     "hours_since_post": 7.77,
-     "views_per_hour": 62859,
-     "condition_label": "投稿から12時間以内で40万表示以上"
-    },
-    {
-     "id": "2109289637076422662",
-     "views": 167411,
-     "hours_since_post": 0.6,
-     "views_per_hour": 277989,
-     "condition_label": "投稿から2時間以内で15万表示以上"
-    },
-    {
-     "id": "2109286282954461418",
-     "views": 221035,
-     "hours_since_post": 0.82,
-     "views_per_hour": 268192,
-     "condition_label": "投稿から2時間以内で15万表示以上"
-    },
-    {
-     "id": "2109285178187428069",
-     "views": 232252,
-     "hours_since_post": 0.9,
-     "views_per_hour": 258777,
-     "condition_label": "投稿から2時間以内で15万表示以上"
-    },
-    {
-     "id": "2109267791962571223",
-     "views": 412013,
-     "hours_since_post": 2.05,
-     "views_per_hour": 201091,
-     "condition_label": "投稿から6時間以内で30万表示以上"
-    },
-    {
-     "id": "2109246677232324705",
-     "views": 492564,
-     "hours_since_post": 3.45,
-     "views_per_hour": 142887,
-     "condition_label": "投稿から6時間以内で30万表示以上"
-    },
-    {
-     "id": "2109281328554467587",
-     "views": 154756,
-     "hours_since_post": 1.15,
-     "views_per_hour": 134279,
-     "condition_label": "投稿から2時間以内で15万表示以上"
-    },
-    {
-     "id": "2109252832599904576",
-     "views": 401815,
-     "hours_since_post": 3.04,
-     "views_per_hour": 132188,
-     "condition_label": "投稿から6時間以内で30万表示以上"
-    },
-    {
-     "id": "2109243295885062272",
-     "views": 458730,
-     "hours_since_post": 3.67,
-     "views_per_hour": 124957,
-     "condition_label": "投稿から6時間以内で30万表示以上"
-    },
-    {
-     "id": "2109228263436366136",
-     "views": 351082,
-     "hours_since_post": 4.67,
-     "views_per_hour": 75232,
-     "condition_label": "投稿から6時間以内で30万表示以上"
-    }
-   ],
-   "rising_watch": [],
-   "review": [],
-   "hit_rate": []
   }
  ],
  "weekly": [
