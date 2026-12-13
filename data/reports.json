@@ -1,6 +1,116 @@
 {
- "generated_at": "2026-12-13T00:09:27+09:00",
+ "generated_at": "2026-12-14T00:08:38+09:00",
  "daily": [
+  {
+   "date": "2026-12-13",
+   "rising": [
+    {
+     "id": "2132087771078812068",
+     "views": 394332,
+     "hours_since_post": 2.06,
+     "views_per_hour": 191063,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2132092421144228326",
+     "views": 185348,
+     "hours_since_post": 1.76,
+     "views_per_hour": 105561,
+     "condition_label": "投稿から2時間以内で15万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2132085391570411944",
+     "views": 222473,
+     "hours_since_post": 2.22,
+     "views_per_hour": 100150,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "ラストコール公式の同じ回の切り抜き"
+    },
+    {
+     "id": "2132084978649588104",
+     "views": 177812,
+     "hours_since_post": 2.25,
+     "views_per_hour": 79067,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "ラストコール公式の同じ回の切り抜き"
+    },
+    {
+     "id": "2132071763454648714",
+     "views": 204394,
+     "hours_since_post": 3.12,
+     "views_per_hour": 65429,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "ROVELLEの2000万シャンパンタワー問題の続報"
+    },
+    {
+     "id": "2132086294679576963",
+     "views": 101557,
+     "hours_since_post": 2.16,
+     "views_per_hour": 46981,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "ラストコールの同じ回への反応"
+    }
+   ],
+   "review": [
+    {
+     "id": "2131731024732103056",
+     "before_views": 223000,
+     "after_views": 4000430,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2131584829808353521",
+     "before_views": 491000,
+     "after_views": null,
+     "crossed_500k": null,
+     "source": "rising"
+    },
+    {
+     "id": "2131725335763059037",
+     "before_views": 135000,
+     "after_views": 337309,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2131723214917419161",
+     "before_views": 138000,
+     "after_views": 1599290,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "伸びそうな投稿：投稿から3時間以内で10万表示以上",
+     "total": 2,
+     "crossed": 1
+    },
+    {
+     "condition_label": "伸びそうな投稿：投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 0,
+     "crossed": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-12",
    "rising": [
@@ -6208,108 +6318,6 @@
      "condition_label": "投稿から2時間以内で15万表示以上",
      "total": 1,
      "crossed": 0
-    }
-   ]
-  },
-  {
-   "date": "2026-10-12",
-   "rising": [
-    {
-     "id": "2109627926723330208",
-     "views": 183194,
-     "hours_since_post": 1.96,
-     "views_per_hour": 93307,
-     "condition_label": "投稿から2時間以内で15万表示以上"
-    }
-   ],
-   "rising_watch": [],
-   "review": [
-    {
-     "id": "2109181333457244442",
-     "before_views": 488710,
-     "after_views": 851345,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2109289637076422662",
-     "before_views": 167411,
-     "after_views": 659485,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2109286282954461418",
-     "before_views": 221035,
-     "after_views": 635059,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2109285178187428069",
-     "before_views": 232252,
-     "after_views": 1730199,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2109267791962571223",
-     "before_views": 412013,
-     "after_views": 911329,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2109246677232324705",
-     "before_views": 492564,
-     "after_views": 1324529,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2109281328554467587",
-     "before_views": 154756,
-     "after_views": 399683,
-     "crossed_500k": false,
-     "source": "rising"
-    },
-    {
-     "id": "2109252832599904576",
-     "before_views": 401815,
-     "after_views": 677547,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2109243295885062272",
-     "before_views": 458730,
-     "after_views": 1156298,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2109228263436366136",
-     "before_views": 351082,
-     "after_views": 443031,
-     "crossed_500k": false,
-     "source": "rising"
-    }
-   ],
-   "hit_rate": [
-    {
-     "condition_label": "投稿から12時間以内で40万表示以上",
-     "total": 1,
-     "crossed": 1
-    },
-    {
-     "condition_label": "投稿から2時間以内で15万表示以上",
-     "total": 4,
-     "crossed": 3
-    },
-    {
-     "condition_label": "投稿から6時間以内で30万表示以上",
-     "total": 5,
-     "crossed": 4
     }
    ]
   }
