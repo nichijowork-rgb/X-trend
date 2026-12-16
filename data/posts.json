@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T00:03:48+09:00",
+ "generated_at": "2026-12-17T00:09:25+09:00",
  "min_impressions": 300000,
  "categories": [
   "ホスト",
@@ -138,6 +138,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZqbRkYbQAIY9u5.jpg",
+     "width": 1200,
+     "height": 675
+    }
+   ],
    "author": {
     "name": "オーイシ✕加藤のピザラジオ #ピザラジ",
     "username": "okpizzaradio",
@@ -182,6 +190,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133186046456434688/img/L4mcRYWhVwyBSqzu.jpg",
+     "variants": [
+      {
+       "bit_rate": 288000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133186046456434688/vid/avc1/480x270/BOeccq9F8pDiugyS.mp4?tag=14"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133186046456434688/vid/avc1/640x360/Ct9s4gNmGTQHpDfr.mp4?tag=14"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133186046456434688/vid/avc1/1280x720/9Jpj4a-PLXsAVBOQ.mp4?tag=14"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2133186046456434688/pl/mefqxWI4FyVVfvb5.m3u8?tag=14"
+      }
+     ],
+     "width": 1280,
+     "height": 720
+    }
+   ],
    "author": {
     "name": "クロクマ",
     "username": "sorehatigauy",
@@ -219,6 +256,14 @@
    ],
    "matched_terms": [],
    "is_watched": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZqYHaOa8AI0Ymq.jpg",
+     "width": 1200,
+     "height": 675
+    }
+   ],
    "author": {
     "name": "滝沢ガレソ",
     "username": "tkzwgrs",
@@ -255,6 +300,40 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132759676114853889/img/H_3TFxebR-txOB20.jpg",
+     "variants": [
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132759676114853889/pl/MG8JpTGT9y98yKcV.m3u8"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132759676114853889/vid/avc1/1920x1080/4AWqHylDyx7UdtUR.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132759676114853889/vid/avc1/1280x720/md_n65FB3Cau41bp.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132759676114853889/vid/avc1/640x360/dowmkj1X2Lbl7sqY.mp4"
+      },
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132759676114853889/vid/avc1/480x270/Nulgq0A40pMUjXHf.mp4"
+      }
+     ],
+     "width": 1920,
+     "height": 1080
+    }
+   ],
    "author": {
     "name": "相棒",
     "username": "AibouNow",
@@ -298,7 +377,36 @@
     "その他"
    ],
    "matched_terms": [],
-   "is_watched": false
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133183371786559488/img/_pAiEYlhnUC89Jqd.jpg",
+     "variants": [
+      {
+       "bit_rate": 288000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133183371786559488/vid/avc1/480x270/zzFenUMzjzOioKAM.mp4?tag=14"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133183371786559488/vid/avc1/640x360/yIrsNXQ5aiJdbUlI.mp4?tag=14"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133183371786559488/vid/avc1/1280x720/xI6ovCKhBq7hpoQW.mp4?tag=14"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2133183371786559488/pl/NkB9DfikZ88evkZU.m3u8?tag=14&v=d9c"
+      }
+     ],
+     "width": 1280,
+     "height": 720
+    }
+   ]
   },
   {
    "id": "2133171170644197605",
@@ -321,6 +429,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133171147579748352/img/y4BBnvv17p5DD7iE.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133171147579748352/vid/avc1/320x470/jB006oCkUS4nD8Jc.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133171147579748352/vid/avc1/480x704/oCIr91BGtxp-VCeP.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133171147579748352/vid/avc1/720x1058/O8Sc5m26BY002lCE.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2133171147579748352/pl/wguD8xH0vPB7r7a2.m3u8?v=cfc"
+      }
+     ],
+     "width": 720,
+     "height": 1058
+    }
+   ],
    "author": {
     "name": "スギ茶",
     "username": "sugi_tea_sugi",
@@ -364,6 +501,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133170709107245056/img/mK9DqLkRxCT1vkY6.jpg",
+     "variants": [
+      {
+       "bit_rate": 288000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133170709107245056/vid/avc1/480x270/fGYOAVp_hnOpu2dL.mp4?tag=14"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133170709107245056/vid/avc1/640x360/hyzRytyHuH89o1i4.mp4?tag=14"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133170709107245056/vid/avc1/1280x720/-_Lm0F9z3pZ9snjm.mp4?tag=14"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2133170709107245056/pl/MNCJTmaljhhsaeU1.m3u8?tag=14"
+      }
+     ],
+     "width": 1920,
+     "height": 1080
+    }
+   ],
    "author": {
     "name": "GIANTS LIFE ⚾️",
     "username": "sakacho_6_7",
@@ -403,6 +569,35 @@
     "キャバ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133154918005649408/img/PY2zXp6Qhsn_PQHQ.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133154918005649408/vid/avc1/320x568/Z6VX-IphKmS07MC2.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133154918005649408/vid/avc1/480x852/l4yA3OQ-o3Th5Ha5.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133154918005649408/vid/avc1/720x1280/1tTs_xft0goooKR4.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2133154918005649408/pl/46u-XIxv84MShV7e.m3u8?v=cfc"
+      }
+     ],
+     "width": 720,
+     "height": 1280
+    }
+   ],
    "in_reports": true,
    "report_refs": [
     "rising_watch"
@@ -449,6 +644,35 @@
     "report:夜職その他"
    ],
    "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133153145186623488/img/-Tps3lHtxxyLwqMN.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133153145186623488/vid/avc1/496x270/8g5VqO2xOQynFCdB.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133153145186623488/vid/avc1/660x360/lZv-y2RJC9dP2Pgi.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133153145186623488/vid/avc1/886x482/lLza_gFNj-GnT97m.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2133153145186623488/pl/_xL5vrf9oPtSXsTf.m3u8?v=3cf"
+      }
+     ],
+     "width": 886,
+     "height": 482
+    }
+   ],
    "author": {
     "name": "ぷちまる",
     "username": "noi__73",
@@ -579,6 +803,35 @@
     "ラストコール"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2133147832278282240/pu/img/-RZiHkgxI4Ir3beq.jpg",
+     "variants": [
+      {
+       "bit_rate": 432000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/2133147832278282240/pu/vid/avc1/320x320/9c5B0qwcIbfyH6Tz.mp4?tag=12"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/2133147832278282240/pu/vid/avc1/540x540/JuwYTo1XaHfGw4sW.mp4?tag=12"
+      },
+      {
+       "bit_rate": 1280000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/2133147832278282240/pu/vid/avc1/720x720/7bJ2QyiQZJ4co8ur.mp4?tag=12"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/ext_tw_video/2133147832278282240/pu/pl/bGXN3gtpSvCLSmsX.m3u8?tag=12&v=992"
+      }
+     ],
+     "width": 1080,
+     "height": 1080
+    }
+   ],
    "in_reports": true,
    "report_refs": [
     "rising_watch"
@@ -622,6 +875,35 @@
     "ゆいぴす"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133146885355618304/img/TRLrqHx_yB0b-XrB.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133146885355618304/vid/avc1/492x270/qbSYITlVfe0nbfuk.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133146885355618304/vid/avc1/656x360/U-vQqFvBNt_wgOb5.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133146885355618304/vid/avc1/884x484/9vsb7juN2XL7LQ-P.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2133146885355618304/pl/b2OIONaqWL9NdkyK.m3u8"
+      }
+     ],
+     "width": 884,
+     "height": 484
+    }
+   ],
    "author": {
     "name": "夜職ファッション通信",
     "username": "yorunohuku",
@@ -892,7 +1174,41 @@
    "matched_terms": [
     "report:キャバクラ"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133122913641660416/img/_1KG1FKPftYedVqR.jpg",
+     "variants": [
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2133122913641660416/pl/kwyWbBticpgOmtbz.m3u8?v=cfc"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133122913641660416/vid/avc1/1920x1080/GPsxeNb_en6VgLHX.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133122913641660416/vid/avc1/1280x720/sThZZfxqfaHoPn_m.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133122913641660416/vid/avc1/640x360/NJDdnkcD8ZfXFYz6.mp4"
+      },
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133122913641660416/vid/avc1/480x270/6iNiQJEAX2V-RIZB.mp4"
+      }
+     ],
+     "width": 1920,
+     "height": 1080
+    }
+   ]
   },
   {
    "id": "2133121205091897441",
@@ -915,6 +1231,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133120818850996224/img/c9x9cpVwaRoVjceu.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133120818850996224/vid/avc1/480x270/WuaJziAMC4GeRGi7.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133120818850996224/vid/avc1/640x360/fdsZ6TNBcrS3O1Tm.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133120818850996224/vid/avc1/1024x576/ffA7kJIFzUb9bavO.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2133120818850996224/pl/Z0NIKgojzSSeeMqZ.m3u8"
+      }
+     ],
+     "width": 1024,
+     "height": 576
+    }
+   ],
    "author": {
     "name": "進撃の人気ツイ",
     "username": "PitaPitaPan_109",
@@ -953,6 +1298,35 @@
     "ラストコール"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2133117769562329088/pu/img/yq1WCgvuQxfAkkq3.jpg",
+     "variants": [
+      {
+       "bit_rate": 432000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/2133117769562329088/pu/vid/avc1/320x320/nxW42df4vVlyNuYd.mp4?tag=12"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/2133117769562329088/pu/vid/avc1/540x540/s2R6fD28J1wUNx9g.mp4?tag=12"
+      },
+      {
+       "bit_rate": 1280000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/2133117769562329088/pu/vid/avc1/720x720/_yUvEQ8-n4Rt8heO.mp4?tag=12"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/ext_tw_video/2133117769562329088/pu/pl/96-4j433XNxHP3MS.m3u8?tag=12"
+      }
+     ],
+     "width": 1200,
+     "height": 1200
+    }
+   ],
    "author": {
     "name": "ルイ社長【地上波TV出演ｽｶ】",
     "username": "genki_aira",
@@ -1027,6 +1401,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZQXiWsa4AAz1nt.jpg",
+     "width": 4096,
+     "height": 2897
+    }
+   ],
    "author": {
     "name": "みどりのマキバオー 公式",
     "username": "midorimakibao30",
@@ -1068,6 +1450,35 @@
     "report:キャバクラ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133108057249030144/img/2niFNJDQtXaxZMgH.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133108057249030144/vid/avc1/320x568/9rwmQdbec21VNffB.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133108057249030144/vid/avc1/480x852/iWajlTeG7u9fU5ps.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2133108057249030144/vid/avc1/720x1280/Za5IWKNHoAbFpFj3.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2133108057249030144/pl/1wxi-2VxYN3gc2AK.m3u8?v=cfc"
+      }
+     ],
+     "width": 720,
+     "height": 1280
+    }
+   ],
    "in_reports": true,
    "report_refs": [
     "rising"
@@ -1111,6 +1522,14 @@
     "report:夜職その他"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZpRHu_bEAA3_WG.jpg",
+     "width": 1179,
+     "height": 1164
+    }
+   ],
    "author": {
     "name": "まい",
     "username": "geffitihip",
@@ -1384,6 +1803,86 @@
     "report:キャバクラ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804Ya8AAuMtv.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804QbkAAzcZq.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804mbMAASbE9.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804aaIAA_cTT.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804kaAAEVaYZ.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804lakAILkVW.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804lakAA2PsK.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804rbYAA4ZDy.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804uaUAA0NWE.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804YaEAAj7L0.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804jaYAANyso.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804lbsAAeFHL.jpg",
+     "width": 1086,
+     "height": 1448
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZo804mbcAAKq47.jpg",
+     "width": 1086,
+     "height": 1448
+    }
+   ],
    "in_reports": true,
    "report_refs": [
     "rising"
@@ -1478,6 +1977,40 @@
    ],
    "matched_terms": [],
    "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132477146161393664/img/zqIo98rxt9YxIcde.jpg",
+     "variants": [
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132477146161393664/pl/S7ycpikvVcLXo7fN.m3u8?v=cfc"
+      },
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132477146161393664/vid/avc1/476x270/uC7hOWHE6eTO6zQJ.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132477146161393664/vid/avc1/1272x720/pNkXl5UL1QrlpdIh.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132477146161393664/vid/avc1/636x360/085b03Ur6yoyGB9X.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132477146161393664/vid/avc1/1908x1080/j9bqvay1V41Ba8ez.mp4"
+      }
+     ],
+     "width": 1908,
+     "height": 1080
+    }
+   ],
    "author": {
     "name": "滝沢ガレソ",
     "username": "tkzwgrs",
@@ -1670,6 +2203,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZllMChXwAA9geQ.jpg",
+     "width": 700,
+     "height": 1538
+    }
+   ],
    "author": {
     "name": "原神（Genshin）公式",
     "username": "Genshin_7",
@@ -1743,6 +2284,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoWeS7awAApRBM.jpg",
+     "width": 945,
+     "height": 2048
+    }
+   ],
    "author": {
     "name": "就活なにもしてない",
     "username": "QvAmi10446",
@@ -1862,6 +2411,128 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKNaUAA2IDJ.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKMasAAMqX4.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKEbQAEALGG.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHK6bIAANQBj.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKRbYAAnKPX.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKPb0AAbabo.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKfaQAAxY6s.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKcb0AEiXlv.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKWbgAwHznQ.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKXaEAA2aZm.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKtawAA4qjn.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKrbYAE8nzM.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKvboAAskKU.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHKxaMAAecoF.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHK0aAAAo6sZ.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHK0a0AEAG9q.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHMHbUAA_FK_.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHMAaYAAqLNV.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHQebwAAPhOS.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoMHVvawAAVnAc.jpg",
+     "width": 1254,
+     "height": 1254
+    }
+   ],
    "author": {
     "name": "ぱんだ",
     "username": "brighter2525",
@@ -2004,6 +2675,62 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoFBfHbgAA2Lf2.jpg",
+     "width": 1440,
+     "height": 2160
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoFB30agAAi-iO.jpg",
+     "width": 1727,
+     "height": 2160
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoFCVGbUAAf1VW.jpg",
+     "width": 3240,
+     "height": 2160
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoFDfSaEAAuupn.jpg",
+     "width": 3240,
+     "height": 2160
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoFDvsaYAAj1bK.jpg",
+     "width": 3240,
+     "height": 2160
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoFFEwawAAich_.jpg",
+     "width": 1439,
+     "height": 2160
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoFFfhbMAAh6pz.jpg",
+     "width": 1054,
+     "height": 1054
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoFGFia8AAonri.jpg",
+     "width": 1542,
+     "height": 2160
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoFGoSbAAA_ptv.jpg",
+     "width": 1000,
+     "height": 1500
+    }
+   ],
    "author": {
     "name": "オリコンニュース",
     "username": "oricon",
@@ -2048,6 +2775,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZoB9e1bMAE0mGQ.jpg",
+     "width": 1080,
+     "height": 1350
+    }
+   ],
    "author": {
     "name": "NHK紅白歌合戦",
     "username": "nhk_kouhaku",
@@ -2092,6 +2827,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132817873420926976/img/hcNicYblOHuEAB4X.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132817873420926976/vid/avc1/320x568/XlWtuQ6Q13VNz7P5.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132817873420926976/vid/avc1/480x852/qmwFx8s40ueOHmto.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132817873420926976/vid/avc1/720x1280/DU9uw_w-qx4NvW55.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132817873420926976/pl/Tf6ty9OHbXoHkzfN.m3u8?v=cfc"
+      }
+     ],
+     "width": 720,
+     "height": 1280
+    }
+   ],
    "author": {
     "name": "May_Roma めいろま　谷本真由美",
     "username": "May_Roma",
@@ -2194,6 +2958,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132991256725000192/img/zYXGlXcUTK1QL1Cx.jpg",
+     "variants": [
+      {
+       "bit_rate": 288000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132991256725000192/vid/avc1/490x270/6d8RMum3A6NIQ-fs.mp4?tag=14"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132991256725000192/vid/avc1/652x360/68Qq9JqJHooxcOyi.mp4?tag=14"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132991256725000192/vid/avc1/1278x704/O6Vn_ms7-5cTFJ_3.mp4?tag=14"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132991256725000192/pl/94vEmMD-cNmRSgVP.m3u8?tag=14&v=14d"
+      }
+     ],
+     "width": 1278,
+     "height": 704
+    }
+   ],
    "author": {
     "name": "aiiro",
     "username": "inowa_ai",
@@ -2300,6 +3093,20 @@
     "report:キャバクラ"
    ],
    "is_watched": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZm9XuCa8AAu26Q.jpg",
+     "width": 1179,
+     "height": 2057
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZm9XuIboAEPFUi.jpg",
+     "width": 1179,
+     "height": 2042
+    }
+   ],
    "author": {
     "name": "ぴぴまる",
     "username": "satukihakawaii",
@@ -2401,6 +3208,40 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132483431300804608/img/6PluhjllcbtkDrqE.jpg",
+     "variants": [
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132483431300804608/pl/TZYNcyVhAwD802eh.m3u8?v=cfc"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132483431300804608/vid/avc1/1920x1080/WQHgV5Xyi5Ppmjhb.mp4"
+      },
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132483431300804608/vid/avc1/480x270/hNIA48XvzmUvIYKa.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132483431300804608/vid/avc1/640x360/kvU-smMUq7X4W_HJ.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132483431300804608/vid/avc1/1280x720/_SqFHyiZAwW5IJYt.mp4"
+      }
+     ],
+     "width": 1920,
+     "height": 1080
+    }
+   ],
    "author": {
     "name": "Tsukasa Shirakawa（白川司）",
     "username": "lingualandjp",
@@ -2437,6 +3278,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZnCCcDaQAASAd7.jpg",
+     "width": 1446,
+     "height": 2048
+    }
+   ],
    "author": {
     "name": "たかしぃ@c109(火)東2ス19b",
     "username": "T4ka_C",
@@ -2473,6 +3322,86 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-ba0AAy9Ck.jpg",
+     "width": 1206,
+     "height": 1123
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-abQAAVJxh.jpg",
+     "width": 1206,
+     "height": 1096
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-cbgAAKjTD.jpg",
+     "width": 1167,
+     "height": 1149
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-bacAAcEqA.jpg",
+     "width": 1206,
+     "height": 1117
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-eawAAwyuW.jpg",
+     "width": 1206,
+     "height": 1077
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-jaAAAaphR.jpg",
+     "width": 1206,
+     "height": 1123
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-daoAAKU-Y.jpg",
+     "width": 1206,
+     "height": 1130
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-basAAWQ9Y.jpg",
+     "width": 1206,
+     "height": 1155
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-Va8AAXkFI.jpg",
+     "width": 1206,
+     "height": 1110
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-caAAAzMOq.jpg",
+     "width": 1206,
+     "height": 1129
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-abkAA-H5C.jpg",
+     "width": 1206,
+     "height": 1130
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-cbYAAZakt.jpg",
+     "width": 1206,
+     "height": 1091
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmhC-baMAADOTU.jpg",
+     "width": 1206,
+     "height": 790
+    }
+   ],
    "author": {
     "name": "だる꧞",
     "username": "jxxlll_",
@@ -2546,6 +3475,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmYizgaIAEMUEW.png",
+     "width": 408,
+     "height": 864
+    }
+   ],
    "author": {
     "name": "与沢 翼 / YOZAWA TSUBASA",
     "username": "tsubasa_yozawa",
@@ -2679,6 +3616,20 @@
     "report:夜職その他"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmQHd7bcAEET9-.jpg",
+     "width": 1080,
+     "height": 1117
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZmQHxAaEAAUv_5.jpg",
+     "width": 851,
+     "height": 1068
+    }
+   ],
    "author": {
     "name": "𝕹",
     "username": "deep12myse0u1",
@@ -2880,6 +3831,20 @@
     "report:キャバクラ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZl97rVbUAAJILh.jpg",
+     "width": 1537,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZl97rbaYAABN1V.jpg",
+     "width": 1640,
+     "height": 2048
+    }
+   ],
    "author": {
     "name": "タイチ",
     "username": "taichi0319",
@@ -2919,6 +3884,40 @@
     "report:歌舞伎町"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132852667445878784/img/gQ81h1NkvDNPbcfD.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132852667445878784/vid/avc1/320x568/egfBbyhECaKTcaSi.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132852667445878784/vid/avc1/480x852/x68Z9Z6XRJyP7YcQ.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132852667445878784/vid/avc1/1080x1920/fk4F5QHBggI-SLxc.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132852667445878784/vid/avc1/720x1280/uinDSsl5NGL09oxJ.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132852667445878784/pl/LROxUKG7ZqL0UDQu.m3u8"
+      }
+     ],
+     "width": 1080,
+     "height": 1920
+    }
+   ],
    "author": {
     "name": "めるるん",
     "username": "merurun_o0o",
@@ -3053,6 +4052,40 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132844110205874176/img/VI23XPhTiCmQwkU6.jpg",
+     "variants": [
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132844110205874176/pl/0t96nHIOhfDPOVrN.m3u8?v=cfc"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132844110205874176/vid/avc1/480x852/SUu5C8Pmdwza_qYG.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132844110205874176/vid/avc1/720x1278/5DcZxb9_NvjYZAsp.mp4"
+      },
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132844110205874176/vid/avc1/320x568/8_7dXuX38SlLeybR.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132844110205874176/vid/avc1/1206x2142/JpeE_hKjqQ-i5H-W.mp4"
+      }
+     ],
+     "width": 1206,
+     "height": 2142
+    }
+   ],
    "author": {
     "name": "地雷チャン@ごえんズっ！",
     "username": "amatsuuni",
@@ -3126,6 +4159,40 @@
    ],
    "matched_terms": [],
    "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132841220124913664/img/gavbgLAAHL8KXya3.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132841220124913664/vid/avc1/480x270/Z6R7hz5Q0RIhNrkJ.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132841220124913664/vid/avc1/640x360/pA2ueu3on2Z7Erj2.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132841220124913664/vid/avc1/1920x1080/rj8VlE_0tBjOMXve.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132841220124913664/pl/aHe9oM4U6kHg00YY.m3u8"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132841220124913664/vid/avc1/1280x720/9bTAj7M7nsXkZZvJ.mp4"
+      }
+     ],
+     "width": 1920,
+     "height": 1080
+    }
+   ],
    "author": {
     "name": "すーぱーさちこ🪽",
     "username": "super_sachico",
@@ -3408,6 +4475,40 @@
     "ラヴ上等"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132830742556368896/img/2Ju3E77Yyc2MGhON.jpg",
+     "variants": [
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132830742556368896/pl/ZhrIQu-QFOgWRmQV.m3u8?v=6cf"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132830742556368896/vid/avc1/720x1280/sGneepPz9mblDxPN.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132830742556368896/vid/avc1/1080x1920/98juhYPcseYHGKyK.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132830742556368896/vid/avc1/480x852/CL1rSZIVkyHjNtzv.mp4"
+      },
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132830742556368896/vid/avc1/320x568/tLxwuN1qmRWNXuhp.mp4"
+      }
+     ],
+     "width": 1080,
+     "height": 1920
+    }
+   ],
    "author": {
     "name": "竈門出不子",
     "username": "kamadodebuko",
@@ -4378,6 +5479,30 @@
     "女性用風俗"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132797750433759232/img/M7xasHRqIjWtYwKZ.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132797750433759232/vid/avc1/320x568/N4tZfr2klxz-W4oW.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132797750433759232/vid/avc1/432x768/eY0eLv27IljJNHUi.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132797750433759232/pl/kSqHU5iw7AK6PRQM.m3u8"
+      }
+     ],
+     "width": 432,
+     "height": 768
+    }
+   ],
    "author": {
     "name": "【18禁】今夜のおかず",
     "username": "loveavavav3",
@@ -5807,7 +6932,15 @@
     "その他"
    ],
    "matched_terms": [],
-   "is_watched": false
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZkcHy8aYAA2ACF.jpg",
+     "width": 1170,
+     "height": 1170
+    }
+   ]
   },
   {
    "id": "2132765570999447676",
@@ -6462,7 +7595,36 @@
     "ラストコール",
     "ヤマトリノ"
    ],
-   "is_watched": false
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2132755286221791232/pu/img/dIq3qoolrRoAa8m2.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/2132755286221791232/pu/vid/avc1/490x270/vzSxnfe_7FiwcOrp.mp4?tag=12"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/2132755286221791232/pu/vid/avc1/654x360/jAjlzbGzP40ZQb97.mp4?tag=12"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/2132755286221791232/pu/vid/avc1/1206x662/g0rj4MlxMf6fkgu6.mp4?tag=12"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/ext_tw_video/2132755286221791232/pu/pl/I_w7qz05IalBK9U3.m3u8?tag=12"
+      }
+     ],
+     "width": 1206,
+     "height": 662
+    }
+   ]
   },
   {
    "id": "2132755108773716198",
@@ -7687,7 +8849,16 @@
     "その他"
    ],
    "matched_terms": [],
-   "is_watched": false
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZg9iCmawAAIcLj.png",
+     "width": 600,
+     "height": 358,
+     "alt_text": "耳が潰れていて勤務歴を聞いてくるのはかなり怪しいですね…\nどこのお店か分からないですがもし出稼ぎなら一旦そのお店への派遣はやめておいた方が無難ですね"
+    }
+   ]
   },
   {
    "id": "2132691700854481257",
@@ -7715,6 +8886,46 @@
     "港区女子"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132691625281478656/img/DOnL1IdJF7fjAvkr.jpg",
+     "variants": [
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132691625281478656/vid/avc1/1080x2520/k4PHj8kggNGdc_lz.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132691625281478656/vid/avc1/480x1120/HKztitd5Cu4abQAv.mp4"
+      },
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132691625281478656/vid/avc1/320x746/4wnTZsJqghtCoJaa.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132691625281478656/pl/7AR82EEN2LPLiQDl.m3u8?v=cfc"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132691625281478656/vid/avc1/720x1680/siOoKrms8oC7rBNF.mp4"
+      }
+     ],
+     "width": 1080,
+     "height": 2520
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZjXzIyaIAAIMt2.jpg",
+     "width": 739,
+     "height": 1280
+    }
+   ],
    "author": {
     "name": "黒崎店長【 鬼軍曹 】",
     "username": "the9love",
@@ -8538,7 +9749,36 @@
     "その他"
    ],
    "matched_terms": [],
-   "is_watched": false
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132635384869978112/img/2kZZHGX3wqL6YSAc.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132635384869978112/vid/avc1/488x270/eXPjw3gbcEuBUQ06.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132635384869978112/vid/avc1/652x360/Wdk6BfNCg5WZyqqe.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132635384869978112/vid/avc1/888x490/DxcJMlGS10YU5VaY.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132635384869978112/pl/Qa5cde2a4sWl_PlW.m3u8"
+      }
+     ],
+     "width": 888,
+     "height": 490
+    }
+   ]
   },
   {
    "id": "2132643315581624497",
@@ -11532,6 +12772,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131738779862114305/img/H2buolIZIi4k_TZt.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2131738779862114305/vid/avc1/320x568/tj6ljxejsdrAcWA3.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2131738779862114305/vid/avc1/480x852/ONIoDrxAQoh8_Akg.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2131738779862114305/vid/avc1/720x1280/E1Di9TONq1K-Nndt.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2131738779862114305/pl/rcm-BQiZmz9uCFyY.m3u8"
+      }
+     ],
+     "width": 720,
+     "height": 1280
+    }
+   ],
    "author": {
     "name": "céline ✮⋆˙",
     "username": "phuphaholic",
@@ -24371,7 +25640,41 @@
     "その他"
    ],
    "matched_terms": [],
-   "is_watched": false
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2132032981804146688/img/SmAxVd5dGV7sMqwP.jpg",
+     "variants": [
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2132032981804146688/pl/SnhsZqibO6ZWay3B.m3u8?tag=16&v=20f"
+      },
+      {
+       "bit_rate": 288000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132032981804146688/vid/avc1/480x270/CDV4EOlFhxyN8Edx.mp4?tag=16"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132032981804146688/vid/avc1/1280x720/cB4Sufn8o9vzMNjU.mp4?tag=16"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132032981804146688/vid/avc1/640x360/Wifgu91SpCsKNT8m.mp4?tag=16"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2132032981804146688/vid/avc1/1920x1080/EwZqYsh7h2KEx38R.mp4?tag=16"
+      }
+     ],
+     "width": 1920,
+     "height": 1080
+    }
+   ]
   },
   {
    "id": "2132031675169402898",
@@ -32106,6 +33409,40 @@
     "ラストコール"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2131634434919276545/img/VCd2UlF3AlKlbXFw.jpg",
+     "variants": [
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2131634434919276545/pl/XGeXux8PVALNStGv.m3u8"
+      },
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2131634434919276545/vid/avc1/320x568/TAqP1ODLESr98iey.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2131634434919276545/vid/avc1/720x1280/h5xdn5Gqr6a1jvNL.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2131634434919276545/vid/avc1/1080x1920/WIS7MlwnAtcPlNvI.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2131634434919276545/vid/avc1/480x852/ebSePTiAaDHSOa9M.mp4"
+      }
+     ],
+     "width": 1080,
+     "height": 1920
+    }
+   ],
    "author": {
     "name": "令和みな",
     "username": "reiwa___mina",
@@ -76635,6 +77972,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129142284285579264/img/8mGpF9Sx987Su75y.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2129142284285579264/vid/avc1/450x270/2DGRbA3U6BC3t5uK.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2129142284285579264/vid/avc1/602x360/_5klTe0qqerfpAXU.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2129142284285579264/vid/avc1/1168x698/d4_9gzMXfKZhFW-f.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2129142284285579264/pl/O-lfuxfLF8MXjDY6.m3u8?v=fd7"
+      }
+     ],
+     "width": 1168,
+     "height": 698
+    }
+   ],
    "author": {
     "name": "小野みなと＠借金1億の元社長",
     "username": "onominato1122",
@@ -84236,6 +85602,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY8SibEbYAAhflR.jpg",
+     "width": 630,
+     "height": 494
+    }
+   ],
    "author": {
     "name": "Fabrizio Romano",
     "username": "FabrizioRomano",
@@ -150421,6 +151795,26 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYikxefb0AAY8_n.jpg",
+     "width": 4096,
+     "height": 3072
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYikxb3akAA8z1y.jpg",
+     "width": 4096,
+     "height": 3069
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYikxcjboAAvEex.jpg",
+     "width": 2304,
+     "height": 4096
+    }
+   ],
    "author": {
     "name": "Snow Man / MENT RECORDING",
     "username": "SN__20200122",
@@ -150562,6 +151956,20 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYikfLHWQAALpY2.jpg",
+     "width": 1110,
+     "height": 1280
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYikhELXAAA5d4N.jpg",
+     "width": 1110,
+     "height": 1280
+    }
+   ],
    "author": {
     "name": "Marvel Updates",
     "username": "marvel_updat3s",
@@ -158137,6 +159545,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2128033011442892800/img/8V4_Zl6M2cJti7X3.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2128033011442892800/vid/avc1/480x270/jEfugm4XloLDAC67.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2128033011442892800/vid/avc1/640x360/qj7Hp0qAsrmVO58-.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2128033011442892800/vid/avc1/1280x720/W4nGg6afIGJS9PrX.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2128033011442892800/pl/hcgsvdTCjnS3_n1d.m3u8?v=e64"
+      }
+     ],
+     "width": 1280,
+     "height": 720
+    }
+   ],
    "author": {
     "name": "X Freeze",
     "username": "XFreeze",
@@ -170830,6 +172267,40 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127678428488822784/img/vv3sL31YrVwbZ8Jp.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2127678428488822784/vid/avc1/480x270/DWKRVx9xaP1vKBhf.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2127678428488822784/pl/FVrlOutQ1LHQB62f.m3u8"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2127678428488822784/vid/avc1/1280x720/urQo8UDZMTtEHC2C.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2127678428488822784/vid/avc1/640x360/sfZiLVfCW9PeMjMQ.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2127678428488822784/vid/avc1/1920x1080/mpighgvg6Fhxe4P2.mp4"
+      }
+     ],
+     "width": 1920,
+     "height": 1080
+    }
+   ],
    "author": {
     "name": "palehonk",
     "username": "palehonk",
@@ -179807,6 +181278,30 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2127394000919543808/img/ovltnmzuI8HcP8i7.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2127394000919543808/vid/avc1/498x270/rHnAw0MTnXODwfVj.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2127394000919543808/vid/avc1/750x406/HtwhSgyW3CmAc-PW.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2127394000919543808/pl/TnipIrPyI0lOjoWR.m3u8?v=cfc"
+      }
+     ],
+     "width": 750,
+     "height": 406
+    }
+   ],
    "author": {
     "name": "イケボ看護師💉",
     "username": "hinatamaru1215",
@@ -198657,6 +200152,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYRL9QhbIAAQ7Ee.jpg",
+     "width": 678,
+     "height": 378
+    }
+   ],
    "author": {
     "name": "ユーチュラ-YouTubeランキング",
     "username": "ytranking",
@@ -248062,6 +249565,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/1999796273419890689/img/BYWLFEMdmA4C04II.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/1999796273419890689/vid/avc1/320x568/il1J1WpN3P0r62rX.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/1999796273419890689/vid/avc1/480x852/qHnh-dLER4oeQM9K.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/1999796273419890689/vid/avc1/720x1280/-_Avdi2lvYUCkQDZ.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/1999796273419890689/pl/jSNz9oThQzSDBgtd.m3u8?v=cfc"
+      }
+     ],
+     "width": 720,
+     "height": 1280
+    }
+   ],
    "author": {
     "name": "いっちー@バーチャル精神科医",
     "username": "ichiipsy",
@@ -255517,6 +257049,35 @@
    ],
    "matched_terms": [],
    "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125248004181639168/img/A3iy9GOg5p-evlur.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2125248004181639168/vid/avc1/480x270/y6-fb9oaSi50fFtF.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2125248004181639168/vid/avc1/640x360/I5TNyR4lTRSvJdui.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2125248004181639168/vid/avc1/1280x720/hc0ogND8tn3oEOPu.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2125248004181639168/pl/JvFZH9iUtkVsxSDo.m3u8"
+      }
+     ],
+     "width": 1280,
+     "height": 720
+    }
+   ],
    "author": {
     "name": "ぴぴまる子🪼",
     "username": "satukihakawaii",
@@ -275068,6 +276629,14 @@
     "風俗"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HX4IwJDawAA1uY4.jpg",
+     "width": 1152,
+     "height": 595
+    }
+   ],
    "author": {
     "name": "恋愛のドグマ🦁マッチングアプリ恋活婚活で幸福を掴ませる",
     "username": "dogmapua666",
@@ -275132,6 +276701,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125141739908546560/img/Gvv0YAV11Y3Bhcsi.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2125141739908546560/vid/avc1/474x270/zG8bTYyq7rDfwqmM.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2125141739908546560/vid/avc1/632x360/nHRiJlUdFnRZL-iu.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2125141739908546560/vid/avc1/1158x658/V2r2TI862XrSMn5p.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2125141739908546560/pl/dI4JkWDaKZqSzRi1.m3u8?v=cfc"
+      }
+     ],
+     "width": 1158,
+     "height": 658
+    }
+   ],
    "author": {
     "name": "歓喜将軍",
     "username": "toubu_yakenoh",
@@ -282408,6 +284006,30 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125023993715728384/img/pqUycF7rS2NP6Cez.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2125023993715728384/vid/avc1/492x270/Dz6XEvj6tJoCss1L.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2125023993715728384/vid/avc1/750x410/6OQ_3qEuP8wMPdLG.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2125023993715728384/pl/w3HsmWoaS1RIiA-Z.m3u8"
+      }
+     ],
+     "width": 750,
+     "height": 410
+    }
+   ],
    "author": {
     "name": "イケボ看護師💉",
     "username": "hinatamaru1215",
@@ -283732,6 +285354,20 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HX12GPwXgAAmXPF.jpg",
+     "width": 2356,
+     "height": 2554
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HX12Gs6WIAAhPCh.jpg",
+     "width": 2356,
+     "height": 2554
+    }
+   ],
    "author": {
     "name": "Kalshi Film",
     "username": "Kalshi_Film",
@@ -346727,6 +348363,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123636112941801472/img/Dd_ex2KCdoxFUjGG.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123636112941801472/vid/avc1/480x270/362xq64MluhZLsWl.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123636112941801472/vid/avc1/640x360/Q6AtwaHNo4UdlPUs.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123636112941801472/vid/avc1/1024x576/r-p6hL65fFrwkIrH.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2123636112941801472/pl/s9A7mdUhB2nG8mD4.m3u8?v=431"
+      }
+     ],
+     "width": 1024,
+     "height": 576
+    }
+   ],
    "author": {
     "name": "Robin Des Taxes 🇫🇷",
     "username": "RobinDesTaxes",
@@ -354717,6 +356382,68 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXg1A7nbsAA84fg.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXg1A7obsAAKdxi.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXg1A7pagAAmFRb.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXg1A7nbkAAXSwS.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXg1A7qboAAI07H.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXg1A7oa0AAZQlD.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXg1A7ubsAAylwo.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXg1A7naUAA_w2X.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXg1A7nbYAA6iqL.jpg",
+     "width": 1254,
+     "height": 1254
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXg1A7oagAAj68b.jpg",
+     "width": 1254,
+     "height": 1254
+    }
+   ],
    "author": {
     "name": "ぽんま",
     "username": "hukugyou_maniaa",
@@ -368622,6 +370349,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2070838003833217024/img/kQVLz_IGFUnjRi7h.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2070838003833217024/vid/avc1/480x270/hhbq7ra_d60fpo-1.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2070838003833217024/vid/avc1/640x360/5_6UDgewB6mnuaLl.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2070838003833217024/vid/avc1/1280x720/sDRG7Ep2b3O1JTPg.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2070838003833217024/pl/Xjdnt-pUJ3cWQqNL.m3u8?v=cfc"
+      }
+     ],
+     "width": 1280,
+     "height": 720
+    }
+   ],
    "author": {
     "name": "ゆうちゃ",
     "username": "yucha_poop",
@@ -368850,6 +370606,20 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXbU6kbbIAAUuRA.jpg",
+     "width": 600,
+     "height": 1280
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXbU6knboAEkTX1.jpg",
+     "width": 600,
+     "height": 1333
+    }
+   ],
    "author": {
     "name": "エピちゃん",
     "username": "epichan77",
@@ -379650,6 +381420,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXZmTuvaoAEXRd1.jpg",
+     "width": 1000,
+     "height": 707
+    }
+   ],
    "author": {
     "name": "マノ",
     "username": "mano_mo0",
@@ -383075,6 +384853,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXZDMoZbYAAkBvK.jpg",
+     "width": 1638,
+     "height": 921
+    }
+   ],
    "author": {
     "name": "ななみ",
     "username": "nanami2942",
@@ -383500,6 +385286,64 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122947203924885504/img/sj7OgDAI7NYvCD4D.jpg",
+     "variants": [
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2122947203924885504/vid/avc1/452x360/IH2Dw6a1zuajBb_j.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2122947203924885504/vid/avc1/904x720/KQCqnHRmYXhBSb3N.mp4"
+      },
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2122947203924885504/vid/avc1/338x270/V8QTmvSxdZ-Ctt45.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2122947203924885504/pl/r34KZ3TpRf-6xo5q.m3u8?v=7f7"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2122947203924885504/vid/avc1/1414x1126/99O4GPRRIE8zTR8U.mp4"
+      }
+     ],
+     "width": 1414,
+     "height": 1126
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXY5O_maQAAPqim.jpg",
+     "width": 400,
+     "height": 598
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXY5O-9aQAAZBnB.jpg",
+     "width": 927,
+     "height": 1381
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXY5O-2aAAE8gx5.jpg",
+     "width": 1084,
+     "height": 1800
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXY5O-ubMAAFIdo.jpg",
+     "width": 1369,
+     "height": 1653
+    }
+   ],
    "author": {
     "name": "全切開の名医探し🏥埋没法/タレ目形成/裏 表ハムラ、目の下のたるみ取り、眉下切開、眼瞼下垂",
     "username": "motiva55",
@@ -385555,6 +387399,26 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXYT9yxXMAAtsyq.jpg",
+     "width": 2000,
+     "height": 2000
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXYT9ytWYAAL8JZ.jpg",
+     "width": 2731,
+     "height": 2731
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXYT9ywWIAAtRhM.jpg",
+     "width": 900,
+     "height": 600
+    }
+   ],
    "author": {
     "name": "윈터얼트",
     "username": "wntrult",
@@ -414391,6 +416255,86 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjeabkAA1KsP.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjdSasAAz-vB.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjdRakAAh9rH.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjdca8AEdWoD.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjdbbUAA0Kw4.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjdgaEAAe_KL.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjiCaYAAdZOa.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjh8bYAAmGdr.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjhwaoAEB-_6.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjiObsAAnmp8.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjiDbsAAoWoY.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjiHawAAjEng.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXQAjiKbQAAlnDq.jpg",
+     "width": 2048,
+     "height": 2048
+    }
+   ],
    "author": {
     "name": "しゅんドラン",
     "username": "k42wKKihKBGTvXv",
@@ -424230,6 +426174,40 @@
     "キャバ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122163269133905920/img/MUFmzYc58YZTBkIM.jpg",
+     "variants": [
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2122163269133905920/pl/voN91FLQzi23CWQi.m3u8"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2122163269133905920/vid/avc1/480x852/tuGkitIwNCny9549.mp4"
+      },
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2122163269133905920/vid/avc1/320x568/3xOwfTa8Jr2GiJqL.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2122163269133905920/vid/avc1/720x1280/kvnF6AOdb1cEJGSH.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2122163269133905920/vid/avc1/1080x1920/9zTFQgxkSlyrk51z.mp4"
+      }
+     ],
+     "width": 1080,
+     "height": 1920
+    }
+   ],
    "author": {
     "name": "DA1K1|日本1バカな映像ディレクター",
     "username": "DA1K1nensyu",
@@ -785214,7 +787192,36 @@
     "監視アカウント"
    ],
    "matched_terms": [],
-   "is_watched": true
+   "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2098427898835369984/img/Co3FtwDk8-uFII7i.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2098427898835369984/vid/avc1/320x368/nXYdh53WemuvoWtO.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2098427898835369984/vid/avc1/480x552/Dbxse0_KlUjXjQzJ.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2098427898835369984/vid/avc1/640x738/YHFh5xRyhYuyea5n.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2098427898835369984/pl/KIAjvsycO4Vdq9i_.m3u8?v=cb9"
+      }
+     ],
+     "width": 640,
+     "height": 738
+    }
+   ]
   },
   {
    "id": "2099410795377631580",
@@ -822063,7 +824070,36 @@
     "その他"
    ],
    "matched_terms": [],
-   "is_watched": false
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/media/HHsr3dPXsAMUZMq.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2052282253133193224/vid/avc1/320x400/tAKdVDOVJkwxYvD-.mp4?tag=14"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2052282253133193224/vid/avc1/480x600/f2LOTHMF_j_s_Pbg.mp4?tag=14"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2052282253133193224/vid/avc1/720x900/wbxNLV1rnPQjF4v7.mp4?tag=14"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2052282253133193224/pl/-sC1DyDIKKh2Uj4Q.m3u8?tag=14&v=5d2"
+      }
+     ],
+     "width": 1080,
+     "height": 1350
+    }
+   ]
   },
   {
    "id": "2052476558837969334",
