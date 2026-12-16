@@ -1,6 +1,134 @@
 {
- "generated_at": "2026-12-16T00:04:03+09:00",
+ "generated_at": "2026-12-17T00:03:49+09:00",
  "daily": [
+  {
+   "date": "2026-12-16",
+   "rising": [
+    {
+     "id": "2133108091252281506",
+     "views": 454037,
+     "hours_since_post": 6.76,
+     "views_per_hour": 67197,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    },
+    {
+     "id": "2133084710171779336",
+     "views": 452228,
+     "hours_since_post": 8.31,
+     "views_per_hour": 54451,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    },
+    {
+     "id": "2133036109391335897",
+     "views": 473503,
+     "hours_since_post": 11.52,
+     "views_per_hour": 41089,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2133190231973409141",
+     "views": 137568,
+     "hours_since_post": 1.32,
+     "views_per_hour": 104470,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "六本木のクラブやパパ活に触れた引用投稿"
+    },
+    {
+     "id": "2133154939912507652",
+     "views": 185204,
+     "hours_since_post": 3.65,
+     "views_per_hour": 50685,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "キャバ嬢のライブでのハプニング動画"
+    },
+    {
+     "id": "2133147851429388493",
+     "views": 188785,
+     "hours_since_post": 4.12,
+     "views_per_hour": 45783,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "ラストコールのローランドさんの英語の切り抜き"
+    },
+    {
+     "id": "2133139610515714299",
+     "views": 213007,
+     "hours_since_post": 4.67,
+     "views_per_hour": 45618,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "バロン六本木・かりんさんの整形の話"
+    }
+   ],
+   "review": [
+    {
+     "id": "2132777944766378347",
+     "before_views": 431392,
+     "after_views": 737219,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2132778664295329811",
+     "before_views": 371233,
+     "after_views": 412396,
+     "crossed_500k": false,
+     "source": "rising"
+    },
+    {
+     "id": "2132757554056814943",
+     "before_views": 452010,
+     "after_views": 691700,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2132768213255770290",
+     "before_views": 305771,
+     "after_views": 446400,
+     "crossed_500k": false,
+     "source": "rising"
+    },
+    {
+     "id": "2132778873297437021",
+     "before_views": 297700,
+     "after_views": 761795,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2132779712170881131",
+     "before_views": 227755,
+     "after_views": 498872,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2132788847511761201",
+     "before_views": 165975,
+     "after_views": 364610,
+     "crossed_500k": false,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 3,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 3,
+     "crossed": 1
+    }
+   ]
+  },
   {
    "date": "2026-12-15",
    "rising": [
@@ -6167,131 +6295,6 @@
      "condition_label": "投稿から3時間以内で10万表示以上",
      "total": 2,
      "crossed": 1
-    }
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "rising": [
-    {
-     "id": "2110622031704363369",
-     "views": 421670,
-     "hours_since_post": 7.7,
-     "views_per_hour": 54760,
-     "condition_label": "投稿から12時間以内で40万表示以上"
-    }
-   ],
-   "rising_watch": [
-    {
-     "id": "2110675180062441776",
-     "views": 256506,
-     "hours_since_post": 4.18,
-     "views_per_hour": 61360,
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "reason": "趣味ランキングでキャバクラを低い趣味に挙げた投稿"
-    },
-    {
-     "id": "2110708201620742617",
-     "views": 108008,
-     "hours_since_post": 1.99,
-     "views_per_hour": 54177,
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "reason": "元カレ×浮気相手×太客が激突するホストコール番組ネタ"
-    },
-    {
-     "id": "2110704810316173808",
-     "views": 109586,
-     "hours_since_post": 2.22,
-     "views_per_hour": 49406,
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "reason": "明日花キララさんと桐生レイラさんの告白エピソード"
-    }
-   ],
-   "review": [
-    {
-     "id": "2110337388564410476",
-     "before_views": 446956,
-     "after_views": 2167886,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2110336819137282340",
-     "before_views": 321404,
-     "after_views": 1173240,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2110309790752883071",
-     "before_views": 440882,
-     "after_views": 1292410,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2110318725534720344",
-     "before_views": 310827,
-     "after_views": 608651,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2110308784983920970",
-     "before_views": 352293,
-     "after_views": null,
-     "crossed_500k": null,
-     "source": "rising"
-    },
-    {
-     "id": "2110272099625664796",
-     "before_views": 473716,
-     "after_views": 899290,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2110221412678131887",
-     "before_views": 455543,
-     "after_views": 587883,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2110336353850576964",
-     "before_views": 181412,
-     "after_views": null,
-     "crossed_500k": null,
-     "source": "rising_watch"
-    },
-    {
-     "id": "2110303796199145762",
-     "before_views": 179280,
-     "after_views": 499372,
-     "crossed_500k": false,
-     "source": "rising_watch"
-    }
-   ],
-   "hit_rate": [
-    {
-     "condition_label": "投稿から6時間以内で30万表示以上",
-     "total": 5,
-     "crossed": 4
-    },
-    {
-     "condition_label": "投稿から12時間以内で40万表示以上",
-     "total": 2,
-     "crossed": 2
-    },
-    {
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "total": 1,
-     "crossed": 0
-    },
-    {
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "total": 1,
-     "crossed": 0
     }
    ]
   }
