@@ -1,14 +1,14 @@
 {
- "generated_at": "2026-12-18T06:42:06+09:00",
+ "generated_at": "2026-12-22T06:41:57+09:00",
  "min_impressions": 300000,
- "total_posts": 14897,
- "total_accounts": 6353,
+ "total_posts": 14939,
+ "total_accounts": 6369,
  "below_threshold_posts": 346,
  "report_missing_ids": [],
  "unknown_user_posts": 0,
  "period": {
   "oldest_jst": "2019-06-29T22:22:43+09:00",
-  "newest_jst": "2026-12-18T05:08:15+09:00"
+  "newest_jst": "2026-12-22T04:36:52+09:00"
  },
  "categories": [
   "ホスト",
@@ -138,34 +138,34 @@
  ],
  "by_category": {
   "ホスト": {
-   "posts": 983,
-   "impressions": 2367013605,
-   "likes": 6326746
+   "posts": 992,
+   "impressions": 2377447604,
+   "likes": 6347577
   },
   "キャバクラ": {
-   "posts": 2250,
-   "impressions": 5505406399,
-   "likes": 11703517
+   "posts": 2256,
+   "impressions": 5524090933,
+   "likes": 11784531
   },
   "歌舞伎町": {
-   "posts": 261,
-   "impressions": 715075413,
-   "likes": 2038806
+   "posts": 262,
+   "impressions": 716303877,
+   "likes": 2045353
   },
   "夜職その他": {
-   "posts": 1043,
-   "impressions": 2694983671,
-   "likes": 7620856
+   "posts": 1048,
+   "impressions": 2699302665,
+   "likes": 7628327
   },
   "監視アカウント": {
-   "posts": 1107,
-   "impressions": 3771855510,
-   "likes": 7800151
+   "posts": 1116,
+   "impressions": 3783482151,
+   "likes": 7830016
   },
   "その他": {
-   "posts": 11007,
-   "impressions": 37643897749,
-   "likes": 229437761
+   "posts": 11029,
+   "impressions": 37712637501,
+   "likes": 229699030
   }
  },
  "by_account": [
@@ -194,8 +194,8 @@
    "user": "super_sachico",
    "is_watched": true,
    "posts": 208,
-   "impressions": 379830331,
-   "likes": 340954
+   "impressions": 380664372,
+   "likes": 344770
   },
   {
    "user": "FabrizioRomano",
@@ -221,9 +221,9 @@
   {
    "user": "noi__73",
    "is_watched": true,
-   "posts": 88,
-   "impressions": 384094202,
-   "likes": 627000
+   "posts": 89,
+   "impressions": 386492967,
+   "likes": 638431
   },
   {
    "user": "mietokyo",
@@ -242,16 +242,23 @@
   {
    "user": "ytranking",
    "is_watched": false,
-   "posts": 84,
-   "impressions": 253032524,
-   "likes": 399999
+   "posts": 85,
+   "impressions": 254213358,
+   "likes": 410331
+  },
+  {
+   "user": "orihara_bakuro",
+   "is_watched": true,
+   "posts": 77,
+   "impressions": 169185244,
+   "likes": 143655
   },
   {
    "user": "MARUN0UCHI_MAN",
    "is_watched": true,
-   "posts": 74,
-   "impressions": 176223888,
-   "likes": 318219
+   "posts": 75,
+   "impressions": 176554121,
+   "likes": 319881
   },
   {
    "user": "elonmusk",
@@ -280,13 +287,6 @@
    "posts": 72,
    "impressions": 75540045,
    "likes": 831597
-  },
-  {
-   "user": "orihara_bakuro",
-   "is_watched": true,
-   "posts": 70,
-   "impressions": 161121733,
-   "likes": 130697
   },
   {
    "user": "rinne_channel",
@@ -397,8 +397,8 @@
    "user": "bakausapipi2",
    "is_watched": true,
    "posts": 40,
-   "impressions": 97790208,
-   "likes": 193104
+   "impressions": 97790299,
+   "likes": 193102
   },
   {
    "user": "ootoya_1930",
@@ -572,7 +572,7 @@
    "user": "rin_fight888",
    "is_watched": false,
    "posts": 28,
-   "impressions": 30531421,
+   "impressions": 30554040,
    "likes": 25883
   },
   {
@@ -793,6 +793,13 @@
    "likes": 30628
   },
   {
+   "user": "KxeSHkstW453827",
+   "is_watched": false,
+   "posts": 18,
+   "impressions": 46043661,
+   "likes": 97420
+  },
+  {
    "user": "Alchemy_19",
    "is_watched": false,
    "posts": 18,
@@ -817,8 +824,8 @@
    "user": "lastcallworld",
    "is_watched": false,
    "posts": 18,
-   "impressions": 31290912,
-   "likes": 66968
+   "impressions": 31345126,
+   "likes": 67000
   },
   {
    "user": "EarthArchiveKR",
@@ -875,13 +882,6 @@
    "posts": 17,
    "impressions": 80999749,
    "likes": 371796
-  },
-  {
-   "user": "KxeSHkstW453827",
-   "is_watched": false,
-   "posts": 17,
-   "impressions": 44654712,
-   "likes": 94509
   },
   {
    "user": "bakusai_x",
@@ -947,6 +947,13 @@
    "likes": 911001
   },
   {
+   "user": "HarukiKai0628",
+   "is_watched": false,
+   "posts": 16,
+   "impressions": 36730051,
+   "likes": 54222
+  },
+  {
    "user": "omegudayon",
    "is_watched": false,
    "posts": 16,
@@ -1001,13 +1008,6 @@
    "posts": 15,
    "impressions": 38807081,
    "likes": 26896
-  },
-  {
-   "user": "HarukiKai0628",
-   "is_watched": false,
-   "posts": 15,
-   "impressions": 36344456,
-   "likes": 54129
   },
   {
    "user": "1okukure_",
@@ -1248,6 +1248,13 @@
    "likes": 155328
   },
   {
+   "user": "jijicom",
+   "is_watched": false,
+   "posts": 12,
+   "impressions": 21171488,
+   "likes": 93784
+  },
+  {
    "user": "shota201907",
    "is_watched": false,
    "posts": 12,
@@ -1346,13 +1353,6 @@
    "likes": 35925
   },
   {
-   "user": "jijicom",
-   "is_watched": false,
-   "posts": 11,
-   "impressions": 20217381,
-   "likes": 92377
-  },
-  {
    "user": "JeffPassan",
    "is_watched": false,
    "posts": 11,
@@ -1426,8 +1426,8 @@
    "user": "RT_com",
    "is_watched": false,
    "posts": 10,
-   "impressions": 38772094,
-   "likes": 99223
+   "impressions": 39347909,
+   "likes": 100869
   },
   {
    "user": "RunawayUoi",
@@ -1477,6 +1477,13 @@
    "posts": 10,
    "impressions": 21339506,
    "likes": 84425
+  },
+  {
+   "user": "hoshusokuhou",
+   "is_watched": false,
+   "posts": 10,
+   "impressions": 20415050,
+   "likes": 108805
   },
   {
    "user": "FoxNews",
@@ -1612,13 +1619,6 @@
    "likes": 169454
   },
   {
-   "user": "hoshusokuhou",
-   "is_watched": false,
-   "posts": 9,
-   "impressions": 19762401,
-   "likes": 103904
-  },
-  {
    "user": "tvtv421095",
    "is_watched": false,
    "posts": 9,
@@ -1652,6 +1652,13 @@
    "posts": 9,
    "impressions": 8126750,
    "likes": 22054
+  },
+  {
+   "user": "ryo_chan0707",
+   "is_watched": false,
+   "posts": 9,
+   "impressions": 7739398,
+   "likes": 49810
   },
   {
    "user": "lastcallkindan",
@@ -1904,13 +1911,6 @@
    "posts": 8,
    "impressions": 7787360,
    "likes": 86240
-  },
-  {
-   "user": "ryo_chan0707",
-   "is_watched": false,
-   "posts": 8,
-   "impressions": 7312611,
-   "likes": 45323
   },
   {
    "user": "tw0mlj",
@@ -2184,6 +2184,20 @@
    "posts": 6,
    "impressions": 66392083,
    "likes": 43348
+  },
+  {
+   "user": "claudeai",
+   "is_watched": false,
+   "posts": 6,
+   "impressions": 53664098,
+   "likes": 324816
+  },
+  {
+   "user": "i",
+   "is_watched": false,
+   "posts": 6,
+   "impressions": 41759757,
+   "likes": 111873
   },
   {
    "user": "akiko_lawson",
@@ -3059,13 +3073,6 @@
    "posts": 4,
    "impressions": 51313403,
    "likes": 52838
-  },
-  {
-   "user": "claudeai",
-   "is_watched": false,
-   "posts": 4,
-   "impressions": 49924338,
-   "likes": 269434
   },
   {
    "user": "hst_tvasahi",
@@ -4496,6 +4503,13 @@
    "likes": 118919
   },
   {
+   "user": "UtahaMio",
+   "is_watched": false,
+   "posts": 3,
+   "impressions": 8845486,
+   "likes": 27875
+  },
+  {
    "user": "hachikotoky",
    "is_watched": false,
    "posts": 3,
@@ -5840,6 +5854,13 @@
    "likes": 114814
   },
   {
+   "user": "FRIDAY_twit",
+   "is_watched": false,
+   "posts": 2,
+   "impressions": 15651582,
+   "likes": 44472
+  },
+  {
    "user": "tsumami_gui_",
    "is_watched": false,
    "posts": 2,
@@ -6545,13 +6566,6 @@
    "posts": 2,
    "impressions": 7352299,
    "likes": 3375
-  },
-  {
-   "user": "UtahaMio",
-   "is_watched": false,
-   "posts": 2,
-   "impressions": 7279868,
-   "likes": 24012
   },
   {
    "user": "SBSNOW",
@@ -9172,11 +9186,25 @@
    "likes": 397
   },
   {
+   "user": "ally_rim",
+   "is_watched": false,
+   "posts": 2,
+   "impressions": 1627814,
+   "likes": 1938
+  },
+  {
    "user": "moeruasia01",
    "is_watched": false,
    "posts": 2,
    "impressions": 1619718,
    "likes": 41712
+  },
+  {
+   "user": "lastcall168",
+   "is_watched": false,
+   "posts": 2,
+   "impressions": 1613160,
+   "likes": 7797
   },
   {
    "user": "SoccerKingJP",
@@ -11496,6 +11524,13 @@
    "likes": 35744
   },
   {
+   "user": "SharonBrow43161",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 13816026,
+   "likes": 222
+  },
+  {
    "user": "douhwe",
    "is_watched": false,
    "posts": 1,
@@ -12271,13 +12306,6 @@
    "posts": 1,
    "impressions": 10184372,
    "likes": 36663
-  },
-  {
-   "user": "SharonBrow43161",
-   "is_watched": false,
-   "posts": 1,
-   "impressions": 10137308,
-   "likes": 163
   },
   {
    "user": "_akafukuchan_",
@@ -16443,6 +16471,13 @@
    "posts": 1,
    "impressions": 4544496,
    "likes": 47084
+  },
+  {
+   "user": "no55555t",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 4541536,
+   "likes": 23911
   },
   {
    "user": "Ale07330060",
@@ -20960,13 +20995,6 @@
    "likes": 805
   },
   {
-   "user": "FRIDAY_twit",
-   "is_watched": false,
-   "posts": 1,
-   "impressions": 2619241,
-   "likes": 3065
-  },
-  {
    "user": "singing65937378",
    "is_watched": false,
    "posts": 1,
@@ -21555,6 +21583,13 @@
    "likes": 1355
   },
   {
+   "user": "nyanwey",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 2443683,
+   "likes": 5106
+  },
+  {
    "user": "halosunny21",
    "is_watched": false,
    "posts": 1,
@@ -21581,6 +21616,13 @@
    "posts": 1,
    "impressions": 2436029,
    "likes": 6304
+  },
+  {
+   "user": "chinstagram_",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 2434208,
+   "likes": 3753
   },
   {
    "user": "PAIFMA",
@@ -23543,6 +23585,13 @@
    "likes": 41633
   },
   {
+   "user": "MiyamotoMio2007",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 2004231,
+   "likes": 4858
+  },
+  {
    "user": "r3dtg",
    "is_watched": false,
    "posts": 1,
@@ -25158,6 +25207,13 @@
    "posts": 1,
    "impressions": 1718033,
    "likes": 43346
+  },
+  {
+   "user": "zlqvip",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 1716559,
+   "likes": 4464
   },
   {
    "user": "mushedgummy",
@@ -30385,7 +30441,7 @@
    "user": "clubLeo_Lcolle",
    "is_watched": false,
    "posts": 1,
-   "impressions": 1060638,
+   "impressions": 1060761,
    "likes": 904
   },
   {
@@ -32944,13 +33000,6 @@
    "likes": 24937
   },
   {
-   "user": "lastcall168",
-   "is_watched": false,
-   "posts": 1,
-   "impressions": 849494,
-   "likes": 3151
-  },
-  {
    "user": "NEDO_JP",
    "is_watched": false,
    "posts": 1,
@@ -33642,6 +33691,13 @@
    "posts": 1,
    "impressions": 798171,
    "likes": 37613
+  },
+  {
+   "user": "yuntraaa",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 798132,
+   "likes": 2386
   },
   {
    "user": "Oninnin64",
@@ -34386,11 +34442,11 @@
    "likes": 8389
   },
   {
-   "user": "ally_rim",
+   "user": "v4_zo5",
    "is_watched": false,
    "posts": 1,
-   "impressions": 750056,
-   "likes": 970
+   "impressions": 749507,
+   "likes": 8980
   },
   {
    "user": "s_kansou",
@@ -35275,6 +35331,13 @@
    "likes": 915
   },
   {
+   "user": "hikaru_dokyonin",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 695958,
+   "likes": 16
+  },
+  {
    "user": "riy4j",
    "is_watched": false,
    "posts": 1,
@@ -35849,6 +35912,13 @@
    "likes": 8282
   },
   {
+   "user": "Aleksandarxhd",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 659108,
+   "likes": 984
+  },
+  {
    "user": "meemin0429",
    "is_watched": false,
    "posts": 1,
@@ -36267,6 +36337,13 @@
    "posts": 1,
    "impressions": 634207,
    "likes": 13464
+  },
+  {
+   "user": "pioneertaku84",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 633726,
+   "likes": 24377
   },
   {
    "user": "FillicoJapan",
@@ -38320,6 +38397,13 @@
    "likes": 371
   },
   {
+   "user": "heok1004",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 535557,
+   "likes": 1987
+  },
+  {
    "user": "GirafFrance_74",
    "is_watched": false,
    "posts": 1,
@@ -38920,6 +39004,13 @@
    "posts": 1,
    "impressions": 505601,
    "likes": 14982
+  },
+  {
+   "user": "km48466441",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 505488,
+   "likes": 12641
   },
   {
    "user": "se_na88_x_x",
@@ -40516,6 +40607,13 @@
    "posts": 1,
    "impressions": 441385,
    "likes": 262
+  },
+  {
+   "user": "chi80432024",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 441266,
+   "likes": 620
   },
   {
    "user": "ktmktm0305",
@@ -43185,6 +43283,13 @@
    "likes": 53
   },
   {
+   "user": "m_ren_athena",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 324562,
+   "likes": 472
+  },
+  {
    "user": "rioriost",
    "is_watched": false,
    "posts": 1,
@@ -43764,6 +43869,13 @@
    "posts": 1,
    "impressions": 302286,
    "likes": 5946
+  },
+  {
+   "user": "GabyTubby",
+   "is_watched": false,
+   "posts": 1,
+   "impressions": 301969,
+   "likes": 486
   },
   {
    "user": "sakatandao",
@@ -49544,15 +49656,15 @@
   },
   {
    "date": "2026-09-13",
-   "posts": 23,
-   "impressions": 117134466,
-   "likes": 210361,
+   "posts": 24,
+   "impressions": 118572622,
+   "likes": 212439,
    "categories": {
-    "ホスト": 20,
+    "ホスト": 21,
     "キャバクラ": 2,
     "歌舞伎町": 0,
     "夜職その他": 2,
-    "監視アカウント": 9,
+    "監視アカウント": 10,
     "その他": 2
    }
   },
@@ -49909,11 +50021,11 @@
   {
    "date": "2026-10-09",
    "posts": 52,
-   "impressions": 168802561,
-   "likes": 988737,
+   "impressions": 169114756,
+   "likes": 988765,
    "categories": {
     "ホスト": 11,
-    "キャバクラ": 9,
+    "キャバクラ": 8,
     "歌舞伎町": 4,
     "夜職その他": 2,
     "監視アカウント": 9,
@@ -49937,8 +50049,8 @@
   {
    "date": "2026-10-11",
    "posts": 131,
-   "impressions": 416628218,
-   "likes": 2860379,
+   "impressions": 416628432,
+   "likes": 2860377,
    "categories": {
     "ホスト": 5,
     "キャバクラ": 20,
@@ -50609,8 +50721,8 @@
   {
    "date": "2026-11-28",
    "posts": 234,
-   "impressions": 535715639,
-   "likes": 2825682,
+   "impressions": 536549680,
+   "likes": 2829498,
    "categories": {
     "ホスト": 8,
     "キャバクラ": 28,
@@ -50805,8 +50917,8 @@
   {
    "date": "2026-12-12",
    "posts": 158,
-   "impressions": 404230348,
-   "likes": 2066874,
+   "impressions": 407909066,
+   "likes": 2066933,
    "categories": {
     "ホスト": 11,
     "キャバクラ": 18,
@@ -50819,8 +50931,8 @@
   {
    "date": "2026-12-13",
    "posts": 150,
-   "impressions": 308254056,
-   "likes": 1492997,
+   "impressions": 308330889,
+   "likes": 1493029,
    "categories": {
     "ホスト": 16,
     "キャバクラ": 38,
@@ -50847,8 +50959,8 @@
   {
    "date": "2026-12-15",
    "posts": 177,
-   "impressions": 298541118,
-   "likes": 2059550,
+   "impressions": 299116933,
+   "likes": 2061196,
    "categories": {
     "ホスト": 7,
     "キャバクラ": 25,
@@ -50898,6 +51010,62 @@
     "夜職その他": 0,
     "監視アカウント": 0,
     "その他": 1
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "posts": 2,
+   "impressions": 4307872,
+   "likes": 5131,
+   "categories": {
+    "ホスト": 0,
+    "キャバクラ": 0,
+    "歌舞伎町": 0,
+    "夜職その他": 0,
+    "監視アカウント": 0,
+    "その他": 2
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "posts": 13,
+   "impressions": 49146486,
+   "likes": 139288,
+   "categories": {
+    "ホスト": 3,
+    "キャバクラ": 4,
+    "歌舞伎町": 0,
+    "夜職その他": 2,
+    "監視アカウント": 4,
+    "その他": 6
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "posts": 24,
+   "impressions": 37361351,
+   "likes": 161455,
+   "categories": {
+    "ホスト": 5,
+    "キャバクラ": 3,
+    "歌舞伎町": 1,
+    "夜職その他": 3,
+    "監視アカウント": 4,
+    "その他": 12
+   }
+  },
+  {
+   "date": "2026-12-22",
+   "posts": 2,
+   "impressions": 3739760,
+   "likes": 55382,
+   "categories": {
+    "ホスト": 0,
+    "キャバクラ": 0,
+    "歌舞伎町": 0,
+    "夜職その他": 0,
+    "監視アカウント": 0,
+    "その他": 2
    }
   }
  ],
