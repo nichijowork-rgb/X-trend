@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T00:30:14+09:00",
+ "generated_at": "2026-12-23T06:38:44+09:00",
  "min_impressions": 300000,
  "categories": [
   "ホスト",
@@ -11,6 +11,503 @@
  ],
  "posts": [
   {
+   "id": "2135429030241608180",
+   "url": "https://x.com/unkochan1234567/status/2135429030241608180",
+   "user": "unkochan1234567",
+   "created_utc": "2026-12-22T17:35:29Z",
+   "created_jst": "2026-12-23T02:35:29+09:00",
+   "ts": 1797960929,
+   "metrics": {
+    "impression_count": 619233,
+    "like_count": 7321,
+    "retweet_count": null,
+    "reply_count": 282,
+    "quote_count": 206,
+    "bookmark_count": 329
+   },
+   "text": "最近Twitter見てなかったんですけど、頭悪すぎるやつの巣窟になっているときいて興味が出てきたのでこれからは毎日ツイートしていきます。\nツイートと言う言葉ですら、古い言葉になってしまったのですね。\nこのリプライ欄はどうぞご自由にお使いください。",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "author": {
+    "name": "加藤純一/うんこちゃん",
+    "username": "unkochan1234567",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1567883469682012160/REhbDoot_normal.jpg",
+    "verified": false
+   }
+  },
+  {
+   "id": "2135387242755674434",
+   "url": "https://x.com/kamadodebuko/status/2135387242755674434",
+   "user": "kamadodebuko",
+   "created_utc": "2026-12-22T14:49:26Z",
+   "created_jst": "2026-12-22T23:49:26+09:00",
+   "ts": 1797950966,
+   "metrics": {
+    "impression_count": 456368,
+    "like_count": 678,
+    "retweet_count": null,
+    "reply_count": 5,
+    "quote_count": 2,
+    "bookmark_count": 181
+   },
+   "text": "南柚子 \n北国出身のくせに名字が南って時点でおかしいとは思ってた\nきゃにょんが正しかった https://t.co/LqMagSxp9l https://t.co/345e4rLsLz",
+   "categories": [
+    "キャバクラ"
+   ],
+   "matched_terms": [
+    "report:キャバクラ"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135387146903281664/img/rvT1dIHo-7-25dNW.jpg",
+     "variants": [
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135387146903281664/vid/avc1/720x1280/btOiFUcpL75YZBpl.mp4"
+      },
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135387146903281664/vid/avc1/320x568/5IUvT4uhfOLs0qy6.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135387146903281664/vid/avc1/480x852/QRX8j5t4uzRg8Lyj.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2135387146903281664/pl/D8XEKuYMCTs3-zNv.m3u8?v=e23"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135387146903281664/vid/avc1/1080x1920/Kbe3JiChzyeOhReJ.mp4"
+      }
+     ],
+     "width": 1080,
+     "height": 1920
+    },
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135387146886565888/img/UjndnAZ6JjQKa4S9.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135387146886565888/vid/avc1/320x568/aQ-SoE8sz1SOiNfx.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2135387146886565888/pl/diXPDwK5vGnRWMuU.m3u8?v=cfc"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135387146886565888/vid/avc1/480x852/pika4QV8GcOazBXJ.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135387146886565888/vid/avc1/1080x1920/aNdaifRuSJyGVco_.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135387146886565888/vid/avc1/720x1280/tPL-TiSWtPAIHRZR.mp4"
+      }
+     ],
+     "width": 1080,
+     "height": 1920
+    }
+   ],
+   "author": {
+    "name": "竈門出不子",
+    "username": "kamadodebuko",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2109984711464599552/SVreXDLF_normal.jpg",
+    "verified": false
+   },
+   "quoted": {
+    "id": "2135142417057943830",
+    "url": "https://x.com/minami_yuzuzu/status/2135142417057943830",
+    "author": {
+     "name": "南柚子（ゆずず）",
+     "username": "minami_yuzuzu",
+     "profile_image_url": "https://pbs.twimg.com/profile_images/2062023607967170560/RpZDroeE_normal.jpg",
+     "verified": false
+    },
+    "text": "自分の都合が悪いときには\nフレネミー扱い　被害者ムーブ\nはいはい、Easy, easy.😉🎶\n\n性悪、不細工 フレネミー上等（＾_＾）b",
+    "created_jst": "2026-12-22T07:36:35+09:00",
+    "metrics": {
+     "impression_count": 1547765,
+     "like_count": 1960,
+     "repost_count": 43,
+     "reply_count": 40,
+     "quote_count": 41,
+     "bookmark_count": 174,
+     "retweet_count": 43
+    }
+   },
+   "urls": [
+    {
+     "url": "https://t.co/LqMagSxp9l",
+     "expanded_url": "https://x.com/kamadodebuko/status/2135387242755674434/video/1",
+     "display_url": "pic.x.com/LqMagSxp9l",
+     "media_link": true
+    },
+    {
+     "url": "https://t.co/345e4rLsLz",
+     "expanded_url": "https://twitter.com/minami_yuzuzu/status/2135142417057943830",
+     "display_url": "x.com/minami_yuzuzu/…"
+    }
+   ]
+  },
+  {
+   "id": "2135379934860444138",
+   "url": "https://x.com/kkoqguzo/status/2135379934860444138",
+   "user": "kkoqguzo",
+   "created_utc": "2026-12-22T14:20:24Z",
+   "created_jst": "2026-12-22T23:20:24+09:00",
+   "ts": 1797949224,
+   "metrics": {
+    "impression_count": 613686,
+    "like_count": 756,
+    "retweet_count": null,
+    "reply_count": 11,
+    "quote_count": 12,
+    "bookmark_count": 153
+   },
+   "text": "まさか青汁とそうとは思わなかったわ https://t.co/L1cBR0yvAg https://t.co/scPOZzuOpF",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJku2MaUAAtCdg.jpg",
+     "width": 1206,
+     "height": 2004
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJku2dbkAAafL6.jpg",
+     "width": 1206,
+     "height": 2028
+    }
+   ],
+   "author": {
+    "name": "kko",
+    "username": "kkoqguzo",
+    "verified": false
+   },
+   "quoted": {
+    "id": "2135297714086703541",
+    "url": "https://x.com/orihara_bakuro/status/2135297714086703541",
+    "author": {
+     "name": "エンターテイナー魔王折原",
+     "username": "orihara_bakuro",
+     "profile_image_url": "https://pbs.twimg.com/profile_images/2030083676483244036/iZBbb_ta_normal.jpg",
+     "verified": false
+    },
+    "text": "【公開質問】\n\nわんわんこと田中優太@yyyuta13 \nHAABクリニックりさ先生@rrr999hhh \n三崎優太@misakism13 \n\n説明\n法的措置が大好きわんわんこと田中先生へ\nご結婚前にりさ先生に三股かけられていたのご存知でしたか？？\n\nあと、田中先生もご存知だとは思うんですが、医療広告ガイドラインに違反して患者様からお金を取っていた訳ですから全額返金になりますが大丈夫ですか？？\nお客様達から法的措置取られないと良いですね。\n患者個人の感想に過ぎない批評に対して下からお願いじゃなく、脅して黙らせようなんてするからこんなカウンター喰らうんですよ。\n\n昨日までにハーブクリニックの症例を見た患者様が施術代金の返還を求めた場合はしっかりと返金なさるんですよね？",
+    "created_jst": "2026-12-22T17:53:41+09:00",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7ZkXAAAIKyH.jpg",
+      "width": 1242,
+      "height": 2033
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7ZoXwAAuh9D.jpg",
+      "width": 1187,
+      "height": 2048
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7ZyWUAA-Tb3.jpg",
+      "width": 1162,
+      "height": 2048
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7Z7XAAA8nyf.jpg",
+      "width": 1150,
+      "height": 2048
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7ZgXwAAFbwh.jpg",
+      "width": 475,
+      "height": 2048
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7ZzWQAA9xfR.jpg",
+      "width": 1169,
+      "height": 2048
+     }
+    ],
+    "metrics": {
+     "impression_count": 3912605,
+     "like_count": 4670,
+     "repost_count": 300,
+     "reply_count": 52,
+     "quote_count": 293,
+     "bookmark_count": 1693,
+     "retweet_count": 300
+    },
+    "urls": [
+     {
+      "url": "https://t.co/tZTsZXaadE",
+      "expanded_url": "https://x.com/orihara_bakuro/status/2135297714086703541/photo/1",
+      "display_url": "pic.x.com/tZTsZXaadE",
+      "media_link": true
+     },
+     {
+      "url": "https://t.co/jFVbd1xVXT",
+      "expanded_url": "https://twitter.com/yyyuta13/status/2134944279101616479",
+      "display_url": "x.com/yyyuta13/statu…"
+     }
+    ]
+   },
+   "urls": [
+    {
+     "url": "https://t.co/L1cBR0yvAg",
+     "expanded_url": "https://x.com/kkoqguzo/status/2135379934860444138/photo/1",
+     "display_url": "pic.x.com/L1cBR0yvAg",
+     "media_link": true
+    },
+    {
+     "url": "https://t.co/scPOZzuOpF",
+     "expanded_url": "https://twitter.com/orihara_bakuro/status/2135297714086703541",
+     "display_url": "x.com/orihara_bakuro…"
+    }
+   ]
+  },
+  {
+   "id": "2135374549256647144",
+   "url": "https://x.com/mainichi/status/2135374549256647144",
+   "user": "mainichi",
+   "created_utc": "2026-12-22T13:59:00Z",
+   "created_jst": "2026-12-22T22:59:00+09:00",
+   "ts": 1797947940,
+   "metrics": {
+    "impression_count": 411148,
+    "like_count": 2701,
+    "retweet_count": null,
+    "reply_count": 232,
+    "quote_count": 371,
+    "bookmark_count": 266
+   },
+   "text": "【独自】福岡県議会の海外視察関連資料が紛失　盗難の可能性　県警が捜査\nhttps://t.co/oAOqxHWw7B\n\n資料は視察関連の資料とみられ、現場の状況から何者かが盗み出した可能性もあるとみて、委員（県議）は県警に通報しました。関係者によると、県警は県議らから詳しい事情を聴いています。",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "author": {
+    "name": "毎日新聞",
+    "username": "mainichi",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1485531486799294465/ZsUuP55__normal.jpg",
+    "verified": true
+   },
+   "urls": [
+    {
+     "url": "https://t.co/oAOqxHWw7B",
+     "expanded_url": "https://mainichi.jp/articles/20261222/k00/00m/040/399000c",
+     "display_url": "mainichi.jp/articles/20261…",
+     "title": "福岡県議会の海外視察関連文書が紛失　盗難の可能性　県警が捜査",
+     "description": "　福岡県議会の高額な海外視察を巡る不正公金支出問題に絡み、問題を追及する調査特別委員会（百条委員会）で保管していた資料の一部がなくなっていることが22日、関係者への取材で判明した。資料は視察関連の文書とみられ、現場の状況から何者かが盗み出した可能性もあるとみて、委員（県議）は県警に通報した。",
+     "image": "https://pbs.twimg.com/news_img/2135366885621567488/w7tt6Z6y?format=jpg&name=orig"
+    }
+   ]
+  },
+  {
+   "id": "2135373416513589701",
+   "url": "https://x.com/insigt_nozokiml/status/2135373416513589701",
+   "user": "insigt_nozokiml",
+   "created_utc": "2026-12-22T13:54:30Z",
+   "created_jst": "2026-12-22T22:54:30+09:00",
+   "ts": 1797947670,
+   "metrics": {
+    "impression_count": 414533,
+    "like_count": 1306,
+    "retweet_count": null,
+    "reply_count": 10,
+    "quote_count": 26,
+    "bookmark_count": 420
+   },
+   "text": "なぜ増えたかというと、\n\n昔のキャバ嬢は25〜27歳あたりに物理的な限界（若さの賞味期限）が来て\n\nママになるか引退するかを迫られましたが現代は、ボトックス・ヒアルロン酸・糸リフト・肌管理などの美容医療とSNS集客の発達によって\n\n30代に入っても20代と遜色ないビジュアルと売上を維持できる延命装置が整っていて、さらに「週2〜3出勤・ノルマ緩め・旅行で長期休みOK」な会員制ラウンジ等の業態が増えたことで\n\n30代でも「毎年旅行に行きたいし自由でいたい」というライフスタイルが物理的に成立してしまったのと\n\n経済的自立がもたらす「水揚げハードル」の極端なインフレがあり\n\n昔の水揚げ（パトロンや結婚による引退）は女性側の生活水準がそこまで高くなく、男性側の経済力が圧倒的だったからこそ成立していましたが\n\n本人がすでに経費込みで100万円単位を自力で回していると「今の自由とキャッシュフローを捨ててまで選ぶ価値のある相手」の条件が「最低でも今の手取り水準を毎月くれる人」へと跳ね上がり\n\nそれを無条件で出せる男性は極めて稀なため現実的に水揚げが成立せず、結果として「何歳までやるか決めないまま現状維持」が固定化されてます。\n\n昔でも本音では「昼職は安くて面倒だし、稼げるうちは自由に遊んでいたい」と思っていた女性は一定数いましたが\n\nただ当時は客ウケや世間体のために「早く良い人と結婚したい」「貯金して資格を取りたい」と優等生な建前を言うのが暗黙のマナーでしたが\n\n現代は価値観の多様化で、その本音を悪びれずそのまま口にできるようになったため急増したように見えやすい側面もありますね。\n\nまぁ港区・歌舞伎町・銀座・六本木などで一定の売上があり「一番居心地のいい中堅〜上位層」だからこそ、この類型が高密度で目に入っている可能性が高いですね\n\n生涯年収の前借りでしかないので、今この瞬間の短期的な最適化（楽に稼げて自由）を合��的に選び続けるだけで、気づいたら長期的な出口戦略だけが消滅しているという現代特有の「茹でガエル」になる定めでしょうね。",
+   "categories": [
+    "キャバクラ",
+    "歌舞伎町",
+    "夜職その他"
+   ],
+   "matched_terms": [
+    "キャバ嬢",
+    "キャバ",
+    "六本木 キャバ",
+    "歌舞伎町",
+    "quote:夜職",
+    "report:キャバクラ"
+   ],
+   "is_watched": false,
+   "author": {
+    "name": "令和のソクラテス Ver.2.4🥀",
+    "username": "insigt_nozokiml",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2083377933146865664/OTKGDb2__normal.jpg",
+    "verified": false
+   },
+   "quoted": {
+    "id": "2135339636717392137",
+    "url": "https://x.com/ib_kiri/status/2135339636717392137",
+    "author": {
+     "name": "𝓞𝓶𝓸𝓬𝓱𝓲",
+     "username": "ib_kiri",
+     "profile_image_url": "https://pbs.twimg.com/profile_images/1696807559905316864/C6qxQc-o_normal.jpg",
+     "verified": false
+    },
+    "text": "最近のキャバ嬢に話を聞いてると、こんな感じの子がガチで増えた\n\n・結婚願望はない\n・毎年旅行に行きたいし自由でいたい（30代でもこれ言ってる子が割といる）\n・水揚げされるなら、最低でも今の手取り（納税してても経費積みまくってるから100万単位）水準を毎月くれる人しか無理\n・何歳までやるかは決めてない\n・夜職をやめたら昼職をやりたい\n・いま昼職をやらない理由は給料が安すぎてアホらしいし、旅行などに行きたい時に行けないから\n・何をやるかは決まってない\n・特にビジネスに知見もない\n・30代中盤以降で暇で気が向いたら結婚してもいいかな（いい人がいれば）\n\nこういう類型の予後が気になるので、40歳くらいまで取材を続けていきたい",
+    "created_jst": "2026-12-22T20:40:16+09:00",
+    "metrics": {
+     "impression_count": 1217183,
+     "like_count": 5437,
+     "repost_count": 516,
+     "reply_count": 100,
+     "quote_count": 160,
+     "bookmark_count": 781,
+     "retweet_count": 516
+    }
+   },
+   "urls": [
+    {
+     "url": "https://t.co/e5SzarW8vl",
+     "expanded_url": "https://twitter.com/ib_kiri/status/2135339636717392137",
+     "display_url": "x.com/ib_kiri/status…"
+    }
+   ]
+  },
+  {
+   "id": "2135367145207046468",
+   "url": "https://x.com/super_sachico/status/2135367145207046468",
+   "user": "super_sachico",
+   "created_utc": "2026-12-22T13:29:35Z",
+   "created_jst": "2026-12-22T22:29:35+09:00",
+   "ts": 1797946175,
+   "metrics": {
+    "impression_count": 356109,
+    "like_count": 882,
+    "retweet_count": null,
+    "reply_count": 1,
+    "quote_count": 10,
+    "bookmark_count": 278
+   },
+   "text": "【フレネミー⁉️💦】神楽、親友の《禁断愛》を《大暴露》💥「誓約書書いたのに、秘密で付き合ってる」「ママに逆らえないボンボンw」\n\n今も付き合って悩んでるのに、こんな《大公開》していいの、、、🫪⁉️💦\n彼氏のこと超ディスってるし😂😂😂\n\nワンチャン、証言の一つとして捉えられちゃう可能性もある気がする💥\n\n自分は《ヒカルとの結婚》を確信してて、高みの見物なのかなぁ...。",
+   "categories": [
+    "その他",
+    "監視アカウント"
+   ],
+   "matched_terms": [],
+   "is_watched": true,
+   "author": {
+    "name": "すーぱーさちこ🪽",
+    "username": "super_sachico",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2071105577556889600/Y0Qqms7P_normal.jpg",
+    "verified": false
+   },
+   "quoted": {
+    "id": "2135205433602199702",
+    "url": "https://x.com/super_sachico/status/2135205433602199702",
+    "author": {
+     "name": "すーぱーさちこ🪽",
+     "username": "super_sachico",
+     "profile_image_url": "https://pbs.twimg.com/profile_images/2071105577556889600/Y0Qqms7P_normal.jpg",
+     "verified": false
+    },
+    "text": "【🔥本音🔥】神楽「財布は一緒がいい❣️」「私が働いてて、相手より稼いでたら《収入》言わない❣️《財産分与》したくないもん」\n\nでもヒカルとは財布別にしたくないし、収入も申告してほしいらしいwww\n\n前の旦那さんとは、どうだったんだろう🤔💭 https://t.co/ZQxYtqFp43 https://t.co/XIYmIjgI3I",
+    "created_jst": "2026-12-22T11:47:00+09:00",
+    "media": [
+     {
+      "type": "video",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135065538464555008/img/oiai5Q3LhpG0yTA0.jpg",
+      "variants": [
+       {
+        "bit_rate": 10368000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2135065538464555008/vid/avc1/1920x1080/QshRyDUQjpsyBtUC.mp4"
+       },
+       {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2135065538464555008/vid/avc1/1280x720/YYEExXqxztzWoU3h.mp4"
+       },
+       {
+        "bit_rate": 256000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2135065538464555008/vid/avc1/480x270/GNuoVpD0o0iRvsfu.mp4"
+       },
+       {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2135065538464555008/pl/IN1pz4BO0WHp3QPN.m3u8"
+       },
+       {
+        "bit_rate": 832000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2135065538464555008/vid/avc1/640x360/U66LpjkaRYwlJiEH.mp4"
+       }
+      ],
+      "width": 1920,
+      "height": 1080
+     }
+    ],
+    "metrics": {
+     "impression_count": 241697,
+     "like_count": 74,
+     "repost_count": 0,
+     "reply_count": 0,
+     "quote_count": 1,
+     "bookmark_count": 16,
+     "retweet_count": 0
+    },
+    "urls": [
+     {
+      "url": "https://t.co/ZQxYtqFp43",
+      "expanded_url": "https://x.com/super_sachico/status/2135205433602199702/video/1",
+      "display_url": "pic.x.com/ZQxYtqFp43",
+      "media_link": true
+     },
+     {
+      "url": "https://t.co/XIYmIjgI3I",
+      "expanded_url": "https://twitter.com/super_sachico/status/2134975048868147264",
+      "display_url": "x.com/super_sachico/…"
+     }
+    ]
+   },
+   "urls": [
+    {
+     "url": "https://t.co/JukTkz30az",
+     "expanded_url": "https://x.com/super_sachico/status/2135367145207046468/video/1",
+     "display_url": "pic.x.com/JukTkz30az",
+     "media_link": true
+    },
+    {
+     "url": "https://t.co/I2LSx6gQXb",
+     "expanded_url": "https://twitter.com/super_sachico/status/2135205433602199702",
+     "display_url": "x.com/super_sachico/…"
+    }
+   ]
+  },
+  {
    "id": "2135358462930624686",
    "url": "https://x.com/mtgjdpa/status/2135358462930624686",
    "user": "mtgjdpa",
@@ -18,12 +515,12 @@
    "created_jst": "2026-12-22T21:55:05+09:00",
    "ts": 1797944105,
    "metrics": {
-    "impression_count": 298486,
-    "like_count": 252,
+    "impression_count": 964456,
+    "like_count": 892,
     "retweet_count": null,
-    "reply_count": 2,
-    "quote_count": 8,
-    "bookmark_count": 73
+    "reply_count": 12,
+    "quote_count": 27,
+    "bookmark_count": 251
    },
    "text": "【悲報】ラストコールゆずずさん、なんか別人と化す\n\n公開済みの整形レシピは二重整形、下眼瞼脱脂、下瞼の窪み修正、エラボトックス、ハイフ程度と控えめだが、志願者から整形失敗作と揶揄され二重埋没法を抜糸しリセットを決行してから数ヶ月。\n\n確かに顔はナチュラルに戻ったのだがキラキラキャバ嬢らしさが無くなり、地元のスーパーでよく見かける親近感のあるビジュアルへと変化した。\n\n整形感を無くすこと＝垢抜けるが必ずしもイコールではないという、美容整形界隈の永遠のパラドックスを感じるね。",
    "categories": [
@@ -33,14 +530,14 @@
    "matched_terms": [
     "キャバ嬢",
     "キャバ",
-    "ラストコール"
+    "ラストコール",
+    "report:キャバクラ"
    ],
    "is_watched": true,
    "in_reports": true,
    "report_refs": [
     "rising"
    ],
-   "below_threshold": true,
    "author": {
     "name": "鼻フル執刀医選び🏥貴族手術、鼻翼縮小、鼻整形、小鼻縮小、鼻尖形成、プロテーゼ、鼻中隔延長、人中短縮",
     "username": "mtgjdpa",
@@ -109,6 +606,355 @@
    ]
   },
   {
+   "id": "2135355926567965014",
+   "url": "https://x.com/livedoornews/status/2135355926567965014",
+   "user": "livedoornews",
+   "created_utc": "2026-12-22T12:45:00Z",
+   "created_jst": "2026-12-22T21:45:00+09:00",
+   "ts": 1797943500,
+   "metrics": {
+    "impression_count": 1566014,
+    "like_count": 5836,
+    "retweet_count": null,
+    "reply_count": 87,
+    "quote_count": 447,
+    "bookmark_count": 2830
+   },
+   "text": "【報告】iPhoneは広告を表示しただけでも感染する？ 三菱UFJ銀行や全国銀行協会が注意喚起\nhttps://t.co/CbZT4Zghed\n\niPhoneでSNSや動画サイトの広告を表示したりクリックした際、不正プログラムに感染する可能性が報告されている。端末内の情報を閲覧されたり、不正な操作をされる恐れがあるという。 https://t.co/g9pnRBa0Lb",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJL8TDakAAAyIm.jpg",
+     "width": 800,
+     "height": 549
+    }
+   ],
+   "author": {
+    "name": "ライブドアニュース",
+    "username": "livedoornews",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1698896423025270784/GhIkQiXi_normal.png",
+    "verified": true
+   },
+   "urls": [
+    {
+     "url": "https://t.co/CbZT4Zghed",
+     "expanded_url": "https://news.livedoor.com/article/detail/33123370/",
+     "display_url": "news.livedoor.com/article/detail…",
+     "title": "iPhoneは広告を表示しただけでも感染する？　三菱UFJ銀行や全国銀行協会が注意喚起",
+     "description": "三菱UFJ銀行と全国銀行協会が12月21日、スマホのマルウェア感染に注意を呼びかけた。iPhoneはSNSや動画の広告を表示しただけで感染する可能性が報告されているという。OSやアプリを常に最新に保ち、公式ストアからのみ入手するよう両者は求めている",
+     "image": "https://pbs.twimg.com/news_img/2135272040336887808/Kd491OhW?format=jpg&name=orig"
+    },
+    {
+     "url": "https://t.co/g9pnRBa0Lb",
+     "expanded_url": "https://x.com/livedoornews/status/2135355926567965014/photo/1",
+     "display_url": "pic.x.com/g9pnRBa0Lb",
+     "media_link": true
+    }
+   ]
+  },
+  {
+   "id": "2135352790671348062",
+   "url": "https://x.com/noi__73/status/2135352790671348062",
+   "user": "noi__73",
+   "created_utc": "2026-12-22T12:32:32Z",
+   "created_jst": "2026-12-22T21:32:32+09:00",
+   "ts": 1797942752,
+   "metrics": {
+    "impression_count": 549101,
+    "like_count": 626,
+    "retweet_count": null,
+    "reply_count": 2,
+    "quote_count": 3,
+    "bookmark_count": 112
+   },
+   "text": "てんちむ、青汁王子とりさ先生の噂出ちゃったからラブラブアピール？ https://t.co/jCb61QSHZy https://t.co/xHIFkUgOlX",
+   "categories": [
+    "その他",
+    "監視アカウント"
+   ],
+   "matched_terms": [],
+   "is_watched": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJMCw_aEAAxA9F.jpg",
+     "width": 1125,
+     "height": 1969
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaJMCw9bwAAvDGf.jpg",
+     "width": 1125,
+     "height": 1983
+    }
+   ],
+   "author": {
+    "name": "ぷちまる",
+    "username": "noi__73",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2063266890005495808/eq0255lp_normal.jpg",
+    "verified": false
+   },
+   "quoted": {
+    "id": "2135305791175274979",
+    "url": "https://x.com/ori_newsroom2/status/2135305791175274979",
+    "author": {
+     "name": "エンターテイナー折原",
+     "username": "ori_newsroom2",
+     "profile_image_url": "https://pbs.twimg.com/profile_images/2050530647320772608/QObr6I3i_normal.jpg",
+     "verified": false
+    },
+    "text": "【悪徳美容外科医】\n\nハーブクリニックりさ先生@rrr999hhh \n\nりさ先生の旦那@yyyuta13 \n\n冬木閉@HarukiKai0628 \n\nBIO MENSクリニック 朝倉未来@Mikuruasakura_ \n\n三崎優太@misakism13 \n\n説明\nりさ先生がハーブクリニックの症例写真を加工してSNSに掲載し、患者からクレームが入る。\n↓\nハーブ側は一切取り合わずコメントを即日削除したことにより折原へタレ込まれる。（画像1）\n↓\nハーブクリニックのアンバサダー冬木閉が「写真は加工ではない！」とポジティブ過ぎるあまり捏造に走る。（画像2）\n↓\n患者様の顔がガンガン加工されている施術風景を撮った動画が発掘される。（動画3）\n↓\n複数の美容外科医が医療広告ガイドライン違反を指摘。（画像4）\n↓\nハーブクリニック代表田中ゆうた先生「ほ、ほ、ほ、法的措置取るよ！！」と患者様を脅して回る。（画像5）\n↓\nりさ先生の親友であったリマ先生が知人に相談していた内容が折原へタレ込まれる。（画像6）\n↓\nりさ先生が青汁王子を含む男性2人と三股、違法薬物の使用、違法薬物を使用しながら縫合手術をしていたことなどが捲れてしまい、大事件へ。（画像7以降）\n↓\n患者様、「医療広告ガイドライン違反を指摘すれば全額返金になる。高額返ってきて最高！」とポジティブ全開♪",
+    "created_jst": "2026-12-22T18:25:47+09:00",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIhBI2WYAAtQGj.jpg",
+      "width": 662,
+      "height": 1912
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIhBI4XQAA5Yh9.jpg",
+      "width": 1242,
+      "height": 2021
+     },
+     {
+      "type": "video",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135305476766048256/img/fa_7991Rd67XsRgi.jpg",
+      "variants": [
+       {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2135305476766048256/pl/JWCqnTPFNNVZmVpm.m3u8"
+       },
+       {
+        "bit_rate": 10368000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2135305476766048256/vid/avc1/2076x1180/dnqiF0uoSxyF1loQ.mp4"
+       },
+       {
+        "bit_rate": 256000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2135305476766048256/vid/avc1/474x270/DkfxE5O6EiR8buXI.mp4"
+       },
+       {
+        "bit_rate": 832000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2135305476766048256/vid/avc1/632x360/dSgwsi-xvYMZBxPB.mp4"
+       },
+       {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2135305476766048256/vid/avc1/1266x720/Mhp4mgJNP40_Amy9.mp4"
+       }
+      ],
+      "width": 2076,
+      "height": 1180
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIhBI5XsAAe8Wp.jpg",
+      "width": 1242,
+      "height": 1874
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIhBI9XgAAIwFZ.jpg",
+      "width": 1242,
+      "height": 897
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIhBJCWIAAYu34.jpg",
+      "width": 266,
+      "height": 2048
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIhBI8WkAAr6Hk.jpg",
+      "width": 1242,
+      "height": 2000
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIeJM8XgAA2Nv1.jpg",
+      "width": 804,
+      "height": 732
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIeJM6XYAEFltW.jpg",
+      "width": 804,
+      "height": 956
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIeIzhXQAALlKO.jpg",
+      "width": 804,
+      "height": 1142
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIeJM8WwAAgaI8.jpg",
+      "width": 705,
+      "height": 1200
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIeJM8WYAA3avs.jpg",
+      "width": 756,
+      "height": 1200
+     }
+    ],
+    "metrics": {
+     "impression_count": 1774610,
+     "like_count": 1256,
+     "repost_count": 90,
+     "reply_count": 19,
+     "quote_count": 70,
+     "bookmark_count": 435,
+     "retweet_count": 90
+    },
+    "urls": [
+     {
+      "url": "https://t.co/wF6Gpgdk03",
+      "expanded_url": "https://x.com/ori_newsroom2/status/2135305791175274979/video/1",
+      "display_url": "pic.x.com/wF6Gpgdk03",
+      "media_link": true
+     },
+     {
+      "url": "https://t.co/NbgTi1rjM0",
+      "expanded_url": "https://twitter.com/orihara_bakuro/status/2135297714086703541",
+      "display_url": "x.com/orihara_bakuro…"
+     }
+    ]
+   },
+   "urls": [
+    {
+     "url": "https://t.co/jCb61QSHZy",
+     "expanded_url": "https://x.com/noi__73/status/2135352790671348062/photo/1",
+     "display_url": "pic.x.com/jCb61QSHZy",
+     "media_link": true
+    },
+    {
+     "url": "https://t.co/xHIFkUgOlX",
+     "expanded_url": "https://twitter.com/ori_newsroom2/status/2135305791175274979",
+     "display_url": "x.com/ori_newsroom2/…"
+    }
+   ]
+  },
+  {
+   "id": "2135344174660829466",
+   "url": "https://x.com/pichi__02/status/2135344174660829466",
+   "user": "pichi__02",
+   "created_utc": "2026-12-22T11:58:18Z",
+   "created_jst": "2026-12-22T20:58:18+09:00",
+   "ts": 1797940698,
+   "metrics": {
+    "impression_count": 1013923,
+    "like_count": 2402,
+    "retweet_count": null,
+    "reply_count": 6,
+    "quote_count": 6,
+    "bookmark_count": 734
+   },
+   "text": "ヤリマンってこんな感じなんや、すげー勉強になる https://t.co/ce1gR7DNmX",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "author": {
+    "name": "🐈‍⬛🩰",
+    "username": "pichi__02",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1704943690807189504/WVn5kJCM_normal.jpg",
+    "verified": false
+   },
+   "quoted": {
+    "id": "2135297714086703541",
+    "url": "https://x.com/orihara_bakuro/status/2135297714086703541",
+    "author": {
+     "name": "エンターテイナー魔王折原",
+     "username": "orihara_bakuro",
+     "profile_image_url": "https://pbs.twimg.com/profile_images/2030083676483244036/iZBbb_ta_normal.jpg",
+     "verified": false
+    },
+    "text": "【公開質問】\n\nわんわんこと田中優太@yyyuta13 \nHAABクリニックりさ先生@rrr999hhh \n三崎優太@misakism13 \n\n説明\n法的措置が大好きわんわんこと田中先生へ\nご結婚前にりさ先生に三股かけられていたのご存知でしたか？？\n\nあと、田中先生もご存知だとは思うんですが、医療広告ガイドラインに違反して患者様からお金を取っていた訳ですから全額返金になりますが大丈夫ですか？？\nお客様達から法的措置取られないと良いですね。\n患者個人の感想に過ぎない批評に対して下からお願いじゃなく、脅して黙らせようなんてするからこんなカウンター喰らうんですよ。\n\n昨日までにハーブクリニックの症例を見た患者様が施術代金の返還を求めた場合はしっかりと返金なさるんですよね？",
+    "created_jst": "2026-12-22T17:53:41+09:00",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7ZkXAAAIKyH.jpg",
+      "width": 1242,
+      "height": 2033
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7ZoXwAAuh9D.jpg",
+      "width": 1187,
+      "height": 2048
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7ZyWUAA-Tb3.jpg",
+      "width": 1162,
+      "height": 2048
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7Z7XAAA8nyf.jpg",
+      "width": 1150,
+      "height": 2048
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7ZgXwAAFbwh.jpg",
+      "width": 475,
+      "height": 2048
+     },
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HaIZ7ZzWQAA9xfR.jpg",
+      "width": 1169,
+      "height": 2048
+     }
+    ],
+    "metrics": {
+     "impression_count": 3912605,
+     "like_count": 4670,
+     "repost_count": 300,
+     "reply_count": 52,
+     "quote_count": 293,
+     "bookmark_count": 1693,
+     "retweet_count": 300
+    },
+    "urls": [
+     {
+      "url": "https://t.co/tZTsZXaadE",
+      "expanded_url": "https://x.com/orihara_bakuro/status/2135297714086703541/photo/1",
+      "display_url": "pic.x.com/tZTsZXaadE",
+      "media_link": true
+     },
+     {
+      "url": "https://t.co/jFVbd1xVXT",
+      "expanded_url": "https://twitter.com/yyyuta13/status/2134944279101616479",
+      "display_url": "x.com/yyyuta13/statu…"
+     }
+    ]
+   },
+   "urls": [
+    {
+     "url": "https://t.co/ce1gR7DNmX",
+     "expanded_url": "https://twitter.com/orihara_bakuro/status/2135297714086703541",
+     "display_url": "x.com/orihara_bakuro…"
+    }
+   ]
+  },
+  {
    "id": "2135339636717392137",
    "url": "https://x.com/ib_kiri/status/2135339636717392137",
    "user": "ib_kiri",
@@ -116,12 +962,12 @@
    "created_jst": "2026-12-22T20:40:16+09:00",
    "ts": 1797939616,
    "metrics": {
-    "impression_count": 353925,
-    "like_count": 2260,
+    "impression_count": 1217183,
+    "like_count": 5437,
     "retweet_count": null,
-    "reply_count": 52,
-    "quote_count": 72,
-    "bookmark_count": 296
+    "reply_count": 100,
+    "quote_count": 160,
+    "bookmark_count": 781
    },
    "text": "最近のキャバ嬢に話を聞いてると、こんな感じの子がガチで増えた\n\n・結婚願望はない\n・毎年旅行に行きたいし自由でいたい（30代でもこれ言ってる子が割といる）\n・水揚げされるなら、最低でも今の手取り（納税してても経費積みまくってるから100万単位）水準を毎月くれる人しか無理\n・何歳までやるかは決めてない\n・夜職をやめたら昼職をやりたい\n・いま昼職をやらない理由は給料が安すぎてアホらしいし、旅行などに行きたい時に行けないから\n・何をやるかは決まってない\n・特にビジネスに知見もない\n・30代中盤以降で暇で気が向いたら結婚してもいいかな（いい人がいれば）\n\nこういう類型の予後が気になるので、40歳くらいまで取材を続けていきたい",
    "categories": [
@@ -147,6 +993,34 @@
    }
   },
   {
+   "id": "2135331710938308641",
+   "url": "https://x.com/livedoornews/status/2135331710938308641",
+   "user": "livedoornews",
+   "created_utc": "2026-12-22T11:08:47Z",
+   "created_jst": "2026-12-22T20:08:47+09:00",
+   "ts": 1797937727,
+   "metrics": {
+    "impression_count": 638797,
+    "like_count": 5014,
+    "retweet_count": null,
+    "reply_count": 63,
+    "quote_count": 474,
+    "bookmark_count": 444
+   },
+   "text": "【速報】テレビ岩手と岩手めんこいテレビ\n経営統合へ\n同一放送対象地域で異なる系列の民放統合は初\n（NHKニュース）",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "author": {
+    "name": "ライブドアニュース",
+    "username": "livedoornews",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1698896423025270784/GhIkQiXi_normal.png",
+    "verified": true
+   }
+  },
+  {
    "id": "2135330421894480234",
    "url": "https://x.com/ru______na155/status/2135330421894480234",
    "user": "ru______na155",
@@ -154,12 +1028,12 @@
    "created_jst": "2026-12-22T20:03:39+09:00",
    "ts": 1797937419,
    "metrics": {
-    "impression_count": 218458,
-    "like_count": 1354,
+    "impression_count": 309758,
+    "like_count": 1818,
     "retweet_count": null,
-    "reply_count": 32,
-    "quote_count": 31,
-    "bookmark_count": 78
+    "reply_count": 44,
+    "quote_count": 42,
+    "bookmark_count": 128
    },
    "text": "キャバ嬢は営業職ではありません。\n\nキャバ嬢＝夜職　です。\n\n営業の仕事は、相手の考えを変える事。\n同じ言葉を同じ人に発しても\n声のトーン、その言葉の前後で何を言うのか、話す速さ、言うタイミングで受け取り方が180°変わるから、成約率の高い人の録音を聞いたりロープレ何百回もして、お客様の前に立つんです。\n来る人への営業だったら、最初はずーっと毎日毎日ロープレするんです。\nお客様は有限だから。\n\n営業職でロープレしない会社なんて見たことないんですけど、\nキャバ嬢ってロープレするんですか？\n\nキャバ嬢を営業職と同じにするのは\n営業職に対しての冒涜だわ。\n\nキャバ嬢は営業職じゃありません。\n分かりますか？？？？？？？？？",
    "categories": [
@@ -169,20 +1043,105 @@
    "matched_terms": [
     "キャバ嬢",
     "キャバ",
-    "夜職"
+    "夜職",
+    "report:キャバクラ"
    ],
    "is_watched": false,
    "in_reports": true,
    "report_refs": [
     "rising_watch"
    ],
-   "below_threshold": true,
    "author": {
     "name": "ひのかみかぐら",
     "username": "ru______na155",
     "profile_image_url": "https://pbs.twimg.com/profile_images/2134421128416579584/63huut4T_normal.jpg",
     "verified": false
    }
+  },
+  {
+   "id": "2135320944755282336",
+   "url": "https://x.com/Wafm60z/status/2135320944755282336",
+   "user": "Wafm60z",
+   "created_utc": "2026-12-22T10:26:00Z",
+   "created_jst": "2026-12-22T19:26:00+09:00",
+   "ts": 1797935160,
+   "metrics": {
+    "impression_count": 338334,
+    "like_count": 1199,
+    "retweet_count": null,
+    "reply_count": 10,
+    "quote_count": 3,
+    "bookmark_count": 289
+   },
+   "text": "キング本田裕典、まさかの後輩ホストに正論をぶつけられて思わず泣き顔にｗｗｗ\n\n普段は強気なキングがここまで追い込まれる展開は予想外\n\n後輩の言葉があまりにも真っすぐすぎて、見てる側も思わずもうやめたれｗ\n歳下からキング言われる所痛快 https://t.co/xBSGSietKF",
+   "categories": [
+    "ホスト"
+   ],
+   "matched_terms": [
+    "ホスト",
+    "report:ホスト"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135245870908198912/img/WAUoOf7f6-NI6VdX.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135245870908198912/vid/avc1/340x270/gmPyU449n1nQZVsZ.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135245870908198912/vid/avc1/576x456/gNvuOnkW0xLxr5ys.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2135245870908198912/pl/8sPUkkkoQnQIxQLg.m3u8"
+      }
+     ],
+     "width": 576,
+     "height": 456
+    }
+   ],
+   "author": {
+    "name": "ふうか",
+    "username": "Wafm60z",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2074125491326603264/PJPwbgFp_normal.jpg",
+    "verified": false
+   },
+   "urls": [
+    {
+     "url": "https://t.co/xBSGSietKF",
+     "expanded_url": "https://x.com/Wafm60z/status/2135320944755282336/video/1",
+     "display_url": "pic.x.com/xBSGSietKF",
+     "media_link": true
+    }
+   ]
+  },
+  {
+   "id": "2135316786639999411",
+   "url": "https://x.com/mienai_os/status/2135316786639999411",
+   "user": "mienai_os",
+   "created_utc": "2026-12-22T10:09:28Z",
+   "created_jst": "2026-12-22T19:09:28+09:00",
+   "ts": 1797934168,
+   "metrics": {
+    "impression_count": 335378,
+    "like_count": 18030,
+    "retweet_count": 6746,
+    "reply_count": 138,
+    "quote_count": 327,
+    "bookmark_count": 2057
+   },
+   "text": "高市総理、総裁選の時期に携帯電話のレンタル代だけで106万8,419円。\n\nもしかして、一度に115回線も契約されました？ｗｗｗ\n\nそんなに電話番号を集めて、一体何に使ったんですか？🤣",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false
   },
   {
    "id": "2135312071239798973",
@@ -192,14 +1151,14 @@
    "created_jst": "2026-12-22T18:50:44+09:00",
    "ts": 1797933044,
    "metrics": {
-    "impression_count": 1439262,
-    "like_count": 952,
+    "impression_count": 1973264,
+    "like_count": 1586,
     "retweet_count": null,
-    "reply_count": 6,
-    "quote_count": 10,
-    "bookmark_count": 653
+    "reply_count": 14,
+    "quote_count": 14,
+    "bookmark_count": 1045
    },
-   "text": "【決定版】2026年に話題になった整形界隈のネタまとめ\n\nドラマ『ダウンタイム』→愛沢えみりを再現\nしなこ ゆりにゃ 多田さん→骨切り戦国時代\nhaabオーナー→貴族ドッキング\nラブ上等→あっすんの鼻整形が真っ赤っか\nまいか先生→美容外科医が胸谷間アイコン\n辻大成医師→女性関係を巡るデスドル砲\nカズくん→黄歯が世界トレンドに\nジャングルみな→Nikiの推し活で天国に\n国木田さりまる→豊胸を受ける\n多田さん→両顎手術で明確にたるむ\nひめか→モティバ豊胸バック\nAIZ clinic→相澤先生死去による返金問題\n藤白りり→集客ないと孫先生に指摘される\nオリビア→下眼瞼脱脂で窪んだ口コミ\nまりこ先生→元旦那との泥沼動画流出\nゆりこ先生→独立した途端、倍に値上げ\nピタンギ→奥目手術で眼球むき出す\nハーブ→脂肪吸引で4亡事故\n倉木華→平良翔太事件で232\nりり先生→クマ取りの練習開始\nあいの里Lさん→エラ削り疑惑が浮上\nラストコールるな→鼻整形でピノキオに\nアウラ→看板座り込み抗議\nSBC→162万人分の個人情報漏洩\nカンナムオンニ→またも個人情報漏洩\n黒田あいみ先生→ 献体写真SNS投稿で解任\nTCB→ 大量リストラ\nTCB→0円広告がダイヤモンド誌で問題視\n名古屋の闇クリニック→ 無資格整形で逮捕\nYOUR FACE→ キャンセル料ルールで炎上\n新宿レディース→ 破脱毛返金不能\nプルージュリジェン→ PRP訴訟\n🏥ビューティー銀座→お茶の水美容を提訴\n新垣形成外科→ 林法のPRP\nフォーシーズンズ→PRP見積もり350万\nxclinic→医師年収1500万の薄給募集\nゼティス→鼻感染\nアールビューティ→AIを用いた宣伝\nyuzawa →おばちゃん料金導入\nYBCイソセン→明日花キララを激怒させる\nフッキー先生→脱毛を全身麻酔で行う\nライトクリニック→マンジャロ売る\n高須克弥先生→美容カウンセラーを批判\nビアンカ→紀田先生の謝罪動画\n脂肪吸引の森→割引で4日以内入金迫る\nNANA→韓国で🌸口コミバレる\nプライベートスキン→スタッフ解雇\nTCB→シミ取りと言って糸リフト挿入\nTCB→ニキビ治療と言って糸リフト入れる\n湘南→元勤務医の最上医師が逮捕される\nブリス→麻酔効かず阿鼻叫喚で腋臭手術\nビカン→無断メッシュ\nルラ→テクニカルエラー\nxclinic→医師求人が薄給で炎上\nビアンカ→帽子を被らず炎上\nドラゴン細井先生→👃で...\nフェアリークリニック→閉院\nトリビュー→ダミー広告、個人情報漏洩\nザロク長尾先生→元内科医発覚\nたけし先生→救急医学会BLSコース取得\nアバント→多田さん寄贈軟骨入れてしまう\nマエクリ→Ｒちゃんの鼻が凄い変と指摘\nバブ先生→強烈アップセル\nコントア山本先生→JSAPSから戒告\nVIEW→🙏\n鶴木先生→歯科医と発覚\nICONゆうと先生→大量脂肪注入豊胸口コミ\n人中口角壊し屋→被害者を脅迫\nラストコール→マンジャロ売って炎上\nyuzawa→👵はカウセ値上げ\nリベル→裏ハムラ複視\nプリズムはたやま先生→炎上商法\nリッツ佐藤先生→切開リフト横伸び症例\nxclinic福岡→閉院スタッフ解雇\nリターニング→鼻感染\nソンユナ→CAT注射ステマ\nモ&ライン→垢ウントを転売\nオリビア山崎医師→返金患者を物乞い発言\nオールライン→倒産\nRNWOOD→日本人🦆\nオヌル→🙏\nミュリー→修正口コミ\nさくらビューティ→遅刻罰金\nコード→鼻フル修正\nテンセイ→大阪スタッフ解雇\nモッズ福岡院→影山敦朗先生解雇\n紀田先生→韓国事件\nAVAN東京→TCB上がり判明\nパールクリニック→返金トラブル\nドクター美→豚鼻に\nLEAP土門先生→指摘多数につき省略\n紀田先生→テレビ出演に抗議が集まる\nエモフェイス石ひろ先生→直美研修医\nAIZみぃたん→裏ハムラ失敗\nマイアミ→google返信見てられない\nTCB→小学生に整形モニターさせる\nディアー→偽脱毛機\n沼澤茂先生→ジャニーズ悪用\n転生クリ小瀬先生→直美品川あがり\nギリン→目尻狂人\n元TCB加納先生→未成年花火大会容疑報道\n元湘南の最上先生→逮捕\nベルトラ大阪院→自演疑惑で炎上\neclinic→口角挙上の傷跡\nビオトープ→裏ハムラで下斜筋切断\nチノワ則本先生 vsシンシア又吉先生\n韓国美容外科室長→横領発覚\nガーデン→元アイルクリニック\nオネスティ→拘縮鼻\n山田まりえ副院長→プロたんリスト\nエッジライン→🙏\nリスペック→眉毛の上までプロテ挿入\nゼティス→ホストらの鼻曲がると暴露動画\nWOM中井先生→鼻手術で鼻突き抜けそう\nTCB→アップセル\nMANO→更衣室カメラ\nTCB→デメキンちゃんの涙袋不自然\n石倉→根性焼き脂肪吸引\nルトロワ前田先生→文春砲\nよしたぐ田口先生→逮捕歴\nバノバギ→🙏\n銀座きれい→閉院\n美容外科室長→着服横領\n品川→09年脂肪吸引で腸に穴が開き死亡\n益若つばささん→ヒアルをカミングアウト\nジュベルック→韓国でシコリ大量発生",
+   "text": "【決定版】2026年に話題になった整形界隈のネタまとめ\n\nドラマ『ダウンタイム』→愛沢えみりを再現\nしなこ ゆりにゃ 多田さん→骨切り戦国時代\nhaabオーナー→貴族ドッキング\nラブ上等→あっすんの鼻整形が真っ赤っか\nまいか先生→美容外科医が胸谷間アイコン\n辻大成医師→女性関係を巡るデスドル砲\nカズくん→黄歯が世界トレンドに\nジャングルみな→Nikiの推し活で天国に\n国木田さりまる→豊胸を受ける\n多田さん→両顎手術で明確にたるむ\nひめか→モティバ豊胸バック\nAIZ clinic→相澤先生死去による返金問題\n藤白りり→集客ないと孫先生に指摘される\nオリビア→下眼瞼脱脂で窪んだ口コミ\nまりこ先生→元旦那との泥沼動画流出\nゆりこ先生→独立した途端、倍に値上げ\nピタンギ→奥目手術で眼球むき出す\nハーブ→脂肪吸引で4亡事故\n倉木華→平良翔太事件で232\nりり先生→クマ取りの練習開始\nあいの里Lさん→エラ削り疑惑が浮上\nラストコールるな→鼻整形でピノキオに\nアウラ→看板座り込み抗議\nSBC→162万人分の個人情報漏洩\nカンナムオンニ→またも個人情報漏洩\n黒田あいみ先生→ 献体写真SNS投稿で解任\nTCB→ 大量リストラ\nTCB→0円広告がダイヤモンド誌で問題視\n名古屋の闇クリニック→ 無資格整形で逮捕\nYOUR FACE→ キャンセル料ルールで炎上\n新宿レディース→ 破脱毛返金不能\nプルージュリジェン→ PRP訴訟\n🏥ビューティー銀座→お茶の水美容を提訴\n新垣形成外科→ 林法のPRP\nフォーシーズンズ→PRP見積もり350万\nxclinic→医師年収1500万の薄給募集\nゼティス→鼻感染\nアールビューティ→AIを用いた宣伝\nyuzawa →おばちゃん料金導入\nYBCイソセン→明日花キララを激怒させる\nフッキー先生→脱毛を全身麻酔で行う\nライトクリニック→マンジャロ売る\n高須克弥先生→美容カウンセラーを批判\nビアンカ→紀田先生の謝罪動画\n脂肪吸引の森→割引で4日以内入金迫る\nNANA→韓国で🌸口コミバレる\nプライベートスキン→スタッフ解雇\nTCB→シミ取りと言って糸リフト挿入\nTCB→ニキビ治療と言って糸リフト入れる\n湘南→元勤務医の最上医師が逮捕される\nブリス→麻酔効かず阿鼻叫喚で腋臭手術\nビカン→無断メッシュ\nルラ→テクニカルエラー\nxclinic→医師求人が薄給で炎上\nビアンカ→帽子を被らず炎上\nドラゴン細井先生→👃で...\nフェアリークリニック→閉院\nトリビュー→ダミー広告、個人情報漏洩\nザロク長尾先生→元内科医発覚\nたけし先生→救急医学会BLSコース取得\nアバント→多田さん寄贈軟骨入れてしまう\nマエクリ→Ｒちゃんの鼻が凄い変と指摘\nバブ先生→強烈アップセル\nコントア山本先生→JSAPSから戒告\nVIEW→🙏\n鶴木先生→歯科医と発覚\nICONゆうと先生→大量脂肪注入豊胸口コミ\n人中口角壊し屋→被害者を脅迫\nラストコール→マンジャロ売って炎上\nyuzawa→👵はカウセ値上げ\nリベル→裏ハムラ複視\nプリズムはたやま先生→炎上商法\nリッツ佐藤先生→切開リフト横伸び症例\nxclinic福岡→閉院スタッフ解雇\nリターニング→鼻感染\nソンユナ→CAT注射ステマ\nモ&ライン→垢ウントを転売\nオリビア山崎医師→返金患者を物乞い発言\nオールライン→倒産\nRNWOOD→日本人🦆\nオヌル→🙏\nミュリー→修正口コミ\nさくらビューティ→���刻罰金\nコード→鼻フル修正\nテンセイ→大阪スタッフ解雇\nモッズ福岡院→影山敦朗先生解雇\n紀田先生→韓国事件\nAVAN東京→TCB上がり判明\nパールクリニック→返金トラブル\nドクター美→豚鼻に\nLEAP土門先生→指摘多数につき省略\n紀田先生→テレビ出演に抗議が集まる\nエモフェイス石ひろ先生→直美研修医\nAIZみぃたん→裏ハムラ失敗\nマイアミ→google返信見てられない\nTCB→小学生に整形モニターさせる\nディアー→偽脱毛機\n沼澤茂先生→ジャニーズ悪用\n転生クリ小瀬先生→直美品川あがり\nギリン→目尻狂人\n元TCB加納先生→未成年花火大会容疑報道\n元湘南の最上先生→逮捕\nベルトラ大阪院→自演疑惑で炎上\neclinic→口角挙上の傷跡\nビオトープ→裏ハムラで下斜筋切断\nチノワ則本先生 vsシンシア又吉先生\n韓国美容外科室長→横領発覚\nガーデン→元アイルクリニック\nオネスティ→拘縮鼻\n山田まりえ副院長→プロたんリスト\nエッジライン→🙏\nリスペック→眉毛の上までプロテ挿入\nゼティス→ホストらの鼻曲がると暴露動画\nWOM中井先生→鼻手術で鼻突き抜けそう\nTCB→アップセル\nMANO→更衣室カメラ\nTCB→デメキンちゃんの涙袋不自然\n石倉→根性焼き脂肪吸引\nルトロワ前田先生→文春砲\nよしたぐ田口先生→逮捕歴\nバノバギ→🙏\n銀座きれい→閉院\n美容外科室長→着服横領\n品川→09年脂肪吸引で腸に穴が開き死亡\n益若つばささん→ヒアルをカミングアウト\nジュベルック→韓国でシコリ大量発生",
    "categories": [
     "ホスト"
    ],
@@ -235,12 +1194,12 @@
    "created_jst": "2026-12-22T18:33:23+09:00",
    "ts": 1797932003,
    "metrics": {
-    "impression_count": 808593,
-    "like_count": 2391,
+    "impression_count": 1156519,
+    "like_count": 3258,
     "retweet_count": null,
-    "reply_count": 42,
-    "quote_count": 100,
-    "bookmark_count": 405
+    "reply_count": 54,
+    "quote_count": 154,
+    "bookmark_count": 537
    },
    "text": "おっとー？！www\nまとめが出たけど、りさ先生違法薬物を使用してぶりぶりになって縫合手術してたと自白するラインが出てきたみたいだけど、これ普通に医療従事者としてどうなの？\n\n溝口界隈だから怪しいと思ってはいたけど。またですか。りさ先生。\n\nこんなことやってた人物が患者の施術担当するとか怖くて無理なんだけどwwww",
    "categories": [
@@ -367,13 +1326,13 @@
      }
     ],
     "metrics": {
-     "impression_count": 794495,
-     "like_count": 683,
-     "repost_count": 52,
-     "reply_count": 16,
-     "quote_count": 36,
-     "bookmark_count": 210,
-     "retweet_count": 52
+     "impression_count": 1774610,
+     "like_count": 1256,
+     "repost_count": 90,
+     "reply_count": 19,
+     "quote_count": 70,
+     "bookmark_count": 435,
+     "retweet_count": 90
     },
     "urls": [
      {
@@ -411,14 +1370,14 @@
    "created_jst": "2026-12-22T18:25:47+09:00",
    "ts": 1797931547,
    "metrics": {
-    "impression_count": 794495,
-    "like_count": 683,
+    "impression_count": 1774610,
+    "like_count": 1256,
     "retweet_count": null,
-    "reply_count": 16,
-    "quote_count": 36,
-    "bookmark_count": 210
+    "reply_count": 19,
+    "quote_count": 70,
+    "bookmark_count": 435
    },
-   "text": "【悪徳美容外科医】\n\nハーブクリニックりさ先生@rrr999hhh \n\nりさ先生の旦那@yyyuta13 \n\n冬木閉@HarukiKai0628 \n\nBIO MENSクリニック 朝倉未来@Mikuruasakura_ \n\n三崎優太@misakism13 \n\n説明\nりさ先生がハーブクリニックの症例写真を加工してSNSに掲載し、患者からクレームが入る。\n↓\nハーブ側は一切取り合わずコメントを即日削除したことにより折原へタレ込まれる。（画像1）\n↓\nハーブクリニックのアンバサダー冬木閉が「写真は加工ではない！」とポジティブ過ぎるあまり捏造に走る。（画像2）\n↓\n患者様の顔がガンガン加工されている施術風景を撮った動画が発掘される。（動画3）\n↓\n複数の美容外科医が医療広告ガイドライン違反を指摘。（画像4）\n↓\nハーブクリニック代表田中ゆうた先生「ほ、ほ、ほ、法的措置取るよ！！」と患者様を脅して回る。（画像5）\n↓\nりさ先生の親友であったリマ先生が知人に相談していた内容が折原へタレ込まれる。（画像6）\n↓\nりさ先生が青汁王子を含む男性2人と三股、違法薬物の使用、違法薬物を使用しながら縫合手術をしていたことなどが捲れてしまい、大事件へ。（画像7以降）\n↓\n患者様、「医療広告ガイドライン違反を指摘すれば全額返金になる。高額返ってきて最高！」とポジティブ全開♪",
+   "text": "【悪徳美容��科医】\n\nハーブクリニックりさ先生@rrr999hhh \n\nりさ先生の旦那@yyyuta13 \n\n冬木閉@HarukiKai0628 \n\nBIO MENSクリニック 朝倉未来@Mikuruasakura_ \n\n三崎優太@misakism13 \n\n説明\nりさ先生がハーブクリニックの症例写真を加工してSNSに掲載し、患者からクレームが入る。\n↓\nハーブ側は一切取り合わずコメントを即日削除したことにより折原へタレ込まれる。（画像1）\n↓\nハーブクリニックのアンバサダー冬木閉が「写真は加工ではない！」とポジティブ過ぎるあまり捏造に走る。（画像2）\n↓\n患者様の顔がガンガン加工されている施術風景を撮った動画が発掘される。（動画3）\n↓\n複数の美容外科医が医療広告ガイドライン違反を指摘。（画像4）\n↓\nハーブクリニック代表田中ゆうた先生「ほ、ほ、ほ、法的措置取るよ！！」と患者様を脅して回る。（画像5）\n↓\nりさ先生の親友であったリマ先生が知人に相談していた内容が折原へタレ込まれる。（画像6）\n↓\nりさ先生が青汁王子を含む男性2人と三股、違法薬物の使用、違法薬物を使用しながら縫合手術をしていたことなどが捲れてしまい、大事件へ。（画像7以降）\n↓\n患者様、「医療広告ガイドライン違反を指摘すれば全額返金になる。高額返ってきて最高！」とポジティブ全開♪",
    "categories": [
     "その他",
     "監視アカウント"
@@ -440,7 +1399,7 @@
      "profile_image_url": "https://pbs.twimg.com/profile_images/2030083676483244036/iZBbb_ta_normal.jpg",
      "verified": false
     },
-    "text": "【公開質問】\n\nわんわんこと田中優太@yyyuta13 \nHAABクリニックりさ先生@rrr999hhh \n三崎優太@misakism13 \n\n説明\n法的措置が大好きわんわんこと田中先生へ\nご結婚前にりさ先生に三股かけられていたのご存知でしたか？？\n\nあと、田中先生もご存知だとは思うんですが、医療広告ガイドラインに違反して患者様からお金を取っていた訳ですから全額返金になりますが大丈夫ですか？？\nお客様達から法的措置取られないと良いですね。\n患者個人の感想に過ぎない批評に対して下からお願いじゃなく、脅して黙らせようなんてするからこんなカウンター喰らうんですよ。\n\n昨日までにハーブクリニックの症例を���た患者様が施術代金の返還を求めた場合はしっかりと返金なさるんですよね？",
+    "text": "【公開質問】\n\nわんわんこと田中優太@yyyuta13 \nHAABクリニックりさ先生@rrr999hhh \n三崎優太@misakism13 \n\n説明\n法的措置が大好きわんわんこと田中先生へ\nご結婚前にりさ先生に三股かけられていたのご存知でしたか？？\n\nあと、田中先生もご存知だとは思うんですが、医療広告ガイドラインに違反して患者様からお金を取っていた訳ですから全額返金になりますが大丈夫ですか？？\nお客様達から法的措置取られないと良いですね。\n患者個人の感想に過ぎない批評に対して下からお願いじゃなく、脅して黙らせようなんてするからこんなカウンター喰らうんですよ。\n\n昨日までにハーブクリニックの症例を見た患者様が施術代金の返還を求めた場合はしっかりと返金なさるんですよね？",
     "created_jst": "2026-12-22T17:53:41+09:00",
     "media": [
      {
@@ -481,13 +1440,13 @@
      }
     ],
     "metrics": {
-     "impression_count": 2103561,
-     "like_count": 3443,
-     "repost_count": 225,
-     "reply_count": 49,
-     "quote_count": 228,
-     "bookmark_count": 1211,
-     "retweet_count": 225
+     "impression_count": 3912605,
+     "like_count": 4670,
+     "repost_count": 300,
+     "reply_count": 52,
+     "quote_count": 293,
+     "bookmark_count": 1693,
+     "retweet_count": 300
     },
     "urls": [
      {
@@ -525,12 +1484,12 @@
    "created_jst": "2026-12-22T17:53:41+09:00",
    "ts": 1797929621,
    "metrics": {
-    "impression_count": 2103561,
-    "like_count": 3443,
+    "impression_count": 3912605,
+    "like_count": 4670,
     "retweet_count": null,
-    "reply_count": 49,
-    "quote_count": 228,
-    "bookmark_count": 1211
+    "reply_count": 52,
+    "quote_count": 293,
+    "bookmark_count": 1693
    },
    "text": "【公開質問】\n\nわんわんこと田中優太@yyyuta13 \nHAABクリニックりさ先生@rrr999hhh \n三崎優太@misakism13 \n\n説明\n法的措置が大好きわんわんこと田中先生へ\nご結婚前にりさ先生に三股かけられていたのご存知でしたか？？\n\nあと、田中先生もご存知だとは思うんですが、医療広告ガイドラインに違反して患者様からお金を取っていた訳ですから全額返金になりますが大丈夫ですか？？\nお客様達から法的措置取られないと良いですね。\n患者個人の感想に過ぎない批評に対して下からお願いじゃなく、脅して黙らせようなんてするからこんなカウンター喰らうんですよ。\n\n昨日までにハーブクリニックの症例を見た患者様が施術代金の返還を求めた場合はしっかりと返金なさるんですよね？",
    "categories": [
@@ -554,12 +1513,12 @@
     "text": "@r_1min こちらの投稿内容には事実に反する虚偽が含まれており、当方の名誉・信用を毀損するものです。記録を保全したうえで、発信者情報開示請求を含む法的手続きを進めます。必要があれば弁護士から正式な連絡を行います。",
     "created_jst": "2026-12-21T18:29:16+09:00",
     "metrics": {
-     "impression_count": 1712029,
-     "like_count": 101,
+     "impression_count": 2170049,
+     "like_count": 132,
      "repost_count": 30,
-     "reply_count": 44,
-     "quote_count": 156,
-     "bookmark_count": 94,
+     "reply_count": 47,
+     "quote_count": 160,
+     "bookmark_count": 111,
      "retweet_count": 30
     }
    },
@@ -578,6 +1537,34 @@
    ]
   },
   {
+   "id": "2135281849245266096",
+   "url": "https://x.com/tsumakic/status/2135281849245266096",
+   "user": "tsumakic",
+   "created_utc": "2026-12-22T07:50:39Z",
+   "created_jst": "2026-12-22T16:50:39+09:00",
+   "ts": 1797925839,
+   "metrics": {
+    "impression_count": 1199299,
+    "like_count": 2598,
+    "retweet_count": null,
+    "reply_count": 21,
+    "quote_count": 43,
+    "bookmark_count": 654
+   },
+   "text": "2026年やらかし声優オブザイヤー\n\n本命\n＊＊＊＊＊\n元日からの通年炎上・ファン離れ・活動影響の持続性が他を圧倒。\n「慶事なのにここまで」という皮肉も含め、オブザイヤーらしいストーリー性がある。\n\n対抗\n＊＊＊＊\n12月のSNS政治発言による国際炎上（特に台湾反応が強く、事務所が本人発信を制限）",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "author": {
+    "name": "つまきち",
+    "username": "tsumakic",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2112197293202128896/ykm612pC_normal.jpg",
+    "verified": false
+   }
+  },
+  {
    "id": "2135258081290506660",
    "url": "https://x.com/IkawaMototaka/status/2135258081290506660",
    "user": "IkawaMototaka",
@@ -585,12 +1572,12 @@
    "created_jst": "2026-12-22T15:16:12+09:00",
    "ts": 1797920172,
    "metrics": {
-    "impression_count": 525312,
-    "like_count": 1807,
+    "impression_count": 594215,
+    "like_count": 2093,
     "retweet_count": null,
-    "reply_count": 51,
+    "reply_count": 56,
     "quote_count": 13,
-    "bookmark_count": 84
+    "bookmark_count": 92
    },
    "text": "なんだかなあ\n\n銀座の寿司屋\n行くより\n自分で釣って食う\n魚の方が\n美味しいぞ\nって\n説教かよ\n\n較べる\n対象じゃないだろ\n\nオレは\n風俗行かないが\n行くヤツのことは\n放っておいてやれよ\n\nベンチプレス150kg\nて\nわざわざ\nプロフに書いてる時点で\n人格お察し\nだね\n\nちなみに\nオレは\nベンチプレス55kg\nスクワット70kg\nだが\nそれがなにか？",
    "categories": [
@@ -619,13 +1606,13 @@
     "text": "風俗行ってる男、いったん頭冷やせ。\n\nその1〜2万円、服買え。ジム行け。美容室行け。肌整えろ。歯きれいにしろ。写真撮れ。人に会え。\n\n一瞬の快楽に金使うより、自分の魅力を上げる方に突っ込め。\n\n男磨きして、実際に女性から「この人いいな」と思われて関係が始まる方が、満足感は比べものにならん。\n\n金で買う快楽より、自分を磨いて得る自信を取れ。",
     "created_jst": "2026-12-22T06:02:00+09:00",
     "metrics": {
-     "impression_count": 2267422,
-     "like_count": 3799,
-     "repost_count": 321,
-     "reply_count": 742,
-     "quote_count": 413,
-     "bookmark_count": 1263,
-     "retweet_count": 321
+     "impression_count": 2514976,
+     "like_count": 4070,
+     "repost_count": 340,
+     "reply_count": 800,
+     "quote_count": 435,
+     "bookmark_count": 1361,
+     "retweet_count": 340
     }
    },
    "urls": [
@@ -644,12 +1631,12 @@
    "created_jst": "2026-12-22T14:54:58+09:00",
    "ts": 1797918898,
    "metrics": {
-    "impression_count": 3926242,
-    "like_count": 7645,
-    "retweet_count": null,
-    "reply_count": 646,
-    "quote_count": 564,
-    "bookmark_count": 1022
+    "impression_count": 4329627,
+    "like_count": 8541,
+    "retweet_count": 942,
+    "reply_count": 685,
+    "quote_count": 601,
+    "bookmark_count": 1118
    },
    "text": "【悲報】キラキラネームの男性(29)、キラキラネームが理由で相手親から結婚を断られる\n\n■寺内はっぴぃ(29)さん\n・5年付き合った彼女と結婚を試みるも、相手親から「そういう名前の人とは…😅」とNGを食らう\n・数年掛けて説得を試みるも断念\n・はっぴぃさんの母は一人で4人を育てたシンママ\n・はっぴぃさん「名前は親が子どもに最初に贈るプレゼント。親が子どもの人生の一歩目のレールを敷いてしまうのかもしれないので、私はキラキラネームの使用を考えていません」\n\nhttps://t.co/IsMnj8srRN",
    "categories": [
@@ -689,12 +1676,12 @@
    "created_jst": "2026-12-22T14:21:05+09:00",
    "ts": 1797916865,
    "metrics": {
-    "impression_count": 1588527,
-    "like_count": 9339,
+    "impression_count": 1855605,
+    "like_count": 10792,
     "retweet_count": null,
-    "reply_count": 166,
-    "quote_count": 272,
-    "bookmark_count": 2097
+    "reply_count": 181,
+    "quote_count": 310,
+    "bookmark_count": 2374
    },
    "text": "【悲報】俺たち(73)、みつかる https://t.co/bRhQqUCNVG",
    "categories": [
@@ -748,6 +1735,56 @@
    ]
   },
   {
+   "id": "2135230918315168246",
+   "url": "https://x.com/nenemapp/status/2135230918315168246",
+   "user": "nenemapp",
+   "created_utc": "2026-12-22T04:28:16Z",
+   "created_jst": "2026-12-22T13:28:16+09:00",
+   "ts": 1797913696,
+   "metrics": {
+    "impression_count": 2297446,
+    "like_count": 5536,
+    "retweet_count": null,
+    "reply_count": 238,
+    "quote_count": 880,
+    "bookmark_count": 1449
+   },
+   "text": "女友達の悪口を言う彼女を叱ったら振られそうな方 https://t.co/HGTrHrGehD",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHdM9MbEAAnVtC.jpg",
+     "width": 1179,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHdM9HaMAEpT6K.jpg",
+     "width": 1179,
+     "height": 968
+    }
+   ],
+   "author": {
+    "name": "ねねまる",
+    "username": "nenemapp",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/1590197358553223168/w0tJp9W5_normal.jpg",
+    "verified": false
+   },
+   "urls": [
+    {
+     "url": "https://t.co/HGTrHrGehD",
+     "expanded_url": "https://x.com/nenemapp/status/2135230918315168246/photo/1",
+     "display_url": "pic.x.com/HGTrHrGehD",
+     "media_link": true
+    }
+   ]
+  },
+  {
    "id": "2135230488025718924",
    "url": "https://x.com/j2zfyz/status/2135230488025718924",
    "user": "j2zfyz",
@@ -755,12 +1792,12 @@
    "created_jst": "2026-12-22T13:26:33+09:00",
    "ts": 1797913593,
    "metrics": {
-    "impression_count": 570399,
-    "like_count": 1312,
+    "impression_count": 964807,
+    "like_count": 1680,
     "retweet_count": null,
-    "reply_count": 51,
-    "quote_count": 153,
-    "bookmark_count": 248
+    "reply_count": 62,
+    "quote_count": 195,
+    "bookmark_count": 322
    },
    "text": "#名古屋市緑区 の名鉄鳴海駅で18歳の女子高校生(石川県七尾市)が知人の無職男性(31)の頭を包丁で切りつけたとして殺人未遂の疑いで現行犯逮捕された事件 …2人はネットゲームを通じて知り合い女子高校生が“パパ活”をしていることを知った男性が止めようとしてトラブルに発展したとみられる https://t.co/5cnSeoEXJn",
    "categories": [
@@ -836,12 +1873,12 @@
    "created_jst": "2026-12-22T12:43:33+09:00",
    "ts": 1797911013,
    "metrics": {
-    "impression_count": 1238308,
-    "like_count": 819,
+    "impression_count": 1862394,
+    "like_count": 1399,
     "retweet_count": null,
-    "reply_count": 11,
-    "quote_count": 12,
-    "bookmark_count": 336
+    "reply_count": 15,
+    "quote_count": 18,
+    "bookmark_count": 534
    },
    "text": "4、5年前とか？かな\n六本木の某キャバクラを893が貸切。\n\n散々飲んだ後、机に何千万もの現金をドカンと置いて一言。\n\n「来れねえわけねえよな？アフター😊」\n\n連れて行かれた先のバーには、1人1本ずつ1800が用意されていて\n\n飲み干したら帰っていいルール。\n\n担当の子は帰れたけど\n潰れた子たちは、、 https://t.co/w6ekLo9oKJ",
    "categories": [
@@ -868,21 +1905,18 @@
     "id": "2135042736806117582",
     "url": "https://x.com/pa_chincas/status/2135042736806117582",
     "author": {
-     "name": "ぱちきゃ",
-     "username": "pa_chincas",
-     "profile_image_url": "https://pbs.twimg.com/profile_images/2060075304639688704/hPd09K2P_normal.jpg",
-     "verified": false
+     "username": "pa_chincas"
     },
     "text": "至極正論やと思う。以下夜職やってた時↓\n\n◾️893普通にガンガン来る\n◾️新人は常連893に無理やり飲まされてホテル連れてかれてレイ◯される\n(その店の登竜門的存在)\n※当時働いてた姉妹店の話\n◾️黒服にアフター強要される\n◾️↑のアフター断って行かなきゃ次の日待機室から出られない(席呼ばれない)\n◾️黒服のボスに店の常連太客(産婦人科院長ブス男)に枕要員としてアフター行かされる(途中で気づいて逃げた)\n◾️席で無理矢理乳揉まれる、手を掴んでやめろって言っても無駄。黒服見て観ぬふりで助けない。最終席立ってトイレに逃げる。\n\n新人や世間知らずはとにかく頭使わないと上記の事象に巻き込まれて汚れまくる。\n\n憧れて入るような世界じゃないのよ。",
     "created_jst": "2026-12-22T01:00:30+09:00",
     "metrics": {
-     "impression_count": 4073110,
-     "like_count": 7896,
-     "repost_count": 675,
-     "reply_count": 31,
-     "quote_count": 79,
-     "bookmark_count": 1521,
-     "retweet_count": 675
+     "impression_count": 4825699,
+     "like_count": 8712,
+     "repost_count": 745,
+     "reply_count": 35,
+     "quote_count": 91,
+     "bookmark_count": 1657,
+     "retweet_count": 745
     },
     "urls": [
      {
@@ -973,6 +2007,121 @@
    ]
   },
   {
+   "id": "2135206084860428587",
+   "url": "https://x.com/twf003/status/2135206084860428587",
+   "user": "twf003",
+   "created_utc": "2026-12-22T02:49:35Z",
+   "created_jst": "2026-12-22T11:49:35+09:00",
+   "ts": 1797907775,
+   "metrics": {
+    "impression_count": 758820,
+    "like_count": 9340,
+    "retweet_count": null,
+    "reply_count": 49,
+    "quote_count": 63,
+    "bookmark_count": 749
+   },
+   "text": "毒親の元を離れ、初めての一人暮らしでダイソーで購入した105円のアルミ鍋。29年間苦楽を共にした鍋がついに壊れてしまうも、その後の展開が素敵すぎる… https://t.co/Svhvals9nW",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHGnbebMAA0hNm.jpg",
+     "width": 1206,
+     "height": 1818
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaHGnbga8AA3QIX.jpg",
+     "width": 1189,
+     "height": 2006
+    }
+   ],
+   "author": {
+    "name": "かぐや姫",
+    "username": "twf003",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2084975767935762432/NFK0pc3h_normal.jpg",
+    "verified": false
+   },
+   "urls": [
+    {
+     "url": "https://t.co/Svhvals9nW",
+     "expanded_url": "https://x.com/twf003/status/2135206084860428587/photo/1",
+     "display_url": "pic.x.com/Svhvals9nW",
+     "media_link": true
+    }
+   ]
+  },
+  {
+   "id": "2135204904893583726",
+   "url": "https://x.com/shahuozi3/status/2135204904893583726",
+   "user": "shahuozi3",
+   "created_utc": "2026-12-22T02:44:54Z",
+   "created_jst": "2026-12-22T11:44:54+09:00",
+   "ts": 1797907494,
+   "metrics": {
+    "impression_count": 5704842,
+    "like_count": 21132,
+    "retweet_count": null,
+    "reply_count": 818,
+    "quote_count": 816,
+    "bookmark_count": 6186
+   },
+   "text": "あー、古の忘年会ね😁\nとか思ってたら\n\n2026年…2026年⁉️\n三度見するレベルやろ https://t.co/HHhPJZ0ZN6",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2135011465921015808/img/kDcZFqoAMooWsLRD.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135011465921015808/vid/avc1/320x568/5Pzsy9Q-xIt6HmPG.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135011465921015808/vid/avc1/480x852/bZSouGg9qDjqK_sL.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2135011465921015808/vid/avc1/720x1280/zMtMw47XMoHUpizT.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2135011465921015808/pl/HmnMLAIDevrDNOrG.m3u8?v=cfc"
+      }
+     ],
+     "width": 720,
+     "height": 1280
+    }
+   ],
+   "author": {
+    "name": "社不おじさん",
+    "username": "shahuozi3",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2127524604323549184/I8Qa08z9_normal.jpg",
+    "verified": false
+   },
+   "urls": [
+    {
+     "url": "https://t.co/HHhPJZ0ZN6",
+     "expanded_url": "https://x.com/dndth1/status/2135011685320753621/video/1",
+     "display_url": "pic.x.com/HHhPJZ0ZN6",
+     "media_link": true
+    }
+   ]
+  },
+  {
    "id": "2135204502093680935",
    "url": "https://x.com/VcChoirPerc/status/2135204502093680935",
    "user": "VcChoirPerc",
@@ -980,12 +2129,12 @@
    "created_jst": "2026-12-22T11:43:18+09:00",
    "ts": 1797907398,
    "metrics": {
-    "impression_count": 5018804,
-    "like_count": 27331,
+    "impression_count": 6325368,
+    "like_count": 33729,
     "retweet_count": null,
-    "reply_count": 75,
-    "quote_count": 967,
-    "bookmark_count": 3495
+    "reply_count": 90,
+    "quote_count": 1143,
+    "bookmark_count": 4164
    },
    "text": "#風化させない https://t.co/3YZPzcnyGn",
    "categories": [
@@ -1024,12 +2173,12 @@
    "created_jst": "2026-12-22T11:18:32+09:00",
    "ts": 1797905912,
    "metrics": {
-    "impression_count": 530352,
-    "like_count": 1606,
+    "impression_count": 557676,
+    "like_count": 1732,
     "retweet_count": null,
     "reply_count": 5,
     "quote_count": 9,
-    "bookmark_count": 467
+    "bookmark_count": 500
    },
    "text": "コメントに風俗アベンジャーズが集結してて最高。 https://t.co/Hsr688VW8D",
    "categories": [
@@ -1058,13 +2207,13 @@
     "text": "風俗行ってる男、いったん頭冷やせ。\n\nその1〜2万円、服買え。ジム行け。美容室行け。肌整えろ。歯きれいにしろ。写真撮れ。人に会え。\n\n一瞬の快楽に金使うより、自分の魅力を上げる方に突っ込め。\n\n男磨きして、実際に女性から「この人いいな」と思われて関係が始まる方が、満足感は比べものにならん。\n\n金で買う快楽より、自分を磨いて得る自信を取れ。",
     "created_jst": "2026-12-22T06:02:00+09:00",
     "metrics": {
-     "impression_count": 2267422,
-     "like_count": 3799,
-     "repost_count": 321,
-     "reply_count": 742,
-     "quote_count": 413,
-     "bookmark_count": 1263,
-     "retweet_count": 321
+     "impression_count": 2514976,
+     "like_count": 4070,
+     "repost_count": 340,
+     "reply_count": 800,
+     "quote_count": 435,
+     "bookmark_count": 1361,
+     "retweet_count": 340
     }
    },
    "urls": [
@@ -1083,12 +2232,12 @@
    "created_jst": "2026-12-22T11:09:15+09:00",
    "ts": 1797905355,
    "metrics": {
-    "impression_count": 1049786,
-    "like_count": 2452,
+    "impression_count": 1192956,
+    "like_count": 2769,
     "retweet_count": null,
-    "reply_count": 66,
-    "quote_count": 190,
-    "bookmark_count": 655
+    "reply_count": 76,
+    "quote_count": 200,
+    "bookmark_count": 711
    },
    "text": "マッチングアプリの女の子\n本当に同じ人間とは思えない\n\n人の予定空けてるのにあまりに失礼なのがわからないのかな\n\n来れないなら来れないって一言言ってくれるだけで良いのに、それさえできない\n\nそんなレベルの人相手にしてるんだってなって自分が虚しくなる\n\n自分もそのレベルになり下がりたくない https://t.co/CzOsDNKbrz https://t.co/MWGAOHAgOd",
    "categories": [
@@ -1125,13 +2274,13 @@
     "text": "やっっっっと、マチアプでいいなと思える人ができて2回会って脈ありなことも言われてその場で3回目のデートの日程も決まってウキウキだったのに解散LINEのあと返信こないなと思ったらブロックされてて本当に何？？？😭😭😭こわすぎるし普通に好きだったからショックすぎる",
     "created_jst": "2026-12-15T17:14:22+09:00",
     "metrics": {
-     "impression_count": 5092416,
-     "like_count": 11059,
-     "repost_count": 224,
-     "reply_count": 130,
-     "quote_count": 468,
-     "bookmark_count": 1303,
-     "retweet_count": 224
+     "impression_count": 5185514,
+     "like_count": 11115,
+     "repost_count": 225,
+     "reply_count": 132,
+     "quote_count": 471,
+     "bookmark_count": 1309,
+     "retweet_count": 225
     }
    },
    "urls": [
@@ -1156,12 +2305,12 @@
    "created_jst": "2026-12-22T08:51:59+09:00",
    "ts": 1797897119,
    "metrics": {
-    "impression_count": 544792,
-    "like_count": 247,
+    "impression_count": 825463,
+    "like_count": 428,
     "retweet_count": null,
-    "reply_count": 18,
-    "quote_count": 5,
-    "bookmark_count": 67
+    "reply_count": 27,
+    "quote_count": 9,
+    "bookmark_count": 104
    },
    "text": "反社さん\n通行人に理由もなく暴行。\n歌舞伎町怖い… https://t.co/Tro3ewrMyk",
    "categories": [
@@ -1245,6 +2394,50 @@
    }
   },
   {
+   "id": "2135153768388030586",
+   "url": "https://x.com/spicomr_/status/2135153768388030586",
+   "user": "spicomr_",
+   "created_utc": "2026-12-21T23:21:42Z",
+   "created_jst": "2026-12-22T08:21:42+09:00",
+   "ts": 1797895302,
+   "metrics": {
+    "impression_count": 5117852,
+    "like_count": 9950,
+    "retweet_count": null,
+    "reply_count": 57,
+    "quote_count": 38,
+    "bookmark_count": 1827
+   },
+   "text": "星ひとみに占われた7人のその後がエグい\n\n逮捕、結婚、離婚、文春\n\n全部、放送で先に言われてた https://t.co/gVclcV7bke",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaGW7DZacAA6Vkx.jpg",
+     "width": 1600,
+     "height": 1200
+    }
+   ],
+   "author": {
+    "name": "ポンス",
+    "username": "spicomr_",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2100845018785419264/N-met_80_normal.jpg",
+    "verified": false
+   },
+   "urls": [
+    {
+     "url": "https://t.co/gVclcV7bke",
+     "expanded_url": "https://x.com/spicomr_/status/2135153768388030586/photo/1",
+     "display_url": "pic.x.com/gVclcV7bke",
+     "media_link": true
+    }
+   ]
+  },
+  {
    "id": "2135150585259434451",
    "url": "https://x.com/nhk_news/status/2135150585259434451",
    "user": "nhk_news",
@@ -1252,12 +2445,12 @@
    "created_jst": "2026-12-22T08:09:03+09:00",
    "ts": 1797894543,
    "metrics": {
-    "impression_count": 1014038,
-    "like_count": 18496,
-    "retweet_count": null,
-    "reply_count": 787,
-    "quote_count": 1001,
-    "bookmark_count": 286
+    "impression_count": 1076853,
+    "like_count": 19996,
+    "retweet_count": 3879,
+    "reply_count": 828,
+    "quote_count": 1041,
+    "bookmark_count": 295
    },
    "text": "富士山の閉山期 ヘリ救助 5分で約1万円の方針固める 山梨県\nhttps://t.co/LvJjlcVZRE #nhk_news",
    "categories": [
@@ -1290,12 +2483,12 @@
    "created_jst": "2026-12-22T08:01:23+09:00",
    "ts": 1797894083,
    "metrics": {
-    "impression_count": 1255449,
-    "like_count": 4034,
+    "impression_count": 1353520,
+    "like_count": 4666,
     "retweet_count": null,
-    "reply_count": 296,
-    "quote_count": 525,
-    "bookmark_count": 654
+    "reply_count": 326,
+    "quote_count": 581,
+    "bookmark_count": 733
    },
    "text": "あの…実はswitchないよっていう小中学校の保護者の方、いませんか\n\nうちは実は持ってないんです\nまあ教育方針なんて大それたものでは無く、SAPIXの1ヶ月分の授業の方がよっぽど高いし、買えないわけじゃないけど、気が進まず\n子供たちはもう慣れて「switch買って」とは言わないですがどうなんだろ",
    "categories": [
@@ -1317,12 +2510,12 @@
    "created_jst": "2026-12-22T07:36:35+09:00",
    "ts": 1797892595,
    "metrics": {
-    "impression_count": 1017865,
-    "like_count": 1754,
+    "impression_count": 1547765,
+    "like_count": 1960,
     "retweet_count": null,
-    "reply_count": 37,
-    "quote_count": 29,
-    "bookmark_count": 144
+    "reply_count": 40,
+    "quote_count": 41,
+    "bookmark_count": 174
    },
    "text": "自分の都合が悪いときには\nフレネミー扱い　被害者ムーブ\nはいはい、Easy, easy.😉🎶\n\n性悪、不細工 フレネミー上等（＾_＾）b",
    "categories": [
@@ -1677,14 +2870,14 @@
    "created_jst": "2026-12-22T06:02:00+09:00",
    "ts": 1797886920,
    "metrics": {
-    "impression_count": 2267422,
-    "like_count": 3799,
+    "impression_count": 2515884,
+    "like_count": 4070,
     "retweet_count": null,
-    "reply_count": 742,
-    "quote_count": 413,
-    "bookmark_count": 1263
+    "reply_count": 800,
+    "quote_count": 435,
+    "bookmark_count": 1362
    },
-   "text": "風俗行ってる男、いったん頭冷やせ。\n\nその1〜2万���、服買え。ジム行け。美容室行け。肌整えろ。歯きれいにしろ。写真撮れ。人に会え。\n\n一瞬の快楽に金使うより、自分の魅力を上げる方に突っ込め。\n\n男磨きして、実際に女性から「この人いいな」と思われて関係が始まる方が、満足感は比べものにならん。\n\n金で買う快楽より、自分を磨いて得る自信を取れ。",
+   "text": "風俗行ってる男、いったん頭冷やせ。\n\nその1〜2万円、服買え。ジム行け。美容室行け。肌整えろ。歯きれいにしろ。写真撮れ。人に会え。\n\n一瞬の快楽に金使うより、自分の魅力を上げる方に突っ込め。\n\n男磨きして、実際に女性から「この人いいな」と思われて関係が始まる方が、満足感は比べものにならん。\n\n金で買う快楽より、自分を磨いて得る自信を取れ。",
    "categories": [
     "夜職その他"
    ],
@@ -1976,12 +3169,12 @@
    "created_jst": "2026-12-22T01:00:30+09:00",
    "ts": 1797868830,
    "metrics": {
-    "impression_count": 4073110,
-    "like_count": 7896,
+    "impression_count": 4825699,
+    "like_count": 8712,
     "retweet_count": null,
-    "reply_count": 31,
-    "quote_count": 79,
-    "bookmark_count": 1521
+    "reply_count": 35,
+    "quote_count": 91,
+    "bookmark_count": 1657
    },
    "text": "至極正論やと思う。以下夜職やってた時↓\n\n◾️893普通にガンガン来る\n◾️新人は常連893に無理やり飲まされてホテル連れてかれてレイ◯される\n(その店の登竜門的存在)\n※当時働いてた姉妹店の話\n◾️黒服にアフター強要される\n◾️↑のアフター断って行かなきゃ次の日待機室から出られない(席呼ばれない)\n◾️黒服のボスに店の常連太客(産婦人科院長ブス男)に枕要員としてアフター行かされる(途中で気づいて逃げた)\n◾️席で無理矢理乳揉まれる、手を掴んでやめろって言っても無駄。黒服見て観ぬふりで助けない。最終席立ってトイレに逃げる。\n\n新人や世間知らずはとにかく頭使わないと上記の事象に巻き込まれて汚れまくる。\n\n憧れて入るような世界じゃないのよ。",
    "categories": [
@@ -2015,13 +3208,13 @@
     "text": "クリーン化したいとか言ってるキャバ嬢多いけど、妃乃は逆です。\nこんな世界に踏み入れる女の子は1人でも減らすべきと思ってる。\n\nクリーン化したいなんて、自分の仕事の幅を増やすためでしかないから。",
     "created_jst": "2026-12-21T16:22:39+09:00",
     "metrics": {
-     "impression_count": 3494759,
-     "like_count": 6209,
-     "repost_count": 133,
-     "reply_count": 35,
-     "quote_count": 30,
-     "bookmark_count": 199,
-     "retweet_count": 133
+     "impression_count": 3683408,
+     "like_count": 6611,
+     "repost_count": 146,
+     "reply_count": 36,
+     "quote_count": 33,
+     "bookmark_count": 230,
+     "retweet_count": 146
     }
    },
    "urls": [
@@ -2128,12 +3321,12 @@
    "created_jst": "2026-12-21T23:37:48+09:00",
    "ts": 1797863868,
    "metrics": {
-    "impression_count": 684194,
-    "like_count": 1093,
+    "impression_count": 718046,
+    "like_count": 1133,
     "retweet_count": null,
     "reply_count": 1,
     "quote_count": 7,
-    "bookmark_count": 135
+    "bookmark_count": 144
    },
    "text": "星乃リアちゃん1位なの？いちかちゃんがナンバーワンみたいだけど https://t.co/8ePuHJLg8o https://t.co/039rhtAu8p",
    "categories": [
@@ -2174,12 +3367,12 @@
     "text": "話がクソつまらないし自認アイドルの身振り手振りがうっとおしい。\nこの人メンタルくっっっそ強くてすごい。\n場違いな髪型にメイク、寸胴体型、自認アイドルの売り方まじで何もかも六本木じゃない。\n自称売上1位、2位が事実だとすると店のレベル…w https://t.co/n1LvUC5VPV",
     "created_jst": "2026-12-21T10:55:32+09:00",
     "metrics": {
-     "impression_count": 729525,
-     "like_count": 784,
+     "impression_count": 760581,
+     "like_count": 797,
      "repost_count": 16,
      "reply_count": 0,
      "quote_count": 18,
-     "bookmark_count": 121,
+     "bookmark_count": 123,
      "retweet_count": 16
     },
     "urls": [
@@ -2870,6 +4063,84 @@
    ]
   },
   {
+   "id": "2134972999589863475",
+   "url": "https://x.com/i/status/2134972999589863475",
+   "user": null,
+   "created_utc": "2026-12-21T11:23:23Z",
+   "created_jst": "2026-12-21T20:23:23+09:00",
+   "ts": 1797852203,
+   "metrics": {
+    "impression_count": 7458932,
+    "like_count": 15626,
+    "retweet_count": null,
+    "reply_count": 160,
+    "quote_count": 645,
+    "bookmark_count": 3032
+   },
+   "text": "【隠蔽度S】\n\n東京都立小岩高等学校\n加害生徒 (処分なし、大学進学先決定)\n\n備考 : 3年間分の写真や動画を盗撮(スカートの中のパンツまで)。学校側は被害生徒に「これ以上広めるな」と隠蔽 https://t.co/D0bzh7tmN4 https://t.co/DFU0WcbOFK",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134972855247126528/img/Ut0lFzaPD4l-BCeh.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2134972855247126528/vid/avc1/320x568/NRtk8n-XDsPzIpia.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2134972855247126528/vid/avc1/480x852/ufQtoFNNY5Y7FnOf.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2134972855247126528/vid/avc1/720x1280/PJC-bhO6PQPAQ9MY.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2134972855247126528/pl/quzJ4N3i5BNh6WgK.m3u8?v=cfc"
+      }
+     ],
+     "width": 720,
+     "height": 1280
+    },
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2134972855242964992/img/Nn_NpuZndxeACJCw.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2134972855242964992/vid/avc1/288x270/VsYA_RDI1dkHdGVf.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2134972855242964992/vid/avc1/386x360/PrUofL0uhV54jx8x.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2134972855242964992/vid/avc1/772x720/f85vJ4KrQN6MK1-O.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2134972855242964992/pl/NpPIdel9Y4WoGuoL.m3u8?v=cfc"
+      }
+     ],
+     "width": 772,
+     "height": 720
+    }
+   ]
+  },
+  {
    "id": "2134970149996478926",
    "url": "https://x.com/Okasisuki225/status/2134970149996478926",
    "user": "Okasisuki225",
@@ -3198,12 +4469,12 @@
    "created_jst": "2026-12-21T19:35:12+09:00",
    "ts": 1797849312,
    "metrics": {
-    "impression_count": 2346330,
-    "like_count": 6706,
-    "retweet_count": 234,
-    "reply_count": 99,
-    "quote_count": 90,
-    "bookmark_count": 1723
+    "impression_count": 2417576,
+    "like_count": 6784,
+    "retweet_count": 237,
+    "reply_count": 100,
+    "quote_count": 96,
+    "bookmark_count": 1734
    },
    "text": "伊藤舞雪のホス狂い\n好感は持てないと思うけど\n自分で稼いだお金を\n何に使うか自由だよね\n人によって芸能界で活躍すると\n一般との感覚ズレてくるのは\n仕方がないと思う https://t.co/1bGW7wnkAg",
    "categories": [
@@ -3225,7 +4496,6 @@
    "author": {
     "name": "ゆうゆう",
     "username": "yuutaro_1102",
-    "profile_image_url": "https://pbs.twimg.com/profile_images/1909242209427427328/e9KiLvls_normal.jpg",
     "verified": false
    },
    "urls": [
@@ -3481,14 +4751,14 @@
    "created_jst": "2026-12-21T18:29:16+09:00",
    "ts": 1797845356,
    "metrics": {
-    "impression_count": 1712029,
-    "like_count": 101,
+    "impression_count": 2170049,
+    "like_count": 132,
     "retweet_count": null,
-    "reply_count": 44,
-    "quote_count": 156,
-    "bookmark_count": 94
+    "reply_count": 47,
+    "quote_count": 160,
+    "bookmark_count": 111
    },
-   "text": "@r_1min こちらの投稿内容には事実に反する虚偽が含まれており、当方の名誉・信用を毀損するものです。記録を保全したうえで、発信者情報開示請求を含む法的手続きを進めます。必要があれば弁護士から正式な連絡を行います。",
+   "text": "@r_1min こちらの投稿内容には事実に反する虚偽が含まれており、当方の名誉・信用を毀損する���のです。記録を保全したうえで、発信者情報開示請求を含む法的手続きを進めます。必要があれば弁護士から正式な連絡を行います。",
    "categories": [
     "その他"
    ],
@@ -3740,12 +5010,12 @@
    "created_jst": "2026-12-21T16:22:39+09:00",
    "ts": 1797837759,
    "metrics": {
-    "impression_count": 3494759,
-    "like_count": 6209,
+    "impression_count": 3683408,
+    "like_count": 6611,
     "retweet_count": null,
-    "reply_count": 35,
-    "quote_count": 30,
-    "bookmark_count": 199
+    "reply_count": 36,
+    "quote_count": 33,
+    "bookmark_count": 230
    },
    "text": "クリーン化したいとか言ってるキャバ嬢多いけど、妃乃は逆です。\nこんな世界に踏み入れる女の子は1人でも減らすべきと思ってる。\n\nクリーン化したいなんて、自分の仕事の幅を増やすためでしかないから。",
    "categories": [
@@ -3867,12 +5137,12 @@
    "created_jst": "2026-12-21T14:58:52+09:00",
    "ts": 1797832732,
    "metrics": {
-    "impression_count": 547565,
-    "like_count": 2012,
+    "impression_count": 711886,
+    "like_count": 2351,
     "retweet_count": null,
-    "reply_count": 0,
-    "quote_count": 243,
-    "bookmark_count": 234
+    "reply_count": 3,
+    "quote_count": 280,
+    "bookmark_count": 277
    },
    "text": "【全部駿が悪い】\n\n皇アトム\n\n説明\n・お前ダッセェ https://t.co/RFSQHshh6u https://t.co/qSa1OYpYGK",
    "categories": [
@@ -3909,7 +5179,6 @@
    "author": {
     "name": "エンターテイナー魔王折原",
     "username": "orihara_bakuro",
-    "profile_image_url": "https://pbs.twimg.com/profile_images/2030083676483244036/iZBbb_ta_normal.jpg",
     "verified": false
    },
    "quoted": {
@@ -4220,6 +5489,54 @@
      "url": "https://t.co/KtpmpKaBT7",
      "expanded_url": "https://twitter.com/lastcall168/status/2134630394276581512",
      "display_url": "x.com/lastcall168/st…"
+    }
+   ]
+  },
+  {
+   "id": "2134858992128311501",
+   "url": "https://x.com/zhTpbKT6MC85756/status/2134858992128311501",
+   "user": "zhTpbKT6MC85756",
+   "created_utc": "2026-12-21T03:50:22Z",
+   "created_jst": "2026-12-21T12:50:22+09:00",
+   "ts": 1797825022,
+   "metrics": {
+    "impression_count": 466366,
+    "like_count": 3900,
+    "retweet_count": 232,
+    "reply_count": 8,
+    "quote_count": 412,
+    "bookmark_count": 608
+   },
+   "text": "モラって別れ話すると豹変するのあるあるだよね https://t.co/IEndOQl6Xj https://t.co/D31r5Fx4Hs",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaCK793agAE6nWm.jpg",
+     "width": 749,
+     "height": 1462
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaCK79wawAAwNDK.jpg",
+     "width": 731,
+     "height": 1126
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaCK791bkAAqW7W.jpg",
+     "width": 747,
+     "height": 1467
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaCK79xasAAxk_T.jpg",
+     "width": 737,
+     "height": 1609
     }
    ]
   },
@@ -4578,12 +5895,12 @@
    "created_jst": "2026-12-21T10:55:32+09:00",
    "ts": 1797818132,
    "metrics": {
-    "impression_count": 729525,
-    "like_count": 784,
+    "impression_count": 760581,
+    "like_count": 797,
     "retweet_count": null,
     "reply_count": 0,
     "quote_count": 18,
-    "bookmark_count": 121
+    "bookmark_count": 123
    },
    "text": "話がクソつまらないし自認アイドルの身振り手振りがうっとおしい。\nこの人メンタルくっっっそ強くてすごい。\n場違いな髪型にメイク、寸胴体型、自認アイドルの売り方まじで何もかも六本木じゃない。\n自称売上1位、2位が事実だとすると店のレベル…w https://t.co/n1LvUC5VPV",
    "categories": [
@@ -4671,12 +5988,12 @@
    "created_jst": "2026-12-21T10:21:25+09:00",
    "ts": 1797816085,
    "metrics": {
-    "impression_count": 311958,
-    "like_count": 676,
+    "impression_count": 358970,
+    "like_count": 764,
     "retweet_count": null,
     "reply_count": 4,
-    "quote_count": 13,
-    "bookmark_count": 128
+    "quote_count": 17,
+    "bookmark_count": 133
    },
    "text": "帝蓮の周りの人間って皇アトム含め、必ずと言って良いほど姫に暴言吐きまくってるんだけど、どうにかなんないの？\n\n一般的に考えたら接客業のくせに姫にブスとか送るのありえないんだけど。 https://t.co/iY9xV13fI6 https://t.co/Smj6gl3Wou",
    "categories": [
@@ -4729,7 +6046,6 @@
    "author": {
     "name": "エンターテイナー魔王折原",
     "username": "orihara_bakuro",
-    "profile_image_url": "https://pbs.twimg.com/profile_images/2030083676483244036/iZBbb_ta_normal.jpg",
     "verified": false
    },
    "quoted": {
@@ -4943,6 +6259,30 @@
      "display_url": "x.com/ru______na155/…"
     }
    ]
+  },
+  {
+   "id": "2134803271286132780",
+   "url": "https://x.com/i/status/2134803271286132780",
+   "user": null,
+   "created_utc": "2026-12-21T00:08:57Z",
+   "created_jst": "2026-12-21T09:08:57+09:00",
+   "ts": 1797811737,
+   "metrics": {
+    "impression_count": 1915724,
+    "like_count": 4617,
+    "retweet_count": 121,
+    "reply_count": 164,
+    "quote_count": 414,
+    "bookmark_count": 783
+   },
+   "text": "東京で20代女性で夜以外でどうやって一人暮らしするの？\n夜職するしか無理でしょ。\nそりゃ金持ちとか頭良くて色々やってるレベチの知らない貴方には聞いてませんよ",
+   "categories": [
+    "夜職その他"
+   ],
+   "matched_terms": [
+    "夜職"
+   ],
+   "is_watched": false
   },
   {
    "id": "2134793477695365219",
@@ -5611,12 +6951,12 @@
    "created_jst": "2026-12-20T22:00:34+09:00",
    "ts": 1797771634,
    "metrics": {
-    "impression_count": 13994259,
-    "like_count": 58915,
+    "impression_count": 14025386,
+    "like_count": 58962,
     "retweet_count": null,
-    "reply_count": 283,
+    "reply_count": 284,
     "quote_count": 671,
-    "bookmark_count": 4351
+    "bookmark_count": 4350
    },
    "text": "ラストコール51話に出演した妃乃です🤍🤍\n\nまだ動画見れてないけど突っかかられてる時はがちくそうざくてずっと帰りたかった\n\n好きなキャバ嬢嫌いなキャバ嬢がいないのはプライド高いんじゃなくてそもそもキャバ嬢に憧れる今の世の中が気持ち悪すぎるから書かなかっただけ。 https://t.co/biqZz8hWhr",
    "categories": [
@@ -5636,7 +6976,12 @@
      "height": 3835
     }
    ],
-   "in_bookmarks": true
+   "in_bookmarks": true,
+   "author": {
+    "name": "ひのかみかぐら",
+    "username": "ru______na155",
+    "verified": false
+   }
   },
   {
    "id": "2134634063894097994",
@@ -6194,12 +7539,12 @@
    "created_jst": "2026-12-20T21:00:19+09:00",
    "ts": 1797768019,
    "metrics": {
-    "impression_count": 592947,
-    "like_count": 2367,
-    "retweet_count": 252,
+    "impression_count": 597835,
+    "like_count": 2379,
+    "retweet_count": null,
     "reply_count": 50,
     "quote_count": 61,
-    "bookmark_count": 254
+    "bookmark_count": 257
    },
    "text": "確かに湾岸1.5〜2億円でタワマンを買った人が1番発狂してるだろうな。5,000万円は損してると思う。我が家に入ってくるチラシも前まで1.5億円あたりのものが1億円切ってる。損切りしてでも投売りしたい人もちらほら出始めてる。1番やばいのは豊海タワーだろうな。",
    "categories": [
@@ -6914,12 +8259,12 @@
    "created_jst": "2026-12-20T06:43:12+09:00",
    "ts": 1797716592,
    "metrics": {
-    "impression_count": 2464394,
-    "like_count": 3234,
+    "impression_count": 2476022,
+    "like_count": 3239,
     "retweet_count": 176,
     "reply_count": 78,
-    "quote_count": 111,
-    "bookmark_count": 756
+    "quote_count": 112,
+    "bookmark_count": 759
    },
    "text": "【エルコレ】\n\nSiVAH 本気湊@ABEMA \n\n説明\n・本気怒に名前変えとけw \n\n・肘打ちをかました後に「手出してくんなよ？」と殴られたくなくて必死w\n\n・暴行罪の疑い。 https://t.co/MjMs34q0vt https://t.co/m2G8PgE3cE",
    "categories": [
@@ -7422,14 +8767,14 @@
    "created_jst": "2026-12-18T21:19:18+09:00",
    "ts": 1797596358,
    "metrics": {
-    "impression_count": 1013104,
-    "like_count": 584,
-    "retweet_count": 14,
+    "impression_count": 1014183,
+    "like_count": 586,
+    "retweet_count": null,
     "reply_count": 33,
     "quote_count": 26,
     "bookmark_count": 115
    },
-   "text": "【コネ🫪⁉️】神楽「TGCや関コレ出たい❣️」「私が一番可愛いと知らしめたい❣️」\n\nさすがに本業モデルや芸能人に《失礼》では😂😂😂\n\n●進撃のノア「エースグループのステージ立つ？w」\n●神楽「私キャバ嬢じゃない」\n●ヒカル「神楽がキャバ嬢やったらどうなるんやろ」 https://t.co/ZzLJTIvlVD https://t.co/3AZA5SuDtE",
+   "text": "【コネ🫪⁉️】神楽「TGCや関コレ出たい❣️」「私が一番可愛いと知らしめたい❣️」\n\nさすがに本業モデルや芸能人に《失礼》では😂😂😂\n\n●進撃のノア「エースグループのステージ立つ？w」\n●神楽「私キャバ嬢じゃない」\n●ヒカル「神楽がキャバ嬢やったらどうなるんやろ」\n\n元キャバ嬢だったときの話してほしい💥",
    "categories": [
     "キャバクラ",
     "監視アカウント"
@@ -7472,6 +8817,99 @@
      "width": 1920,
      "height": 1080
     }
+   ],
+   "author": {
+    "name": "すーぱーさちこ🪽",
+    "username": "super_sachico",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2071105577556889600/Y0Qqms7P_normal.jpg",
+    "verified": false
+   },
+   "quoted": {
+    "id": "2133882678936293557",
+    "url": "https://x.com/super_sachico/status/2133882678936293557",
+    "author": {
+     "name": "すーぱーさちこ🪽",
+     "username": "super_sachico",
+     "profile_image_url": "https://pbs.twimg.com/profile_images/2071105577556889600/Y0Qqms7P_normal.jpg",
+     "verified": false
+    },
+    "text": "【🔥禁断🔥】《元嫁》ノア、ヒカル宅に‼️→神楽ちゃんと《初対面》時の心境を激白🫪💥「正直苦手なタイプかな」「仲良くなれへんやろ」\n\n溝口バースデーで再会したヒカル＆ノアは、そのまま二次会に行くことに。\n↓\n神楽「私も行きたい‼️」で、急遽合流💥\n\nその場にいたあやなんは、元嫁・今カノの初対面に、ワクワクしていたそうwww\n\n話きいて、ただただノアちゃんが大人だなと感じた😂\nヒカルの求めてる振る舞いが、よくわかるんだろうなぁ。。\nキャバ嬢の鑑😭\n\nヒカルに感謝してるからこそのムーブだと思う。",
+    "created_jst": "2026-12-18T20:10:50+09:00",
+    "media": [
+     {
+      "type": "photo",
+      "url": "https://pbs.twimg.com/media/HZ0S2MjacAAhfOJ.png",
+      "width": 443,
+      "height": 250
+     },
+     {
+      "type": "video",
+      "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2133882541925163008/img/s4ZhRErtQSh3QFOm.jpg",
+      "variants": [
+       {
+        "bit_rate": 832000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133882541925163008/vid/avc1/640x360/pZx6xMjqx11ve_We.mp4"
+       },
+       {
+        "bit_rate": 10368000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133882541925163008/vid/avc1/1920x1080/iLfRoHjyYXcpKGnz.mp4"
+       },
+       {
+        "bit_rate": 2176000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133882541925163008/vid/avc1/1280x720/LAL0ZsL6DB9C2dka.mp4"
+       },
+       {
+        "bit_rate": 256000,
+        "content_type": "video/mp4",
+        "url": "https://video.twimg.com/amplify_video/2133882541925163008/vid/avc1/480x270/eLHRaRAF3i7KSPEd.mp4"
+       },
+       {
+        "content_type": "application/x-mpegURL",
+        "url": "https://video.twimg.com/amplify_video/2133882541925163008/pl/pLUIdkmPJ_lSjxwv.m3u8?v=591"
+       }
+      ],
+      "width": 1920,
+      "height": 1080
+     }
+    ],
+    "metrics": {
+     "impression_count": 1774063,
+     "like_count": 953,
+     "repost_count": 29,
+     "reply_count": 8,
+     "quote_count": 9,
+     "bookmark_count": 288,
+     "retweet_count": 29
+    },
+    "urls": [
+     {
+      "url": "https://t.co/F3WOChJwmG",
+      "expanded_url": "https://x.com/super_sachico/status/2133882678936293557/video/1",
+      "display_url": "pic.x.com/F3WOChJwmG",
+      "media_link": true
+     },
+     {
+      "url": "https://t.co/srALqyYD7x",
+      "expanded_url": "https://twitter.com/super_sachico/status/2130534656676384896",
+      "display_url": "x.com/super_sachico/…"
+     }
+    ]
+   },
+   "urls": [
+    {
+     "url": "https://t.co/ZzLJTIvlVD",
+     "expanded_url": "https://x.com/super_sachico/status/2133899906842775800/video/1",
+     "display_url": "pic.x.com/ZzLJTIvlVD",
+     "media_link": true
+    },
+    {
+     "url": "https://t.co/3AZA5SuDtE",
+     "expanded_url": "https://twitter.com/super_sachico/status/2133882678936293557",
+     "display_url": "x.com/super_sachico/…"
+    }
    ]
   },
   {
@@ -7482,12 +8920,12 @@
    "created_jst": "2026-12-18T20:10:50+09:00",
    "ts": 1797592250,
    "metrics": {
-    "impression_count": 1773251,
-    "like_count": 954,
+    "impression_count": 1774063,
+    "like_count": 953,
     "retweet_count": null,
     "reply_count": 8,
     "quote_count": 9,
-    "bookmark_count": 289
+    "bookmark_count": 288
    },
    "text": "【🔥禁断🔥】《元嫁》ノア、ヒカル宅に‼️→神楽ちゃんと《初対面》時の心境を激白🫪💥「正直苦手なタイプかな」「仲良くなれへんやろ」\n\n溝口バースデーで再会したヒカル＆ノアは、そのまま二次会に行くことに。\n↓\n神楽「私も行きたい‼️」で、急遽合流💥\n\nその場にいたあやなんは、元嫁・今カノの初対面に、ワクワクしていたそうwww\n\n話きいて、ただただノアちゃんが大人だなと感じた😂\nヒカルの求めてる振る舞いが、よくわかるんだろうなぁ。。\nキャバ嬢の鑑😭\n\nヒカルに感謝してるからこそのムーブだと思う。",
    "categories": [
@@ -11653,12 +13091,12 @@
    "created_jst": "2026-12-16T20:16:00+09:00",
    "ts": 1797419760,
    "metrics": {
-    "impression_count": 1669569,
-    "like_count": 4450,
-    "retweet_count": null,
-    "reply_count": 34,
-    "quote_count": 15,
-    "bookmark_count": 1532
+    "impression_count": 1697259,
+    "like_count": 4506,
+    "retweet_count": 140,
+    "reply_count": 35,
+    "quote_count": 17,
+    "bookmark_count": 1544
    },
    "text": "「このホストなんで売れてるの？」と溝口勇児に詰められた社美緒、返しの熱量が別次元すぎて好きwww\nHOST CALLでこれ言い切れる人は強い https://t.co/mwQiqc5DAy",
    "categories": [
@@ -11857,6 +13295,28 @@
      "media_link": true
     }
    ]
+  },
+  {
+   "id": "2133154933444907256",
+   "url": "https://x.com/i/status/2133154933444907256",
+   "user": null,
+   "created_utc": "2026-12-16T10:59:02Z",
+   "created_jst": "2026-12-16T19:59:02+09:00",
+   "ts": 1797418742,
+   "metrics": {
+    "impression_count": 5570505,
+    "like_count": 7376,
+    "retweet_count": 1197,
+    "reply_count": 482,
+    "quote_count": 1241,
+    "bookmark_count": 1280
+   },
+   "text": "40年前の性被害でPTSD　当時未成年の女性が提訴―東京地裁\nhttps://t.co/kSSrbwOtQh\n\n未成年の頃に受けた約40年前の性被害でPTSDを発症したとして、東京都内に住む女性（53）とその母親が、知人の80代男性に慰謝料など約1600万円の損害賠償を求め、東京地裁に提訴しました。",
+   "categories": [
+    "その他"
+   ],
+   "matched_terms": [],
+   "is_watched": false
   },
   {
    "id": "2133153282227143077",
@@ -22465,12 +23925,12 @@
    "created_jst": "2026-12-15T17:14:22+09:00",
    "ts": 1797322462,
    "metrics": {
-    "impression_count": 5092416,
-    "like_count": 11059,
+    "impression_count": 5185514,
+    "like_count": 11115,
     "retweet_count": null,
-    "reply_count": 130,
-    "quote_count": 468,
-    "bookmark_count": 1303
+    "reply_count": 132,
+    "quote_count": 471,
+    "bookmark_count": 1309
    },
    "text": "やっっっっと、マチアプでいいなと思える人ができて2回会って脈ありなことも言われてその場で3回目のデートの日程も決まってウキウキだったのに解散LINEのあと返信こないなと思ったらブロックされてて本当に何？？？😭😭😭こわすぎるし普通に好きだったからショックすぎる",
    "categories": [
@@ -27109,12 +28569,12 @@
    "created_jst": "2026-12-15T01:51:19+09:00",
    "ts": 1797267079,
    "metrics": {
-    "impression_count": 2303907,
-    "like_count": 5318,
+    "impression_count": 2343725,
+    "like_count": 5320,
     "retweet_count": 112,
-    "reply_count": 51,
-    "quote_count": 117,
-    "bookmark_count": 618
+    "reply_count": 50,
+    "quote_count": 118,
+    "bookmark_count": 616
    },
    "text": "荻野目ちゃん、河原氏と喧嘩か。これまで指名で大金を使ってもらい、今月にはバースデーも控える中で絶縁したらしい。さらなる売上が期待できる状況でも、容赦なく関係を断つ姿勢が強い。どれだけ金を持っていても、礼儀のない男に媚びる必要はない。男1人に媚びない女は売れる。 https://t.co/jGujJBh6N3",
    "categories": [
@@ -46893,8 +48353,8 @@
    "created_jst": "2026-12-12T22:45:58+09:00",
    "ts": 1797083158,
    "metrics": {
-    "impression_count": 424669,
-    "like_count": 80,
+    "impression_count": 425532,
+    "like_count": 81,
     "retweet_count": null,
     "reply_count": 55,
     "quote_count": 40,
@@ -48887,12 +50347,12 @@
    "created_jst": "2026-12-12T19:15:20+09:00",
    "ts": 1797070520,
    "metrics": {
-    "impression_count": 14081298,
-    "like_count": 230,
+    "impression_count": 14175204,
+    "like_count": 231,
     "retweet_count": 18,
     "reply_count": 3,
     "quote_count": 15,
-    "bookmark_count": 458
+    "bookmark_count": 465
    },
    "text": "https://t.co/TogMiq5ukl",
    "categories": [
@@ -60377,12 +61837,12 @@
    "created_jst": "2026-12-11T16:26:25+09:00",
    "ts": 1796973985,
    "metrics": {
-    "impression_count": 2628228,
-    "like_count": 4869,
+    "impression_count": 2670620,
+    "like_count": 4930,
     "retweet_count": null,
     "reply_count": 9,
-    "quote_count": 32,
-    "bookmark_count": 1352
+    "quote_count": 34,
+    "bookmark_count": 1365
    },
    "text": "【速報】社美緒の見る目がありすぎると話題に…\n\nある日、突然いなくなりそうw\n\n#ホストコール #社美緒 https://t.co/3RgoVWgLHI https://t.co/OaMldrbhDE",
    "categories": [
@@ -85955,6 +87415,26 @@
     "report:ホスト"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZE7OnQagAEzzrw.jpg",
+     "width": 707,
+     "height": 370
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZE7PDfaQAEV8jz.jpg",
+     "width": 711,
+     "height": 306
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZE7Pe0bEAAZZd_.jpg",
+     "width": 708,
+     "height": 295
+    }
+   ],
    "author": {
     "name": "Ren (蓮)",
     "username": "TiwariRajend",
@@ -86338,6 +87818,30 @@
     "ホスト"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130157978896769024/img/tiSmgqisWv76kGed.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130157978896769024/vid/avc1/478x270/X2x5fNzqpwUYvmxz.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130157978896769024/vid/avc1/718x404/-5OCaQt7ZaIoaw0W.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2130157978896769024/pl/j6woIDmVsVr19UA-.m3u8"
+      }
+     ],
+     "width": 718,
+     "height": 404
+    }
+   ],
    "author": {
     "name": "野村",
     "username": "nomura_x_lab",
@@ -86413,6 +87917,40 @@
     "歌舞伎町"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130542840094810112/img/tKNwo5HPuefxxe3V.jpg",
+     "variants": [
+      {
+       "bit_rate": 432000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130542840094810112/vid/avc1/320x320/oXh9KD0Tq6gtVnFB.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130542840094810112/vid/avc1/540x540/F2P1nBIAxCGw87q7.mp4"
+      },
+      {
+       "bit_rate": 8768000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130542840094810112/vid/avc1/1080x1080/CrRK-ZCEtdlJPuO3.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2130542840094810112/pl/HG-gZ9qR6Nk6RdHU.m3u8?v=2fb"
+      },
+      {
+       "bit_rate": 1280000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130542840094810112/vid/avc1/720x720/rrnDdz2AQXMYW3zB.mp4"
+      }
+     ],
+     "width": 1080,
+     "height": 1080
+    }
+   ],
    "author": {
     "name": "ラストコール -シンデレラ覚醒の軌跡",
     "username": "LASTCALLkirinuk",
@@ -86862,6 +88400,35 @@
     "あっすん"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2066138736614887424/img/IA9Xt0sDrC3TAS2e.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2066138736614887424/vid/avc1/496x270/yKfHoKT2sVhTHqNg.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2066138736614887424/vid/avc1/660x360/0dRpfLxdLy_F0P_v.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2066138736614887424/vid/avc1/886x482/qLxHkp7Xe_rqxcud.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2066138736614887424/pl/XhwXO8XKLgt2MYbW.m3u8"
+      }
+     ],
+     "width": 886,
+     "height": 482
+    }
+   ],
    "author": {
     "name": "LAST CALL提携×T-group税理士法人",
     "username": "tgrouptax",
@@ -87213,6 +88780,50 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEaumMbYAE95ha.jpg",
+     "width": 1206,
+     "height": 1664
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEaumUbcAAqlEU.jpg",
+     "width": 1206,
+     "height": 1403
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEaumVbIAAbZuh.jpg",
+     "width": 1206,
+     "height": 1438
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEaumKaMAArRI2.jpg",
+     "width": 1206,
+     "height": 1691
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEaumLa4AAmzeJ.jpg",
+     "width": 1206,
+     "height": 1526
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEaumMaMAAKcTh.jpg",
+     "width": 1206,
+     "height": 947
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZEaumXasAAGf-b.jpg",
+     "width": 1206,
+     "height": 892
+    }
+   ],
    "author": {
     "name": "やまもとやま(美少女)",
     "username": "mt_yamamoto_",
@@ -87887,6 +89498,35 @@
     "ホスト"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130469367439917056/img/l_R8x1rkypch7gx4.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130469367439917056/vid/avc1/480x270/usSg1lccnkf2kREx.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130469367439917056/vid/avc1/640x360/wtxuzbbIJ38J6mn9.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130469367439917056/vid/avc1/1280x720/_igDmXWHq4XWGLzF.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2130469367439917056/pl/epAJq0NGCDFiT92Y.m3u8?v=d57"
+      }
+     ],
+     "width": 1280,
+     "height": 720
+    }
+   ],
    "author": {
     "name": "アメトーーク！（テレビ朝日公式）",
     "username": "ame__talk",
@@ -88130,6 +89770,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130493481110138880/img/pDU4vWBXhIipO3jI.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130493481110138880/vid/avc1/476x270/UyYjW2xscAVx24VF.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130493481110138880/vid/avc1/634x360/w5OXsESmAPO92Tnm.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130493481110138880/vid/avc1/924x524/-OPerv5-JzrZLG1b.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2130493481110138880/pl/juVnUI5aFMs_B0Lu.m3u8?v=9e4"
+      }
+     ],
+     "width": 924,
+     "height": 524
+    }
+   ],
    "author": {
     "name": "🇯🇵ホッピー大佐",
     "username": "TAJTOnvntf",
@@ -88633,6 +90302,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZAjQcgbYAAzpfJ.jpg",
+     "width": 900,
+     "height": 1200
+    }
+   ],
    "author": {
     "name": "はるやま👔公式",
     "username": "HARUYAMAONLINE",
@@ -89701,6 +91378,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZDJfOoXoAAkVNn.jpg",
+     "width": 1064,
+     "height": 601
+    }
+   ],
    "author": {
     "name": "nenn (fan)",
     "username": "FCB_nenn",
@@ -89873,6 +91558,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZC6dM4a0AAlNkZ.jpg",
+     "width": 2048,
+     "height": 1506
+    }
+   ],
    "author": {
     "name": "KEY TO LIT / UNIVERSAL MUSIC",
     "username": "KEYTOLIT_UM",
@@ -90134,6 +91827,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZC1rFFaYAAp76B.jpg",
+     "width": 1049,
+     "height": 775
+    }
+   ],
    "author": {
     "name": "KEY TO LIT / UNIVERSAL MUSIC",
     "username": "KEYTOLIT_UM",
@@ -90256,6 +91957,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZCundMbEAIhR8K.jpg",
+     "width": 474,
+     "height": 339
+    }
+   ],
    "author": {
     "name": "超ポンコツ　システムトレーダーTAKA",
     "username": "TAKA1740087",
@@ -91845,6 +93554,14 @@
     "キャバ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZB0OOmbwAESJEH.jpg",
+     "width": 1179,
+     "height": 1301
+    }
+   ],
    "author": {
     "name": "まなてぃ＠MANA RX-F91",
     "username": "manastyle1115",
@@ -91933,6 +93650,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130312913558855680/img/LlzeTJ9viqKxK7Kx.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130312913558855680/vid/avc1/476x270/9G1ilLVqinUBlKdu.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130312913558855680/vid/avc1/634x360/rquzq_jTGtPysEjP.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130312913558855680/vid/avc1/960x544/m1knsDCSsi8cl1L6.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2130312913558855680/pl/wf8295WoZBTWjsus.m3u8?v=cfc"
+      }
+     ],
+     "width": 960,
+     "height": 544
+    }
+   ],
    "author": {
     "name": "田中康夫Lottaの執事🐩Servant Leader😇",
     "username": "loveyassy",
@@ -92372,6 +94118,14 @@
     "report:キャバクラ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZBgIEBb0AEhH9Z.jpg",
+     "width": 1206,
+     "height": 936
+    }
+   ],
    "author": {
     "name": "ひぐまあきのり",
     "username": "boku_higuma",
@@ -93167,6 +94921,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZBahGwakAAepC-.jpg",
+     "width": 1100,
+     "height": 1280
+    }
+   ],
    "author": {
     "name": "灯夏",
     "username": "d0cfgd",
@@ -93407,6 +95169,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZBZz4VWIAAZ4Fw.jpg",
+     "width": 900,
+     "height": 704
+    }
+   ],
    "author": {
     "name": "Fabrizio Romano",
     "username": "FabrizioRomano",
@@ -93581,6 +95351,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZBSus7akAAVnod.jpg",
+     "width": 1536,
+     "height": 2048
+    }
+   ],
    "author": {
     "name": "三石琴乃",
     "username": "kotochawanmoon",
@@ -93724,6 +95502,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZBNE8OXUAAbRXW.jpg",
+     "width": 420,
+     "height": 536
+    }
+   ],
    "author": {
     "name": "🇬🇧Shu Sakoda🎌",
     "username": "shoosakoda",
@@ -93888,6 +95674,14 @@
     "星乃リア"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZBLKMyacAElMzu.jpg",
+     "width": 1170,
+     "height": 2043
+    }
+   ],
    "author": {
     "name": "@@",
     "username": "m_b_d_f_00",
@@ -94234,6 +96028,40 @@
     "夜職"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129495462092881920/img/VEvh3eNTdecvbVQq.jpg",
+     "variants": [
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2129495462092881920/vid/avc1/1280x720/fUZlZyT0rbKfX121.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2129495462092881920/vid/avc1/1920x1080/ue84BAcvWRojSDO0.mp4"
+      },
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2129495462092881920/vid/avc1/480x270/CJpCnbnte7n0JcbK.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2129495462092881920/vid/avc1/640x360/mUxzG4VGmv0401jv.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2129495462092881920/pl/feByDZHwNPLbvxoU.m3u8?v=e25"
+      }
+     ],
+     "width": 1920,
+     "height": 1080
+    }
+   ],
    "author": {
     "name": "夜の窓口",
     "username": "Ga5jpjndjMit",
@@ -94967,6 +96795,26 @@
     "quote:キャバ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZA3-O0aEAA8dpz.jpg",
+     "width": 987,
+     "height": 1659
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZA3-n1bgAAX9A4.jpg",
+     "width": 1063,
+     "height": 1541
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZA3-95aoAAvmjZ.jpg",
+     "width": 1087,
+     "height": 1505
+    }
+   ],
    "author": {
     "name": "水揚げされたいちゃん🎣",
     "username": "mizuagesaretai",
@@ -95038,6 +96886,26 @@
     "バロン かりん"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZAv6eYbAAA16Sm.jpg",
+     "width": 1206,
+     "height": 2128
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZAv6ecakAAcyJb.jpg",
+     "width": 1206,
+     "height": 1970
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZAv6ejbYAAQtAC.jpg",
+     "width": 1206,
+     "height": 2123
+    }
+   ],
    "author": {
     "name": "かざまつり",
     "username": "mietokyo",
@@ -95513,6 +97381,30 @@
     "女性用風俗"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/2130253322666086400/pu/img/qs8Ec2DVCD87TuX0.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/2130253322666086400/pu/vid/avc1/320x568/GwPp4LrUzDfe2h67.mp4?tag=12"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/2130253322666086400/pu/vid/avc1/432x768/1o-0emhefepTw9f0.mp4?tag=12"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/ext_tw_video/2130253322666086400/pu/pl/BkuMy3qrub06V7KB.m3u8?tag=12"
+      }
+     ],
+     "width": 432,
+     "height": 768
+    }
+   ],
    "author": {
     "name": "フル動画まとmen",
     "username": "fullmen_movi",
@@ -96098,6 +97990,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZAk9SdasAABP-9.jpg",
+     "width": 1180,
+     "height": 1572
+    }
+   ],
    "author": {
     "name": "めざましテレビ",
     "username": "cx_mezamashi",
@@ -96308,7 +98208,41 @@
     "その他"
    ],
    "matched_terms": [],
-   "is_watched": false
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2129959194896039937/img/zr5MG7V8A2zmX-q4.jpg",
+     "variants": [
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2129959194896039937/vid/avc1/1920x1080/rmcxXLe6kqNIxxeH.mp4"
+      },
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2129959194896039937/vid/avc1/480x270/Eu4vNvQo7VkbqFLC.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2129959194896039937/vid/avc1/640x360/MccAzZ2eAyerTi1H.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2129959194896039937/vid/avc1/1280x720/BXXVQ3DOmmV6967C.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2129959194896039937/pl/A-0NeGi2cc4o53UW.m3u8?v=cfc"
+      }
+     ],
+     "width": 1920,
+     "height": 1080
+    }
+   ]
   },
   {
    "id": "2130241009070018692",
@@ -96431,6 +98365,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HZAg69XbgAAgYsW.jpg",
+     "width": 958,
+     "height": 1200
+    }
+   ],
    "author": {
     "name": "マーベル・スタジオ［公式］",
     "username": "MarvelStudios_J",
@@ -96761,6 +98703,35 @@
     "ホスト"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/ext_tw_video_thumb/1616397054816964608/pu/img/8UwCtldVJsyYs1jK.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/1616397054816964608/pu/vid/478x270/mCS3uzChMGnZNyWJ.mp4?tag=12"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/1616397054816964608/pu/vid/638x360/ZhBomn4cws8PlDug.mp4?tag=12"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/ext_tw_video/1616397054816964608/pu/vid/1136x640/ck8LP0XFzU4NsEOq.mp4?tag=12"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/ext_tw_video/1616397054816964608/pu/pl/9HhTaOrjtcjpEIjK.m3u8?tag=12&v=3d7"
+      }
+     ],
+     "width": 1136,
+     "height": 640
+    }
+   ],
    "author": {
     "name": "ガチヤベェbot",
     "username": "AliCovarrub",
@@ -97299,6 +99270,45 @@
     "ホストコール"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130225974906413056/img/AZBzU0LAuxl5eXk_.jpg",
+     "variants": [
+      {
+       "bit_rate": 432000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130225974906413056/vid/avc1/320x320/tA7RrSE95G94IrQs.mp4"
+      },
+      {
+       "bit_rate": 8768000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130225974906413056/vid/avc1/1080x1080/dAoC_ER91SzgUsGy.mp4"
+      },
+      {
+       "bit_rate": 1280000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130225974906413056/vid/avc1/720x720/ovE3YsFIRejIb65L.mp4"
+      },
+      {
+       "bit_rate": 25128000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130225974906413056/vid/avc1/2160x2160/gu4hAVzyYj2GM-fH.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2130225974906413056/pl/7Em_xei52QvNINOF.m3u8?v=3e3"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130225974906413056/vid/avc1/540x540/Go43Cquiie7uISdI.mp4"
+      }
+     ],
+     "width": 2160,
+     "height": 2160
+    }
+   ],
    "author": {
     "name": "ホストコールセレクション",
     "username": "bvxwbx",
@@ -99998,6 +102008,45 @@
     "ホスト"
    ],
    "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2130167595844440064/img/7q5yvpng4fies7Qm.jpg",
+     "variants": [
+      {
+       "bit_rate": 25128000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130167595844440064/vid/avc1/1660x2834/JZSEM9ZyFipjnnTd.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130167595844440064/vid/avc1/480x818/mf_yCXaqHa7M99e-.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130167595844440064/vid/avc1/1080x1842/Ve6P_4-HcyeEAGms.mp4"
+      },
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130167595844440064/vid/avc1/320x546/pjrxWGiYfkoTUtzA.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2130167595844440064/pl/P3iqeGwsY2BII-ar.m3u8?v=ccd"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2130167595844440064/vid/avc1/720x1228/3XLffWl3G5Q3eVtL.mp4"
+      }
+     ],
+     "width": 1660,
+     "height": 2834
+    }
+   ],
    "author": {
     "name": "鼻フル執刀医選び🏥貴族手術、鼻翼縮小、鼻整形、小鼻縮小、鼻尖形成、プロテーゼ、鼻中隔延長、人中短縮",
     "username": "mtgjdpa",
@@ -112051,6 +114100,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY582kPboAAiv8b.jpg",
+     "width": 1447,
+     "height": 2048
+    }
+   ],
    "author": {
     "name": "세븐틴(SEVENTEEN)",
     "username": "pledis_17",
@@ -122281,6 +124338,32 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY2ipdzaQAA5BHr.jpg",
+     "width": 960,
+     "height": 1706
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY2ipd0bgAAfaFm.jpg",
+     "width": 960,
+     "height": 1705
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY2ipd0a4AAh4XR.jpg",
+     "width": 960,
+     "height": 1706
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY2ipd1bsAEdpn8.jpg",
+     "width": 2048,
+     "height": 1152
+    }
+   ],
    "author": {
     "name": "まふまふ",
     "username": "uni_mafumafu",
@@ -127888,6 +129971,80 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSSmagAA_5tc.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSSobAAENxEE.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSS5awAAea4r.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSStbIAAAaPB.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSS5acAAiQnq.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSS8a4AEXBLr.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSS6a4AAixrT.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSTGbwAAjgme.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSS7bgAALZYK.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSTJb0AAl3xO.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSTGboAATFmZ.jpg",
+     "width": 2048,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HY1aSTDbUAA0Ghz.jpg",
+     "width": 2048,
+     "height": 2048
+    }
+   ],
    "author": {
     "name": "しゅんドラン",
     "username": "k42wKKihKBGTvXv",
@@ -188998,6 +191155,30 @@
     "夜職"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2111067315043504128/img/NeP2_9aNlXDll_cK.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2111067315043504128/vid/avc1/480x270/qCpZVTKQLDjN4SoW.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2111067315043504128/vid/avc1/640x360/ZSm1L6W794y7yyev.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2111067315043504128/pl/eBDpZUkmwIvLrG-V.m3u8"
+      }
+     ],
+     "width": 640,
+     "height": 360
+    }
+   ],
    "author": {
     "name": "山田さん@ADHD",
     "username": "nekosuneko1995",
@@ -189863,6 +192044,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYcroSgaMAAVUi4.jpg",
+     "width": 1920,
+     "height": 1080
+    }
+   ],
    "author": {
     "name": "ホロライブプロダクション【公式】",
     "username": "hololivetv",
@@ -202879,6 +205068,26 @@
     "ラストコール"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYX408jacAAL7qy.jpg",
+     "width": 1206,
+     "height": 399
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYX408fboAA4Nr1.jpg",
+     "width": 1206,
+     "height": 638
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYX408cbsAEuR8j.jpg",
+     "width": 480,
+     "height": 640
+    }
+   ],
    "author": {
     "name": "バズりん",
     "username": "kanou1010k",
@@ -221082,6 +223291,14 @@
     "report:キャバクラ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYQiJ-NbMAAqsER.jpg",
+     "width": 1199,
+     "height": 675
+    }
+   ],
    "author": {
     "name": "ミヤカツ",
     "username": "tonma5963",
@@ -231310,12 +233527,12 @@
    "created_jst": "2026-11-28T15:27:25+09:00",
    "ts": 1795847245,
    "metrics": {
-    "impression_count": 3117453,
-    "like_count": 16457,
-    "retweet_count": 412,
+    "impression_count": 3119030,
+    "like_count": 16463,
+    "retweet_count": null,
     "reply_count": 6,
     "quote_count": 180,
-    "bookmark_count": 1515
+    "bookmark_count": 1517
    },
    "text": "←ちゃんみな新曲\n　　　　　　　　ASH ISLAND新曲→\n\n耐え続けてきた女と、今になって気づいた男すぎる🥲 https://t.co/Rms5Daekky https://t.co/jQGeCm2sRH",
    "categories": [
@@ -231372,12 +233589,12 @@
      }
     ],
     "metrics": {
-     "impression_count": 3537334,
-     "like_count": 2244,
+     "impression_count": 3547519,
+     "like_count": 2248,
      "repost_count": 57,
      "reply_count": 8,
      "quote_count": 14,
-     "bookmark_count": 469,
+     "bookmark_count": 472,
      "retweet_count": 57
     },
     "urls": [
@@ -232115,6 +234332,20 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYMGBXJXgAAs_hU.jpg",
+     "width": 762,
+     "height": 1350
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYMGFIzXkAAaWYW.jpg",
+     "width": 762,
+     "height": 1343
+    }
+   ],
    "author": {
     "name": "pannchoa",
     "username": "pannchoa",
@@ -246255,6 +248486,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYH6TzrbEAA2KDv.jpg",
+     "width": 1920,
+     "height": 1080
+    }
+   ],
    "author": {
     "name": "NHKアニメ",
     "username": "nhk_animeworld",
@@ -247703,6 +249942,20 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYHrVnTasAAbJnl.png",
+     "width": 283,
+     "height": 325
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYHra32aYAA0Kr5.png",
+     "width": 330,
+     "height": 295
+    }
+   ],
    "author": {
     "name": "爆速ニュース速報",
     "username": "x_bakusokunews",
@@ -252927,6 +255180,20 @@
     "quote:ラストコール"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYGPyc0aUAAr-5a.jpg",
+     "width": 748,
+     "height": 1084
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYGPycxacAA09_f.jpg",
+     "width": 750,
+     "height": 705
+    }
+   ],
    "author": {
     "name": "さんちゃん😎X",
     "username": "sanchan_0303",
@@ -257830,6 +260097,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HYDzbNsa8AA0s2j.jpg",
+     "width": 1536,
+     "height": 2048
+    }
+   ],
    "author": {
     "name": "佐久間大介",
     "username": "SAK_SAK_SAKUMA",
@@ -268487,6 +270762,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2125647041875546112/img/_aQUH4NJON7_qfGf.jpg",
+     "variants": [
+      {
+       "bit_rate": 432000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2125647041875546112/vid/avc1/320x320/ICQXBoQ6PHOAd-cd.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2125647041875546112/vid/avc1/540x540/2Cv2g_BykFi48AUn.mp4"
+      },
+      {
+       "bit_rate": 1280000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2125647041875546112/vid/avc1/720x720/_jprvY_WP4P_2rd3.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2125647041875546112/pl/6sTbCxX0AGRJlZS1.m3u8"
+      }
+     ],
+     "width": 720,
+     "height": 720
+    }
+   ],
    "author": {
     "name": "REISSUE RECORDS",
     "username": "reissuerecords",
@@ -282445,6 +284749,20 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HX8wUMsWYAAyxpd.jpg",
+     "width": 536,
+     "height": 534
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HX8wUMvXoAAMi1e.jpg",
+     "width": 1024,
+     "height": 1024
+    }
+   ],
    "author": {
     "name": "BRICS News",
     "username": "BRICSinfo",
@@ -300831,6 +303149,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HX3qG5xaoAA3Une.jpg",
+     "width": 1610,
+     "height": 977
+    }
+   ],
    "author": {
     "name": "◯パショ子🔴",
     "username": "pashoko_dayo",
@@ -315667,6 +317993,20 @@
     "inherit:ref"
    ],
    "is_watched": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXzf-gBa4AAAQzd.jpg",
+     "width": 698,
+     "height": 1200
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXzf-gQaIAE9-4M.jpg",
+     "width": 696,
+     "height": 1200
+    }
+   ],
    "author": {
     "name": "ぴぴまる子🪼",
     "username": "satukihakawaii",
@@ -321489,6 +323829,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXx_-ambgAAHSxs.jpg",
+     "width": 946,
+     "height": 2048
+    }
+   ],
    "author": {
     "name": "もちこ",
     "username": "special_mochiko",
@@ -335070,6 +337418,20 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXtXcqbakAAOeO2.jpg",
+     "width": 1045,
+     "height": 1567
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXtXcqZaMAAWlnx.jpg",
+     "width": 1567,
+     "height": 1045
+    }
+   ],
    "author": {
     "name": "aiko official🥔",
     "username": "aiko_dochibi",
@@ -336328,6 +338690,68 @@
     "report:ホスト"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXs6TbHbkAAGv5a.jpg",
+     "width": 854,
+     "height": 1280
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXs6TbFbEAAhv8D.jpg",
+     "width": 854,
+     "height": 1200
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXs6Ta5bsAAFsA3.jpg",
+     "width": 936,
+     "height": 1281
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXs6TbHakAAQAq2.jpg",
+     "width": 881,
+     "height": 1280
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXs6Ta6bIAAmm1U.jpg",
+     "width": 1027,
+     "height": 1280
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXs6TbEaQAA941-.jpg",
+     "width": 1000,
+     "height": 1280
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXs6Ta9aEAANj6-.jpg",
+     "width": 847,
+     "height": 1280
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXs6Ta8bkAEfsDc.jpg",
+     "width": 881,
+     "height": 1279
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXs6TbHa0AAN_TH.jpg",
+     "width": 853,
+     "height": 1280
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXs6Ta4aoAAbbKG.jpg",
+     "width": 869,
+     "height": 1200
+    }
+   ],
    "author": {
     "name": "二重切開の医師選び🏥全切開、眼瞼下垂、眉下切開、埋没法、目頭切開、目尻切開、二重整形、鼻フル",
     "username": "nm4xh5",
@@ -342649,6 +345073,26 @@
     "黒服"
    ],
    "is_watched": true,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXprPF4aYAAuXS9.jpg",
+     "width": 1125,
+     "height": 374
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXprPF4acAAFSlU.jpg",
+     "width": 1125,
+     "height": 1875
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXprPF1bcAAHHHn.jpg",
+     "width": 1125,
+     "height": 1983
+    }
+   ],
    "author": {
     "name": "ぷちまる",
     "username": "noi__73",
@@ -349898,6 +352342,41 @@
     "report:キャバクラ"
    ],
    "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2124014089207009280/img/PTdev3ZPn_Ozp6tu.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2124014089207009280/vid/avc1/320x560/KwHTsGTCTLWUfFFW.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2124014089207009280/vid/avc1/480x842/daDuzLtQy85DpDX6.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2124014089207009280/vid/avc1/720x1264/faNn0I7fGiS0vWJE.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2124014089207009280/pl/il5zNkuO7x8g4pGx.m3u8?v=444"
+      }
+     ],
+     "width": 720,
+     "height": 1264
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXoDj4TawAAjj-f.jpg",
+     "width": 1125,
+     "height": 1973
+    }
+   ],
    "author": {
     "name": "ぷちまる",
     "username": "noi__73",
@@ -350459,6 +352938,46 @@
     "黒崎みさ"
    ],
    "is_watched": true,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123851917789188096/img/JlAhXe0Uu2L37trb.jpg",
+     "variants": [
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2123851917789188096/pl/y_wgFdAdWQnHtOG_.m3u8"
+      },
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123851917789188096/vid/avc1/320x606/fLyCD5e-XW69Lszf.mp4"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123851917789188096/vid/avc1/964x1830/ct-uayxSCyGfWwIe.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123851917789188096/vid/avc1/480x910/_YQsygH-0cz0xCUg.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123851917789188096/vid/avc1/720x1366/vGvNZD4kSripPwk1.mp4"
+      }
+     ],
+     "width": 964,
+     "height": 1830
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXlwEQxbUAADwhc.jpg",
+     "width": 1096,
+     "height": 1947
+    }
+   ],
    "author": {
     "name": "すーぱーさちこ🪽",
     "username": "super_sachico",
@@ -358199,6 +360718,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/media/HXk_L8bbQAAcy8c.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123798173735178240/vid/avc1/348x270/ROBpodjMcXsOPbwy.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123798173735178240/vid/avc1/466x360/b6DQmqVIQQuy7F7P.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123798173735178240/vid/avc1/842x650/PcoNyeiM6Q_Os2NT.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2123798173735178240/pl/n9CLL1waZK5xVEe8.m3u8?v=cfc"
+      }
+     ],
+     "width": 842,
+     "height": 650
+    }
+   ],
    "author": {
     "name": "井上尚弥ＶＳバム・ロドリゲスを東京ドームで見たい",
     "username": "zlrbee",
@@ -358505,6 +361053,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123484736400064513/img/7CWtcZnM5sj3smIk.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123484736400064513/vid/avc1/320x400/qZ3zkh22v6hxYuyB.mp4?tag=14"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123484736400064513/vid/avc1/480x600/VM3L3IbjCTKDKXuv.mp4?tag=14"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123484736400064513/vid/avc1/720x900/0mn4xaYbqfC0NwSv.mp4?tag=14"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2123484736400064513/pl/hBlX92ZFPFAdeWjD.m3u8?tag=14"
+      }
+     ],
+     "width": 1080,
+     "height": 1350
+    }
+   ],
    "author": {
     "name": "X Freeze",
     "username": "XFreeze",
@@ -362174,6 +364751,110 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3UynaQAAsrGF.png",
+     "width": 659,
+     "height": 544
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3UyqbwAAdnP1.png",
+     "width": 682,
+     "height": 596
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3UyobwAAoFYo.jpg",
+     "width": 1169,
+     "height": 1252
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3UysacAAwsQL.png",
+     "width": 658,
+     "height": 403
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3UytaoAE8yWf.png",
+     "width": 675,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3UyuaYAAKv2X.jpg",
+     "width": 1169,
+     "height": 594
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3UytaoAAbebA.png",
+     "width": 1400,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3Uyob0AAJKod.png",
+     "width": 665,
+     "height": 688
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3UykawAAZaj0.jpg",
+     "width": 900,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3W2sbgAACCus.png",
+     "width": 660,
+     "height": 396
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3W2ybIAAV42F.png",
+     "width": 689,
+     "height": 364
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3YOraUAEBvn5.png",
+     "width": 263,
+     "height": 329
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3YOwbIAAt3m2.png",
+     "width": 674,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3YOub0AAxHcF.png",
+     "width": 914,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3ZuoaAAAk2Id.png",
+     "width": 663,
+     "height": 568
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3ZupaUAAwZly.png",
+     "width": 1386,
+     "height": 1080
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXS3bE1bkAAmYKD.png",
+     "width": 680,
+     "height": 257
+    }
+   ],
    "author": {
     "name": "京大院卒無職女子 ンマーズ",
     "username": "goethe_kyodai",
@@ -381512,6 +384193,40 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123435861341515777/img/qK-seQ7CVURdh1jW.jpg",
+     "variants": [
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123435861341515777/vid/avc1/1280x720/0nOleZ75gtHPDtcz.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2123435861341515777/pl/-f6fQG-mTBX-eKAt.m3u8"
+      },
+      {
+       "bit_rate": 10368000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123435861341515777/vid/avc1/1920x1080/l6_fUwsa8HGYrIYh.mp4"
+      },
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123435861341515777/vid/avc1/480x270/FHXmyH1nqK83kzFa.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123435861341515777/vid/avc1/640x360/XzDDGO77jddQnpDU.mp4"
+      }
+     ],
+     "width": 1920,
+     "height": 1080
+    }
+   ],
    "author": {
     "name": "KOJO chopMONEY 🦅",
     "username": "Chopmonie_1",
@@ -397528,6 +400243,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2123158381481558016/img/KWOa3IKamDFIo2sm.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123158381481558016/vid/avc1/480x270/1Wch-B2vm7hWGTt-.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123158381481558016/vid/avc1/640x360/isUc2YUeg5ECs6ZZ.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2123158381481558016/vid/avc1/1280x720/rizJtZdDsQoCnYiA.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2123158381481558016/pl/gJXUe4jJ9_IHctOm.m3u8?v=da7"
+      }
+     ],
+     "width": 1280,
+     "height": 720
+    }
+   ],
    "author": {
     "name": "外 史",
     "username": "42yKNTot2ZusMiS",
@@ -406805,6 +409549,38 @@
     "report:キャバクラ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXZKZqOaoAAPUI2.jpg",
+     "width": 902,
+     "height": 2048
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXZKZqbaAAARWLh.jpg",
+     "width": 1179,
+     "height": 2009
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXZKZqfbwAAGmid.jpg",
+     "width": 1179,
+     "height": 1346
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXZKZqNaAAEjtnf.jpg",
+     "width": 1179,
+     "height": 1996
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXZKZqLagAA1Xed.jpg",
+     "width": 1179,
+     "height": 1334
+    }
+   ],
    "author": {
     "name": "さくら🌸｜お仕事サポート",
     "username": "perorin2018",
@@ -408215,6 +410991,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2122933258849771520/img/zUdeGvNdmGpANtUY.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2122933258849771520/vid/avc1/476x270/wqO_cZT0-UxlarYF.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2122933258849771520/vid/avc1/634x360/2yEwdVNE5N9yTZf7.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2122933258849771520/vid/avc1/1080x612/TvCUzNExlQZOWPMf.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2122933258849771520/pl/vtzNYWtEPN1hkmhm.m3u8?v=9b1"
+      }
+     ],
+     "width": 1080,
+     "height": 612
+    }
+   ],
    "author": {
     "name": "ももか｜美容重課金OL🎀",
     "username": "shussha_honki",
@@ -411954,6 +414759,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXX2kJra0AAe3B7.jpg",
+     "width": 1339,
+     "height": 893
+    }
+   ],
    "author": {
     "name": "立教大学野球部【official】",
     "username": "rikkiobbc",
@@ -414380,6 +417193,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXWti_-X0AAhFHX.jpg",
+     "width": 4096,
+     "height": 2301
+    }
+   ],
    "author": {
     "name": "SpaceX",
     "username": "SpaceX",
@@ -430116,6 +432937,32 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXT5dbQagAA-kfL.jpg",
+     "width": 1200,
+     "height": 676
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXT5dd4aIAACfiT.jpg",
+     "width": 1000,
+     "height": 600
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXT5dbdbAAA7a6v.jpg",
+     "width": 1477,
+     "height": 1108
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXT5dbRbYAAIP3y.jpg",
+     "width": 1108,
+     "height": 1477
+    }
+   ],
    "author": {
     "name": "𝕂𝕝𝕖𝕫𝕒𝟙𝟘𝟠",
     "username": "Kleza_108",
@@ -444462,6 +447309,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HXO93AoacAAOvnX.jpg",
+     "width": 1178,
+     "height": 909
+    }
+   ],
    "author": {
     "name": "ネ〜ム",
     "username": "hinan_nemunem",
@@ -454804,6 +457659,40 @@
     "きほ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121938008375242752/img/hoTb11ndDY4bnRna.jpg",
+     "variants": [
+      {
+       "bit_rate": 1280000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2121938008375242752/vid/avc1/720x720/wsaKaBcNZPTOX5sS.mp4"
+      },
+      {
+       "bit_rate": 8768000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2121938008375242752/vid/avc1/1200x1200/UG8788rGa1xw7QV0.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2121938008375242752/vid/avc1/540x540/xk6Olz6Yzu_D2uHA.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2121938008375242752/pl/50J8amfgou3sXp6g.m3u8?v=a94"
+      },
+      {
+       "bit_rate": 432000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2121938008375242752/vid/avc1/320x320/I4E6OvoV3zurZFnF.mp4"
+      }
+     ],
+     "width": 1200,
+     "height": 1200
+    }
+   ],
    "author": {
     "name": "キャバ嬢記録係",
     "username": "lastcallmatome",
@@ -473151,8 +476040,8 @@
    "created_jst": "2026-11-13T16:03:00+09:00",
    "ts": 1794553380,
    "metrics": {
-    "impression_count": 3546638,
-    "like_count": 2247,
+    "impression_count": 3547519,
+    "like_count": 2248,
     "retweet_count": null,
     "reply_count": 8,
     "quote_count": 14,
@@ -487937,6 +490826,35 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120526544598974464/img/aYTvpv-gd7gpbf2K.jpg",
+     "variants": [
+      {
+       "bit_rate": 256000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2120526544598974464/vid/avc1/476x270/mYt8Pze8kh7iE737.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2120526544598974464/vid/avc1/636x360/bxNvB7UC0DcKf6Vs.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2120526544598974464/vid/avc1/1206x682/T9Sb7JgoVm6yhVO7.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2120526544598974464/pl/3yZu6-yrkanf-VYr.m3u8?v=cfc"
+      }
+     ],
+     "width": 1206,
+     "height": 682
+    }
+   ],
    "author": {
     "name": "だいたい知ってる人",
     "username": "daitai_shitteru",
@@ -496418,6 +499336,32 @@
     "星乃リア"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HWw6w9CaEAAeIrD.jpg",
+     "width": 1170,
+     "height": 1603
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HWw6w88aUAASTVT.jpg",
+     "width": 1170,
+     "height": 1787
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HWw6w82aUAAxZpM.jpg",
+     "width": 1170,
+     "height": 937
+    },
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HWw6w8-bwAAHhdg.jpg",
+     "width": 1170,
+     "height": 2030
+    }
+   ],
    "author": {
     "name": "@@",
     "username": "m_b_d_f_00",
@@ -639225,6 +642169,14 @@
    ],
    "matched_terms": [],
    "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HVTAvwfbsAA701j.jpg",
+     "width": 1536,
+     "height": 2048
+    }
+   ],
    "author": {
     "name": "Arthur MacWaters",
     "username": "ArthurMacwaters",
@@ -756219,8 +759171,8 @@
    "created_jst": "2026-10-12T21:55:41+09:00",
    "ts": 1791809741,
    "metrics": {
-    "impression_count": 2701826,
-    "like_count": 8435,
+    "impression_count": 2701849,
+    "like_count": 8434,
     "retweet_count": null,
     "reply_count": 59,
     "quote_count": 43,
@@ -765774,7 +768726,7 @@
    "created_jst": "2026-10-11T16:03:16+09:00",
    "ts": 1791702196,
    "metrics": {
-    "impression_count": 133787,
+    "impression_count": 133791,
     "like_count": 269,
     "retweet_count": null,
     "reply_count": 21,
@@ -766538,7 +769490,7 @@
    "created_jst": "2026-10-11T15:02:12+09:00",
    "ts": 1791698532,
    "metrics": {
-    "impression_count": 691850,
+    "impression_count": 691879,
     "like_count": 1895,
     "retweet_count": null,
     "reply_count": 44,
@@ -767162,7 +770114,7 @@
    "created_jst": "2026-10-11T13:33:56+09:00",
    "ts": 1791693236,
    "metrics": {
-    "impression_count": 1060792,
+    "impression_count": 1060798,
     "like_count": 904,
     "retweet_count": null,
     "reply_count": 0,
@@ -811577,8 +814529,8 @@
    "created_jst": "2026-09-13T21:33:55+09:00",
    "ts": 1789302835,
    "metrics": {
-    "impression_count": 2512971,
-    "like_count": 12962,
+    "impression_count": 2515135,
+    "like_count": 12975,
     "retweet_count": null,
     "reply_count": 141,
     "quote_count": 202,
@@ -820032,7 +822984,7 @@
    "created_jst": "2026-09-01T12:03:02+09:00",
    "ts": 1788231782,
    "metrics": {
-    "impression_count": 8072010,
+    "impression_count": 8072073,
     "like_count": 922,
     "retweet_count": null,
     "reply_count": 48,
@@ -838667,6 +841619,35 @@
     "キャバ"
    ],
    "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2070471174350675968/img/CDP2ijxWTarK-H48.jpg",
+     "variants": [
+      {
+       "bit_rate": 632000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2070471174350675968/vid/avc1/320x482/tbzoSlrT4Cw3jgx6.mp4"
+      },
+      {
+       "bit_rate": 950000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2070471174350675968/vid/avc1/480x724/9QRpGkBHj9xrhn28.mp4"
+      },
+      {
+       "bit_rate": 2176000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2070471174350675968/vid/avc1/720x1086/pObqVoRXicm3Tkjm.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2070471174350675968/pl/MgqLTSFcn_BCXzml.m3u8?v=d8f"
+      }
+     ],
+     "width": 720,
+     "height": 1086
+    }
+   ],
    "author": {
     "name": "がめついちゃん",
     "username": "1okukure_",
@@ -869334,6 +872315,31 @@
      "media_link": true
     }
    ]
+  },
+  {
+   "id": "1907821442361864425",
+   "url": "https://x.com/i/status/1907821442361864425",
+   "user": null,
+   "created_utc": "2025-04-03T15:44:12Z",
+   "created_jst": "2025-04-04T00:44:12+09:00",
+   "ts": 1743695052,
+   "metrics": {
+    "impression_count": 1125847,
+    "like_count": 769,
+    "retweet_count": 40,
+    "reply_count": 2,
+    "quote_count": 19,
+    "bookmark_count": 1523
+   },
+   "text": "24歳処女がにょふ〜（女性用風俗）に行ってきたにょ｜ajisaimenko @_ajisaimenko_ #note https://t.co/vxQ7mEGd1p",
+   "categories": [
+    "夜職その他"
+   ],
+   "matched_terms": [
+    "風俗",
+    "女性用風俗"
+   ],
+   "is_watched": false
   },
   {
    "id": "1907073263534264342",
