@@ -1,6 +1,37 @@
 {
- "generated_at": "2026-12-18T00:08:35+09:00",
+ "generated_at": "2026-12-23T00:13:14+09:00",
  "daily": [
+  {
+   "date": "2026-12-22",
+   "rising": [
+    {
+     "id": "2135358462930624686",
+     "views": 298486,
+     "hours_since_post": 1.5,
+     "views_per_hour": 197880,
+     "condition_label": "投稿から2時間以内で15万表示以上"
+    },
+    {
+     "id": "2135339636717392137",
+     "views": 353925,
+     "hours_since_post": 2.8,
+     "views_per_hour": 128449,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2135330421894480234",
+     "views": 218458,
+     "hours_since_post": 3.4,
+     "views_per_hour": 64908,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上のペース",
+     "reason": "407万表示バズ投稿の引用元アカウントによる新作で引用が急増中"
+    }
+   ],
+   "review": [],
+   "hit_rate": []
+  },
   {
    "date": "2026-12-17",
    "rising": [],
@@ -6118,156 +6149,6 @@
      "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
      "total": 2,
      "crossed": 0
-    }
-   ]
-  },
-  {
-   "date": "2026-10-17",
-   "rising": [
-    {
-     "id": "2111404696846111154",
-     "views": 456708,
-     "hours_since_post": 4.04,
-     "views_per_hour": 113015,
-     "condition_label": "投稿から6時間以内で30万表示以上"
-    },
-    {
-     "id": "2111346909319487925",
-     "views": 464204,
-     "hours_since_post": 7.87,
-     "views_per_hour": 58996,
-     "condition_label": "投稿から12時間以内で40万表示以上"
-    },
-    {
-     "id": "2111295384261967983",
-     "views": 463489,
-     "hours_since_post": 11.28,
-     "views_per_hour": 41087,
-     "condition_label": "投稿から12時間以内で40万表示以上"
-    }
-   ],
-   "rising_watch": [
-    {
-     "id": "2111431425606209620",
-     "views": 290736,
-     "hours_since_post": 2.27,
-     "views_per_hour": 128031,
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "reason": "星乃リアさん失踪騒動の続報（3週間出勤なし）"
-    },
-    {
-     "id": "2111433739960230066",
-     "views": 208262,
-     "hours_since_post": 2.12,
-     "views_per_hour": 98340,
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "reason": "星乃リアさんがCLUB RIOに3週間出勤していなかったという続報"
-    },
-    {
-     "id": "2111431833561031162",
-     "views": 220122,
-     "hours_since_post": 2.24,
-     "views_per_hour": 98098,
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "reason": "見張るアカウントによる星乃リアさん失踪のまとめ"
-    },
-    {
-     "id": "2111424535539110020",
-     "views": 140694,
-     "hours_since_post": 2.73,
-     "views_per_hour": 51589,
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "reason": "星乃リアさん失踪の速報"
-    },
-    {
-     "id": "2111423365273817403",
-     "views": 133858,
-     "hours_since_post": 2.8,
-     "views_per_hour": 47726,
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "reason": "ノア社長と星羽さんの関係についての投稿"
-    },
-    {
-     "id": "2111384812800053576",
-     "views": 184433,
-     "hours_since_post": 5.36,
-     "views_per_hour": 34422,
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "reason": "見張るアカウントによる山本裕典さんの暴露（追いかける話題にも掲載）"
-    },
-    {
-     "id": "2111391903916913131",
-     "views": 157016,
-     "hours_since_post": 4.89,
-     "views_per_hour": 32121,
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "reason": "星乃リアさんの算命学鑑定を紹介する投稿"
-    }
-   ],
-   "review": [
-    {
-     "id": "2111013540459114939",
-     "before_views": 446221,
-     "after_views": 1276329,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2111007924525097319",
-     "before_views": 419208,
-     "after_views": 758945,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2111071756614295697",
-     "before_views": 133946,
-     "after_views": 1315882,
-     "crossed_500k": true,
-     "source": "rising_watch"
-    },
-    {
-     "id": "2111063894974492695",
-     "before_views": 163085,
-     "after_views": null,
-     "crossed_500k": null,
-     "source": "rising_watch"
-    },
-    {
-     "id": "2111041261897699770",
-     "before_views": 258181,
-     "after_views": 590264,
-     "crossed_500k": true,
-     "source": "rising_watch"
-    },
-    {
-     "id": "2111033518004535746",
-     "before_views": 223997,
-     "after_views": 1159659,
-     "crossed_500k": true,
-     "source": "rising_watch"
-    }
-   ],
-   "hit_rate": [
-    {
-     "condition_label": "投稿から6時間以内で30万表示以上",
-     "total": 1,
-     "crossed": 1
-    },
-    {
-     "condition_label": "投稿から12時間以内で40万表示以上",
-     "total": 1,
-     "crossed": 1
-    },
-    {
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "total": 2,
-     "crossed": 1
-    },
-    {
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "total": 2,
-     "crossed": 2
     }
    ]
   }
