@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T00:10:43+09:00",
+ "generated_at": "2026-12-26T00:31:19+09:00",
  "min_impressions": 300000,
  "categories": [
   "ホスト",
@@ -1856,7 +1856,8 @@
      "width": 1179,
      "height": 1978
     }
-   ]
+   ],
+   "in_bookmarks": true
   },
   {
    "id": "2136050136812011739",
@@ -1927,6 +1928,46 @@
      "height": 1998
     }
    ]
+  },
+  {
+   "id": "2136047392315277555",
+   "url": "https://x.com/otoko_matusima/status/2136047392315277555",
+   "user": "otoko_matusima",
+   "created_utc": "2026-12-24T10:32:38Z",
+   "created_jst": "2026-12-24T19:32:38+09:00",
+   "ts": 1798108358,
+   "metrics": {
+    "impression_count": 205862,
+    "like_count": 339,
+    "retweet_count": null,
+    "reply_count": 4,
+    "quote_count": 21,
+    "bookmark_count": 114
+   },
+   "text": "売れていないホストの給料明細。\n※外の飲食店で、僕に弟子になりたいですと声をかけてくれた2人の給料明細です。\nなお、この2人の給料明細については、掲載の許可をいただいています。\n\n週1日休みで、18時30分に出勤して25時まで営業。その後26時まで掃除をして、月給はたったの7〜8万円。 https://t.co/upId5beCse https://t.co/AlQgwIGPbi",
+   "categories": [
+    "ホスト"
+   ],
+   "matched_terms": [
+    "ホストの",
+    "ホスト"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaTDyCVaoAEIRNY.jpg",
+     "width": 940,
+     "height": 2048
+    }
+   ],
+   "in_bookmarks": true,
+   "below_threshold": true,
+   "author": {
+    "name": "#まつしまなおや",
+    "username": "otoko_matusima",
+    "verified": false
+   }
   },
   {
    "id": "2136045413589499936",
@@ -2142,6 +2183,76 @@
      "image": "https://pbs.twimg.com/news_img/2136039375825981440/n0Q_kMb3?format=jpg&name=orig"
     }
    ]
+  },
+  {
+   "id": "2136036368816205848",
+   "url": "https://x.com/realvalueclub/status/2136036368816205848",
+   "user": "realvalueclub",
+   "created_utc": "2026-12-24T09:48:50Z",
+   "created_jst": "2026-12-24T18:48:50+09:00",
+   "ts": 1798105730,
+   "metrics": {
+    "impression_count": 1152177,
+    "like_count": 1685,
+    "retweet_count": null,
+    "reply_count": 19,
+    "quote_count": 10,
+    "bookmark_count": 633
+   },
+   "text": "【悲報】社美緒さん、完全否定されタジタジになってしまう…\n\n小塚\n「ホストの視点がいらねぇって言ってるんですよ」\n↓\n「気持ち悪いんですよ、ホスト大嫌いだから」\n社美緒\n「本日はメンターとして来てますので…」\n\nこんな社美緒初めて見たw\n\n@takapon_jp   @kotsuka_ceo @Nexusblack7777 https://t.co/v5EtufMxKa https://t.co/gQBijzAaUg",
+   "categories": [
+    "ホスト"
+   ],
+   "matched_terms": [
+    "ホストの",
+    "ホスト"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "video",
+     "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2136036293759123456/img/9oJ5rdz1gJp5gYJS.jpg",
+     "variants": [
+      {
+       "bit_rate": 25128000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2136036293759123456/vid/avc1/2160x2160/M_AU2NtMl0yH8XKd.mp4"
+      },
+      {
+       "bit_rate": 432000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2136036293759123456/vid/avc1/320x320/lNXWOTUJfUY2Cckn.mp4"
+      },
+      {
+       "bit_rate": 832000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2136036293759123456/vid/avc1/540x540/fTkkujXtMjOEuuWz.mp4"
+      },
+      {
+       "bit_rate": 8768000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2136036293759123456/vid/avc1/1080x1080/cULgvu6cNd_9rP5a.mp4"
+      },
+      {
+       "content_type": "application/x-mpegURL",
+       "url": "https://video.twimg.com/amplify_video/2136036293759123456/pl/Gpt-CRKj-znN2g9-.m3u8?v=fa6"
+      },
+      {
+       "bit_rate": 1280000,
+       "content_type": "video/mp4",
+       "url": "https://video.twimg.com/amplify_video/2136036293759123456/vid/avc1/720x720/eYY-1p-eoqGjO8SA.mp4"
+      }
+     ],
+     "width": 2160,
+     "height": 2160
+    }
+   ],
+   "in_bookmarks": true,
+   "author": {
+    "name": "成功者の視点",
+    "username": "realvalueclub",
+    "verified": false
+   }
   },
   {
    "id": "2136036170253644277",
@@ -3204,6 +3315,56 @@
    ],
    "matched_terms": [],
    "is_watched": false
+  },
+  {
+   "id": "2135939275237576867",
+   "url": "https://x.com/jasjas812/status/2135939275237576867",
+   "user": "jasjas812",
+   "created_utc": "2026-12-24T03:23:01Z",
+   "created_jst": "2026-12-24T12:23:01+09:00",
+   "ts": 1798082581,
+   "metrics": {
+    "impression_count": 176740,
+    "like_count": 2008,
+    "retweet_count": null,
+    "reply_count": 2,
+    "quote_count": 17,
+    "bookmark_count": 1053
+   },
+   "text": "ホストのマニュアル見てビビった。 私が昔、億近く使った担当の手口がまんま書いてあるｗ w w https://t.co/jHMGqcV7Xc",
+   "categories": [
+    "ホスト"
+   ],
+   "matched_terms": [
+    "ホストの",
+    "ホスト",
+    "担当 ホスト"
+   ],
+   "is_watched": false,
+   "media": [
+    {
+     "type": "photo",
+     "url": "https://pbs.twimg.com/media/HaRhc7gWoAA5gPT.jpg",
+     "width": 627,
+     "height": 3344
+    }
+   ],
+   "in_bookmarks": true,
+   "below_threshold": true,
+   "author": {
+    "name": "ぽむめろ🎀億万長者",
+    "username": "jasjas812",
+    "profile_image_url": "https://pbs.twimg.com/profile_images/2094259058643800064/yui4uJVy_normal.jpg",
+    "verified": false
+   },
+   "urls": [
+    {
+     "url": "https://t.co/jHMGqcV7Xc",
+     "expanded_url": "https://x.com/jasjas812/status/2135939275237576867/photo/1",
+     "display_url": "pic.x.com/jHMGqcV7Xc",
+     "media_link": true
+    }
+   ]
   },
   {
    "id": "2135938765663412455",
@@ -4593,6 +4754,7 @@
     "report:キャバクラ"
    ],
    "is_watched": false,
+   "in_bookmarks": true,
    "author": {
     "name": "ひのかみかぐら",
     "username": "ru______na155",
@@ -5384,6 +5546,7 @@
     "report:キャバクラ"
    ],
    "is_watched": false,
+   "in_bookmarks": true,
    "author": {
     "name": "長谷川 豊",
     "username": "y___hasegawa",
@@ -5663,6 +5826,7 @@
     "report:キャバクラ"
    ],
    "is_watched": false,
+   "in_bookmarks": true,
    "author": {
     "name": "兼頭竜矢 / かねとうりょうや",
     "username": "kaneto_solomon",
@@ -6637,6 +6801,7 @@
     "キャバ"
    ],
    "is_watched": false,
+   "in_bookmarks": true,
    "author": {
     "name": "黒ろこ",
     "username": "roco_neko_ura",
@@ -18041,8 +18206,8 @@
    "created_jst": "2026-12-21T01:41:10+09:00",
    "ts": 1797784870,
    "metrics": {
-    "impression_count": 204879,
-    "like_count": 3945,
+    "impression_count": 205478,
+    "like_count": 3942,
     "retweet_count": null,
     "reply_count": 3,
     "quote_count": 57,
@@ -18249,12 +18414,12 @@
    "created_jst": "2026-12-20T23:45:13+09:00",
    "ts": 1797777913,
    "metrics": {
-    "impression_count": 5641300,
-    "like_count": 5621,
+    "impression_count": 5655748,
+    "like_count": 5656,
     "retweet_count": null,
-    "reply_count": 54,
+    "reply_count": 55,
     "quote_count": 110,
-    "bookmark_count": 867
+    "bookmark_count": 868
    },
    "text": "ロングスカートという理由で一瞬でチェンジ。意外とあるあるだよね〜 https://t.co/B6TSFKkmbk",
    "categories": [
