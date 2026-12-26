@@ -1,6 +1,75 @@
 {
- "generated_at": "2026-12-26T21:14:37+09:00",
+ "generated_at": "2026-12-27T00:06:13+09:00",
  "daily": [
+  {
+   "date": "2026-12-26",
+   "rising": [
+    {
+     "id": "2136711227934150772",
+     "views": 497777,
+     "hours_since_post": 7.8,
+     "views_per_hour": 63538,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2136749357667877127",
+     "views": 283302,
+     "hours_since_post": 5.3,
+     "views_per_hour": 53712,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上のペース",
+     "reason": "見張るアカウント（@super_sachico）による『ラストコール』令和みな＆かえでの整形箇所公開まとめで反響拡大中"
+    }
+   ],
+   "review": [
+    {
+     "id": "2136400307156320590",
+     "before_views": 377675,
+     "after_views": 1424526,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2136340581190365519",
+     "before_views": 429491,
+     "after_views": null,
+     "crossed_500k": null,
+     "source": "rising"
+    },
+    {
+     "id": "2136394848035131540",
+     "before_views": 235297,
+     "after_views": 559628,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2136401570124427707",
+     "before_views": 200845,
+     "after_views": 625162,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上のペース",
+     "total": 2,
+     "crossed": 2
+    }
+   ]
+  },
   {
    "date": "2026-12-25",
    "rising": [
@@ -5899,62 +5968,6 @@
     {
      "condition_label": "投稿から3時間以内で10万表示以上",
      "total": 1,
-     "crossed": 1
-    }
-   ]
-  },
-  {
-   "date": "2026-10-21",
-   "rising": [],
-   "rising_watch": [
-    {
-     "id": "2112871946358845657",
-     "views": 102124,
-     "hours_since_post": 2.74,
-     "views_per_hour": 37219,
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "reason": "前日に続く橋本姫奈さんの話題。@Sanzou3506は前夜の関連投稿が244.8万表示まで伸びている（キャバクラ次点にも掲載）"
-    }
-   ],
-   "review": [
-    {
-     "id": "2112506788440645663",
-     "before_views": 477555,
-     "after_views": 2066501,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2112498487590072424",
-     "before_views": 231794,
-     "after_views": 2419771,
-     "crossed_500k": true,
-     "source": "rising_watch"
-    },
-    {
-     "id": "2112470382188130634",
-     "before_views": 268106,
-     "after_views": 443482,
-     "crossed_500k": false,
-     "source": "rising_watch"
-    },
-    {
-     "id": "2112469456329085252",
-     "before_views": 180759,
-     "after_views": 317025,
-     "crossed_500k": false,
-     "source": "rising_watch"
-    }
-   ],
-   "hit_rate": [
-    {
-     "condition_label": "投稿から6時間以内で30万表示以上",
-     "total": 1,
-     "crossed": 1
-    },
-    {
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "total": 3,
      "crossed": 1
     }
    ]
