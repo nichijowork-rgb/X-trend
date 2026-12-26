@@ -241,6 +241,20 @@ function localDraft(app, s) {
 
 function finishDraft(app, s, draft, source) {
   const week = app.weekState();
+  const tracked = Boolean(draft && draft.requestId && Array.isArray(draft.mainCand));
+  if (tracked && week.appliedDraftId === draft.requestId) {
+    const text = 'この下書きは反映済みです（その後の手動の配置を残しています）';
+    s.draft = { state: 'skip', text };
+    const groups = app.visibleTopics.filter((t) => isFolderTopic(t));
+    s.summary = {
+      text: `データ ${timeText(app.ds.generated_at, app.ds.refTs)} 時点・新着 ${s.newPosts}件・まとまり ${groups.length}（Grok ${groups.filter((t) => t.bot).length}）・下書き：反映済み`,
+      from: `下書きのもと：${FROM[source]}`,
+    };
+    s.offerLocal = false;
+    s.running = false;
+    s.ended = 'done';
+    return;
+  }
   const plan = draft
     ? draftToPlan(draft, { week, topicsById: app.topicsById, visibleIds: new Set(app.visibleTopics.map((t) => t.id)) })
     : autoDraftPlan({ week, topics: app.visibleTopics, pickIds: app.pickIds, priorityGenre: app.saved.priorityGenre });
@@ -251,9 +265,14 @@ function finishDraft(app, s, draft, source) {
       for (const m of plan.main) w.rundown = setMainSlot(w.rundown, m.id, m.slot).rundown;
       for (const id of plan.category) w.rundown = assignTopic(w.rundown, id, 'category') || w.rundown;
       for (const id of plan.chat) w.rundown = assignTopic(w.rundown, id, 'chat') || w.rundown;
+      if (plan.mainCand && plan.mainCand.length) w.mainCand = [...new Set([...(w.mainCand || []), ...plan.mainCand])];
+      if (tracked) w.appliedDraftId = draft.requestId;
     }, { toastText: `${sum.text}（${from}）`, render: false });
     s.draft = { state: 'ok', text: `${sum.text}（${from}${plan.skipped ? `・使えないもの ${plan.skipped}件は飛ばしました` : ''}）。入っていたものは動かしていません。` };
-  } else s.draft = { state: 'skip', text: `${sum.text}（${from}）` };
+  } else {
+    if (tracked) app.update((w) => { w.appliedDraftId = draft.requestId; }, { render: false });
+    s.draft = { state: 'skip', text: `${sum.text}（${from}）` };
+  }
   const groups = app.visibleTopics.filter((t) => isFolderTopic(t));
   const grok = groups.filter((t) => t.bot).length;
   s.summary = {
@@ -347,7 +366,8 @@ async function idleCheck(app) {
   const res = await getGitHubFile({ repo: gh.repo, ref: gh.branch, token: gh.token, path: PREPARE.statusPath });
   const status = res.ok ? parseStatus(res.json) : null;
   const prev = app.ui.seiriAuto;
-  if (autoFinished(status, store.get(PREPARE.autoSeenKey))) app.ui.seiriAuto = { done: true, status, at: hhmm(status.finishedAt || status.updatedAt, parseTimestamp) };
+  const alreadyApplied = Boolean(status && Object.values((app.saved && app.saved.weeks) || {}).some((w) => w.appliedDraftId && w.appliedDraftId === status.requestId));
+  if (!alreadyApplied && autoFinished(status, store.get(PREPARE.autoSeenKey))) app.ui.seiriAuto = { done: true, status, at: hhmm(status.finishedAt || status.updatedAt, parseTimestamp) };
   else app.ui.seiriAuto = null;
   // 自動整理が動いているあいだは、知らせだけ
   const s = app.ui.seiri;

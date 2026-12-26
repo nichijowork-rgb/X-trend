@@ -3,7 +3,7 @@ import { normalizeDataset, parseTimestamp, formatDateTime } from '../assets/js/c
 import { createEmbedder } from '../assets/js/embed.js';
 import { TEXT, VIEW_PREF_KEY, SIDE_PREF_KEY, RANGE_PRESETS } from './js/config.js';
 import {
-  showWeekOf, weekByKey, shiftWeekKey, listWeeks, postsInWeek, buildTopics, indexTopics, buildCues, getWeek,
+  setMainSlot, assignTopic, showWeekOf, weekByKey, shiftWeekKey, listWeeks, postsInWeek, buildTopics, indexTopics, buildCues, getWeek,
   defaultWeek, newSince, liveReduce, carriedTopicIds, syncCarriedOut, weekLabel, compareIds, bookmarkList, usedPostIdsOf,
   partitionTopics, serializeSaved, parseSaved, shelveTopic, unshelveTopic, trashTopic, restoreTrash, hidePost, unhidePost,
   applyGenreOverrides, majorityGenre, pastUsedIds, usedTopicIds, normalizePriorityGenre,
@@ -12,7 +12,7 @@ import {
 import { postTopicMap, recommendGeneral, createHistory, recordHistory, undoHistory, redoHistory, addPostsToTopic, keepSourceTopic } from './js/folders.js';
 import { publishLiveState } from './js/events.js';
 import { normalizeBotTopics } from './js/bot.js';
-import { mergePosts } from './js/prepare.js';
+import { mergePosts, normalizeDraft, parseDraftFile, draftToPlan } from './js/prepare.js';
 import { resumeSeiri } from './js/views/seiri.js';
 import { createAutoSender } from './js/autosend.js';
 import { fetchOembed, estimateGenre, sanitizeLinkMeta, OEMBED_GAP_MS } from './js/oembed.js';
@@ -156,7 +156,7 @@ async function fetchData(base, withDraft = false) {
 
 async function loadData() {
   try {
-    return { ...(await fetchData(DATA_BASES.data)), isSample: false };
+    return { ...(await fetchData(DATA_BASES.data, true)), isSample: false };
   } catch (err) {
     const r = await fetchData(DATA_BASES.sample);
     return { ...r, isSample: true, sampleReason: err && err.message ? err.message : '' };
@@ -257,6 +257,41 @@ function weekBookmarks() {
 
 const overrideCache = new Map();
 
+function botDataWeek() {
+  if (!app.bot || !app.bot.week) return null;
+  const raw = app.raw && app.raw.bot && app.raw.bot.week;
+  if (raw && weekByKey(raw.key)) return raw.key;
+  const from = app.bot.week.from ? parseTimestamp(app.bot.week.from) : null;
+  const w = from != null ? showWeekOf(from) : null;
+  return w ? w.key : null;
+}
+
+/** メイン候補を含む公開済みの下書きを、該当する番組週に一度だけ反映する。手動の配置は動かさない */
+let startupDraft = null;
+function applyStartupDraft() {
+  if (!startupDraft || app.isSample || !isPlanRoute(currentRoute())) return;
+  const raw = startupDraft;
+  const d = normalizeDraft(raw);
+  if (!d || !d.requestId || !Array.isArray(d.mainCand) || !d.week) { startupDraft = null; return; }
+  if (!weekByKey(d.week) || !app.weeks.some((w) => w.key === d.week)) return;
+  if (getWeek(app.saved, d.week).appliedDraftId === d.requestId) { startupDraft = null; return; }
+  const f = parseDraftFile(raw, { weekKey: d.week, nowMs: Date.now(), parseTs: parseTimestamp });
+  if (!f.ok) { startupDraft = null; return; }
+  if (botDataWeek() !== d.week) return;
+  startupDraft = null;
+  setWeek(d.week, false);
+  recompute();
+  const week = app.weekState();
+  const plan = draftToPlan(f.draft, { week, topicsById: app.topicsById, visibleIds: new Set(app.visibleTopics.map((t) => t.id)) });
+  app.update((w) => {
+    for (const m of plan.main) w.rundown = setMainSlot(w.rundown, m.id, m.slot).rundown;
+    for (const id of plan.category) w.rundown = assignTopic(w.rundown, id, 'category') || w.rundown;
+    for (const id of plan.chat) w.rundown = assignTopic(w.rundown, id, 'chat') || w.rundown;
+    if (plan.mainCand.length) w.mainCand = [...new Set([...(w.mainCand || []), ...plan.mainCand])];
+    w.appliedDraftId = d.requestId;
+  }, { topics: true, render: false });
+}
+
 function recompute() {
   const wk = getWeek(app.saved, app.weekKey);
   // 投稿のジャンル上書き（投稿 id ごと・全週）を当てた投稿で話題を作る
@@ -293,6 +328,8 @@ function recompute() {
       if (!extraPosts.includes(p)) extraPosts.push(p);
     }
   };
+  // この番組週のボットのまとまりに含まれる投稿は、期間の外でも表示する
+  if (app.bot && botDataWeek() === app.weekKey) addOutside(app.bot.topics.flatMap((t) => t.postIds));
   // URL で追加した投稿があとから posts.json に現れたとき、期間の外でもその話題に残す（「期間外」の印）
   const linkIds = Object.values(wk.topicLinks || {}).flat();
   addOutside(linkIds.filter((id) => app.postsById.has(id)));
@@ -1705,6 +1742,7 @@ async function main() {
   try {
     const d = await loadData();
     setData(d);
+    startupDraft = d.isSample ? null : d.draftRaw;
     app.isSample = d.isSample;
     if (d.isSample) {
       $('sample-banner').hidden = false;
@@ -1726,15 +1764,16 @@ async function main() {
 
   app.embedder = createEmbedder({ getTheme: () => 'dark' });
   recompute();
-  publishLive();
   sync = openSync(onRemoteState);
+  applyStartupDraft();
+  publishLive();
 
   $('week-select').addEventListener('change', (e) => {
     setWeek(e.target.value);
     recompute();
     renderRoute();
   });
-  window.addEventListener('hashchange', renderRoute);
+  window.addEventListener('hashchange', () => { applyStartupDraft(); renderRoute(); });
   // 「X で開く」などの X のリンクは、新しいタブではなく専用ウィンドウ（位置・大きさは設定）で開く
   document.addEventListener('click', (e) => {
     if (e.defaultPrevented || e.button !== 0 || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;

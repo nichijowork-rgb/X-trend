@@ -1674,6 +1674,7 @@ function sanitizeWeek(v, ver = SCHEMA_VERSION) {
   w.shelved = (Array.isArray(o.shelved) ? o.shelved : []).map(sanitizeShelf).filter((x) => x && (seenS.has(x.topicId) ? false : seenS.add(x.topicId))).slice(0, 2000);
   const inRundown = new Set(usedTopicIds(w.rundown));
   w.mainCand = strList(o.mainCand, 200).filter((id) => !inRundown.has(id));
+  if (typeof o.appliedDraftId === 'string' && o.appliedDraftId.trim()) w.appliedDraftId = o.appliedDraftId.trim().slice(0, 80);
   return w;
 }
 

@@ -370,6 +370,7 @@ export function autoDraftPlan(ctx) {
 export function draftSummary(plan) {
   const parts = [];
   if (plan.main.length) parts.push(`メイン ${plan.main.length}`);
+  if (plan.mainCand && plan.mainCand.length) parts.push(`メイン候補 ${plan.mainCand.length}`);
   if (plan.category.length) parts.push(`カテゴリ別 ${plan.category.length}`);
   if (plan.chat.length) parts.push(`雑談 ${plan.chat.length}`);
   if (parts.length) return { filled: true, text: `${parts.join('・')} を入れました` };

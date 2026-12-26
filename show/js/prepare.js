@@ -242,7 +242,7 @@ export function normalizeDraft(raw) {
     }
     return out;
   };
-  if (!['main', 'category', 'chat'].some((k) => Array.isArray(raw[k]))) return null;
+  if (!['main', 'category', 'chat', 'mainCand'].some((k) => Array.isArray(raw[k]))) return null;
   return {
     generatedAt: text(raw.generated_at, 40) || null,
     week: text(raw.week, 20) || null,
@@ -250,6 +250,7 @@ export function normalizeDraft(raw) {
     main: list(raw.main, 3),
     category: list(raw.category, BOARD.draftCategory),
     chat: list(raw.chat, BOARD.draftChat),
+    ...(Array.isArray(raw.mainCand) ? { mainCand: list(raw.mainCand, 50) } : {}),
   };
 }
 
@@ -282,7 +283,7 @@ export function draftToPlan(draft, ctx) {
   const emptySlots = slots.map((id, k) => (id ? -1 : k)).filter((k) => k >= 0);
   const corner = (k) => (week.rundown.corners.find((c) => c.key === k) || { items: [] }).items.filter(Boolean);
   const empty = { main: emptySlots.length, category: corner('category').length === 0, chat: corner('chat').length === 0 };
-  const plan = { main: [], category: [], chat: [], empty, skipped: 0, reasons: new Map() };
+  const plan = { main: [], mainCand: [], category: [], chat: [], empty, skipped: 0, reasons: new Map() };
   const pick = (x, ok) => {
     const id = botTopicId(x.id);
     const t = topicsById.get(id);
@@ -300,6 +301,7 @@ export function draftToPlan(draft, ctx) {
   }
   if (empty.category) for (const x of draft.category) { if (plan.category.length >= BOARD.draftCategory) break; const id = pick(x, (t) => isNightGenre(t.genre)); if (id) plan.category.push(id); }
   if (empty.chat) for (const x of draft.chat) { if (plan.chat.length >= BOARD.draftChat) break; const id = pick(x, (t) => !isNightGenre(t.genre)); if (id) plan.chat.push(id); }
+  for (const x of draft.mainCand || []) { const id = pick(x, (t) => canBeMain(t)); if (id) plan.mainCand.push(id); }
   return plan;
 }
 
