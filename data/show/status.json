@@ -1,14 +1,19 @@
 {
  "app": "xtrend-prepare-status",
  "v": 1,
- "request_id": "auto-20261226-1800",
- "state": "running",
+ "request_id": "auto-20261226-2109",
+ "state": "done",
  "stage": "push",
- "message": "保存しています",
- "started_at": "2026-12-26T18:06:41+09:00",
- "updated_at": "2026-12-26T18:10:47+09:00",
- "finished_at": null,
- "eta_min": 5,
- "result": null,
+ "message": "12月19〜26日の週間まとめを整理しました（まとまり23件）",
+ "started_at": "2026-12-26T21:10:07+09:00",
+ "updated_at": "2026-12-26T21:14:38+09:00",
+ "finished_at": "2026-12-26T21:14:38+09:00",
+ "eta_min": null,
+ "result": {
+  "commit": "7ecddf041a747361cb63e221521ea873e4514929",
+  "data_generated_at": "2026-12-26T21:14:37+09:00",
+  "new_posts": 4,
+  "topics": 23
+ },
  "error": null
 }
