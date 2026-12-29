@@ -1,6 +1,114 @@
 {
- "generated_at": "2026-12-29T00:13:54+09:00",
+ "generated_at": "2026-12-30T00:09:55+09:00",
  "daily": [
+  {
+   "date": "2026-12-29",
+   "rising": [
+    {
+     "id": "2137881820054135193",
+     "views": 333810,
+     "hours_since_post": 2.8,
+     "views_per_hour": 119919,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2137900082435645560",
+     "views": 181264,
+     "hours_since_post": 1.6,
+     "views_per_hour": 116205,
+     "condition_label": "投稿から2時間以内で15万表示以上"
+    },
+    {
+     "id": "2137899553743688121",
+     "views": 180930,
+     "hours_since_post": 1.6,
+     "views_per_hour": 112436,
+     "condition_label": "投稿から2時間以内で15万表示以上"
+    },
+    {
+     "id": "2137857992553062502",
+     "views": 408630,
+     "hours_since_post": 4.4,
+     "views_per_hour": 93686,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2137853437564096903",
+     "views": 381268,
+     "hours_since_post": 4.7,
+     "views_per_hour": 81758,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2137843504063955224",
+     "views": 382739,
+     "hours_since_post": 5.3,
+     "views_per_hour": 72122,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2137755678618128470",
+     "views": 419242,
+     "hours_since_post": 11.1,
+     "views_per_hour": 37642,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2137882411660947800",
+     "views": 237109,
+     "hours_since_post": 2.7,
+     "views_per_hour": 86849,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "見張るアカウントの投稿"
+    },
+    {
+     "id": "2137880639546569137",
+     "views": 214025,
+     "hours_since_post": 2.8,
+     "views_per_hour": 75166,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "井川意高さんによる引用"
+    },
+    {
+     "id": "2137859673646825788",
+     "views": 152011,
+     "hours_since_post": 4.3,
+     "views_per_hour": 35765,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "キャバクラ欄の話題の続報で、本人も反論"
+    }
+   ],
+   "review": [
+    {
+     "id": "2137459325123911772",
+     "before_views": 440514,
+     "after_views": 823513,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2137468323013239166",
+     "before_views": 362321,
+     "after_views": 670784,
+     "crossed_500k": true,
+     "source": "rising"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 1
+    }
+   ]
+  },
   {
    "date": "2026-12-28",
    "rising": [
@@ -5892,53 +6000,6 @@
    ],
    "review": [],
    "hit_rate": []
-  },
-  {
-   "date": "2026-10-23",
-   "rising": [],
-   "rising_watch": [],
-   "review": [
-    {
-     "id": "2113232026350326181",
-     "before_views": 233581,
-     "after_views": 550390,
-     "crossed_500k": true,
-     "source": "rising_watch"
-    },
-    {
-     "id": "2113210255501074713",
-     "before_views": 181389,
-     "after_views": 1371526,
-     "crossed_500k": true,
-     "source": "rising_watch"
-    },
-    {
-     "id": "2113199629420667111",
-     "before_views": 180700,
-     "after_views": 239867,
-     "crossed_500k": false,
-     "source": "rising_watch"
-    },
-    {
-     "id": "2113199921298018693",
-     "before_views": 177770,
-     "after_views": 232378,
-     "crossed_500k": false,
-     "source": "rising_watch"
-    }
-   ],
-   "hit_rate": [
-    {
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "total": 1,
-     "crossed": 1
-    },
-    {
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "total": 3,
-     "crossed": 1
-    }
-   ]
   }
  ],
  "weekly": [
