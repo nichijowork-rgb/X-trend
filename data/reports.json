@@ -1,6 +1,170 @@
 {
- "generated_at": "2026-12-30T00:09:55+09:00",
+ "generated_at": "2026-12-31T00:08:15+09:00",
  "daily": [
+  {
+   "date": "2026-12-30",
+   "rising": [
+    {
+     "id": "2138261375537549819",
+     "views": 309112,
+     "hours_since_post": 1.5,
+     "views_per_hour": 211678,
+     "condition_label": "投稿から2時間以内で15万表示以上"
+    },
+    {
+     "id": "2138243652833210768",
+     "views": 499700,
+     "hours_since_post": 2.6,
+     "views_per_hour": 189718,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2138252556736618816",
+     "views": 374151,
+     "hours_since_post": 2,
+     "views_per_hour": 183007,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2138214032037531934",
+     "views": 368286,
+     "hours_since_post": 4.6,
+     "views_per_hour": 80134,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2138220936432353312",
+     "views": 318344,
+     "hours_since_post": 4.1,
+     "views_per_hour": 76924,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2138125486828183738",
+     "views": 414206,
+     "hours_since_post": 10.5,
+     "views_per_hour": 39600,
+     "condition_label": "投稿から12時間以内で40万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2138248233864356173",
+     "views": 122227,
+     "hours_since_post": 2.3,
+     "views_per_hour": 52443,
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "reason": "投稿から3時間未満で10万表示以上"
+    },
+    {
+     "id": "2138205415704072251",
+     "views": 166163,
+     "hours_since_post": 5.2,
+     "views_per_hour": 32162,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "キャバクラ欄のゆいぴすさんの売上の話題に関連"
+    }
+   ],
+   "review": [
+    {
+     "id": "2137881820054135193",
+     "before_views": 333810,
+     "after_views": null,
+     "crossed_500k": null,
+     "source": "rising"
+    },
+    {
+     "id": "2137900082435645560",
+     "before_views": 181264,
+     "after_views": 798999,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2137899553743688121",
+     "before_views": 180930,
+     "after_views": null,
+     "crossed_500k": null,
+     "source": "rising"
+    },
+    {
+     "id": "2137857992553062502",
+     "before_views": 408630,
+     "after_views": 935598,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2137853437564096903",
+     "before_views": 381268,
+     "after_views": 1116503,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2137843504063955224",
+     "before_views": 382739,
+     "after_views": 1019691,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2137755678618128470",
+     "before_views": 419242,
+     "after_views": 444237,
+     "crossed_500k": false,
+     "source": "rising"
+    },
+    {
+     "id": "2137882411660947800",
+     "before_views": 237109,
+     "after_views": 757124,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2137880639546569137",
+     "before_views": 214025,
+     "after_views": 884784,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2137859673646825788",
+     "before_views": 152011,
+     "after_views": 1021366,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 2,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 4,
+     "crossed": 3
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 2,
+     "crossed": 2
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 1,
+     "crossed": 1
+    }
+   ]
+  },
   {
    "date": "2026-12-29",
    "rising": [
@@ -5976,30 +6140,6 @@
      "crossed": 2
     }
    ]
-  },
-  {
-   "date": "2026-10-24",
-   "rising": [],
-   "rising_watch": [
-    {
-     "id": "2113947386896904502",
-     "views": 202455,
-     "hours_since_post": 3.41,
-     "views_per_hour": 59448,
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "reason": "ラストコールの歴代クイーンをランク付けした画像で、星乃リアさんの話題が続いているため"
-    },
-    {
-     "id": "2113924781905183197",
-     "views": 153116,
-     "hours_since_post": 4.9,
-     "views_per_hour": 31232,
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "reason": "ホストコールでのローランドさんの発言の切り抜き"
-    }
-   ],
-   "review": [],
-   "hit_rate": []
   }
  ],
  "weekly": [
