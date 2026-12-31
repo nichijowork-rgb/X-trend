@@ -1,6 +1,104 @@
 {
- "generated_at": "2026-12-31T00:08:15+09:00",
+ "generated_at": "2027-01-01T00:07:37+09:00",
  "daily": [
+  {
+   "date": "2026-12-31",
+   "rising": [
+    {
+     "id": "2138591021294289022",
+     "views": 428844,
+     "hours_since_post": 4,
+     "views_per_hour": 107718,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    }
+   ],
+   "rising_watch": [],
+   "review": [
+    {
+     "id": "2138261375537549819",
+     "before_views": 309112,
+     "after_views": 6368167,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2138243652833210768",
+     "before_views": 499700,
+     "after_views": 3262263,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2138252556736618816",
+     "before_views": 374151,
+     "after_views": 6142305,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2138214032037531934",
+     "before_views": 368286,
+     "after_views": 1646447,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2138220936432353312",
+     "before_views": 318344,
+     "after_views": 1924103,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2138125486828183738",
+     "before_views": 414206,
+     "after_views": 705452,
+     "crossed_500k": true,
+     "source": "rising"
+    },
+    {
+     "id": "2138248233864356173",
+     "before_views": 122227,
+     "after_views": 707965,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    },
+    {
+     "id": "2138205415704072251",
+     "before_views": 166163,
+     "after_views": 621183,
+     "crossed_500k": true,
+     "source": "rising_watch"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 4,
+     "crossed": 4
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 1,
+     "crossed": 1
+    }
+   ]
+  },
   {
    "date": "2026-12-30",
    "rising": [
@@ -6085,59 +6183,6 @@
      "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
      "total": 1,
      "crossed": 1
-    }
-   ]
-  },
-  {
-   "date": "2026-10-25",
-   "rising": [
-    {
-     "id": "2114306496951615694",
-     "views": 347983,
-     "hours_since_post": 3.69,
-     "views_per_hour": 94247,
-     "condition_label": "投稿から6時間以内で30万表示以上"
-    }
-   ],
-   "rising_watch": [
-    {
-     "id": "2114329486800163081",
-     "views": 238945,
-     "hours_since_post": 2.17,
-     "views_per_hour": 110127,
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "reason": "ジャングルの売れっ子キャバ嬢3人の整形ビフォーアフターで、投稿から2時間ほどで1,000いいねを超えているため"
-    },
-    {
-     "id": "2114281785374970219",
-     "views": 278810,
-     "hours_since_post": 5.33,
-     "views_per_hour": 52320,
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "reason": "前夜に4bに入れた同じ投稿者の「LAST CALL歴代クイーン格付け」がその後78.9万表示まで伸びたため"
-    }
-   ],
-   "review": [
-    {
-     "id": "2113947386896904502",
-     "before_views": 202455,
-     "after_views": 789467,
-     "crossed_500k": true,
-     "source": "rising_watch"
-    },
-    {
-     "id": "2113924781905183197",
-     "before_views": 153116,
-     "after_views": 981484,
-     "crossed_500k": true,
-     "source": "rising_watch"
-    }
-   ],
-   "hit_rate": [
-    {
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "total": 2,
-     "crossed": 2
     }
    ]
   }
