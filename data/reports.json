@@ -1,6 +1,71 @@
 {
- "generated_at": "2027-01-01T00:07:37+09:00",
+ "generated_at": "2027-01-02T00:08:31+09:00",
  "daily": [
+  {
+   "date": "2027-01-01",
+   "rising": [
+    {
+     "id": "2138936394701832426",
+     "views": 493777,
+     "hours_since_post": 4.85,
+     "views_per_hour": 101761,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    },
+    {
+     "id": "2138952555564798154",
+     "views": 332454,
+     "hours_since_post": 3.78,
+     "views_per_hour": 87903,
+     "condition_label": "投稿から6時間以内で30万表示以上"
+    }
+   ],
+   "rising_watch": [
+    {
+     "id": "2138960062672691312",
+     "views": 151102,
+     "hours_since_post": 3.28,
+     "views_per_hour": 46000,
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "reason": "キャバ嬢を卒業した女性の発言について、何と言っているのかを問う投稿"
+    }
+   ],
+   "review": [
+    {
+     "id": "2138591021294289022",
+     "before_views": 428844,
+     "after_views": 535927,
+     "crossed_500k": true,
+     "source": "rising"
+    }
+   ],
+   "hit_rate": [
+    {
+     "condition_label": "投稿から2時間以内で15万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で30万表示以上",
+     "total": 1,
+     "crossed": 1
+    },
+    {
+     "condition_label": "投稿から12時間以内で40万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から3時間以内で10万表示以上",
+     "total": 0,
+     "crossed": 0
+    },
+    {
+     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
+     "total": 0,
+     "crossed": 0
+    }
+   ]
+  },
   {
    "date": "2026-12-31",
    "rising": [
@@ -6094,90 +6159,6 @@
      "condition_label": "投稿から3時間以内で10万表示以上",
      "total": 1,
      "crossed": 0
-    },
-    {
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "total": 1,
-     "crossed": 1
-    }
-   ]
-  },
-  {
-   "date": "2026-10-26",
-   "rising": [
-    {
-     "id": "2114666275553394774",
-     "views": 495525,
-     "hours_since_post": 3.98,
-     "views_per_hour": 124417,
-     "condition_label": "投稿から6時間以内で30万表示以上"
-    },
-    {
-     "id": "2114658304182083709",
-     "views": 413271,
-     "hours_since_post": 4.51,
-     "views_per_hour": 91617,
-     "condition_label": "投稿から6時間以内で30万表示以上"
-    },
-    {
-     "id": "2114643754162528528",
-     "views": 425712,
-     "hours_since_post": 5.47,
-     "views_per_hour": 77764,
-     "condition_label": "投稿から6時間以内で30万表示以上"
-    }
-   ],
-   "rising_watch": [
-    {
-     "id": "2114686225215049861",
-     "views": 132442,
-     "hours_since_post": 2.66,
-     "views_per_hour": 49759,
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "reason": "キャバクラ系の話題をよく伸ばす@bakusokuhochanの投稿で、投稿から2時間半ほどで13万表示を超えているため"
-    },
-    {
-     "id": "2114643210886635855",
-     "views": 180345,
-     "hours_since_post": 5.51,
-     "views_per_hour": 32729,
-     "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
-     "reason": "同じゆいぴすさんのプライベートジェットの投稿が今夜41万表示を超えて伸びていて、こちらも1,300いいねを超えているため"
-    }
-   ],
-   "review": [
-    {
-     "id": "2114306496951615694",
-     "before_views": 347983,
-     "after_views": 731650,
-     "crossed_500k": true,
-     "source": "rising"
-    },
-    {
-     "id": "2114329486800163081",
-     "before_views": 238945,
-     "after_views": 1201678,
-     "crossed_500k": true,
-     "source": "rising_watch"
-    },
-    {
-     "id": "2114281785374970219",
-     "before_views": 278810,
-     "after_views": 943060,
-     "crossed_500k": true,
-     "source": "rising_watch"
-    }
-   ],
-   "hit_rate": [
-    {
-     "condition_label": "投稿から6時間以内で30万表示以上",
-     "total": 1,
-     "crossed": 1
-    },
-    {
-     "condition_label": "投稿から3時間以内で10万表示以上",
-     "total": 1,
-     "crossed": 1
     },
     {
      "condition_label": "投稿から6時間以内で15万表示以上、かつ1時間あたり3万表示以上",
